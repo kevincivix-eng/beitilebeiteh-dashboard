@@ -749,6 +749,16 @@
    "whoHashes": [
     "4d4f5b429555ec87"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 3,
+   "at": "2026-11-28T19:47:23.174Z",
+   "time": "21:47:23",
+   "count": 1,
+   "whoHashes": [
+    "07c021b2273a6f5d"
+   ]
   }
  ]
 }
