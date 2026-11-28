@@ -355,6 +355,274 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3ACF9C7918F98EDCB15D",
+   "group": 3,
+   "time": "17:31:58",
+   "sec": 63118,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "058d6fd31cc8f08f42fbfeedfeebf30b68af46bbc751c25361ddc1d02ce6a282",
+     "md5": "9fa844dbfcc563118a8ccd4d812a831a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ABE552E4F799852ED4F",
+   "group": 1,
+   "time": "17:31:59",
+   "sec": 63119,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "058d6fd31cc8f08f42fbfeedfeebf30b68af46bbc751c25361ddc1d02ce6a282",
+     "md5": "9fa844dbfcc563118a8ccd4d812a831a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACD17CC561B5B2D6F5D",
+   "group": 4,
+   "time": "17:31:59",
+   "sec": 63119,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "058d6fd31cc8f08f42fbfeedfeebf30b68af46bbc751c25361ddc1d02ce6a282",
+     "md5": "9fa844dbfcc563118a8ccd4d812a831a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A9CBBC5C43B31F0A940",
+   "group": 1,
+   "time": "17:32:00",
+   "sec": 63120,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2b191c4531c52e25"
+   ]
+  },
+  {
+   "id": "3A16EAC796E2682D5073",
+   "group": 3,
+   "time": "17:32:00",
+   "sec": 63120,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2b191c4531c52e25"
+   ]
+  },
+  {
+   "id": "3A42996D39F966447E11",
+   "group": 4,
+   "time": "17:32:01",
+   "sec": 63121,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2b191c4531c52e25"
+   ]
+  },
+  {
+   "id": "3AD9A7BA82C33011A3FB",
+   "group": 6,
+   "time": "17:32:01",
+   "sec": 63121,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "058d6fd31cc8f08f42fbfeedfeebf30b68af46bbc751c25361ddc1d02ce6a282",
+     "md5": "9fa844dbfcc563118a8ccd4d812a831a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF8A2471A891103F1B9",
+   "group": 6,
+   "time": "17:32:01",
+   "sec": 63121,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2b191c4531c52e25"
+   ]
+  },
+  {
+   "id": "3A848DA02A21855950C0",
+   "group": 3,
+   "time": "17:33:19",
+   "sec": 63199,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "058d6fd31cc8f08f42fbfeedfeebf30b68af46bbc751c25361ddc1d02ce6a282",
+     "md5": "9fa844dbfcc563118a8ccd4d812a831a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A067E25C0D56DA6E4E4",
+   "group": 6,
+   "time": "17:33:19",
+   "sec": 63199,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "058d6fd31cc8f08f42fbfeedfeebf30b68af46bbc751c25361ddc1d02ce6a282",
+     "md5": "9fa844dbfcc563118a8ccd4d812a831a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AAC8BB7B4E9CB115307",
+   "group": 3,
+   "time": "17:33:20",
+   "sec": 63200,
+   "sender": "m:89ecf743f6",
+   "text": "هاي الخزانه عندي",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE7F17D842A328134D4",
+   "group": 3,
+   "time": "17:33:20",
+   "sec": 63200,
+   "sender": "m:89ecf743f6",
+   "text": "גימל הנוטר 22 על האחד",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A12F8A794D158032AFC",
+   "group": 6,
+   "time": "17:33:20",
+   "sec": 63200,
+   "sender": "m:89ecf743f6",
+   "text": "هاي الخزانه عندي",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7C98723656D3E0F952",
+   "group": 3,
+   "time": "17:33:21",
+   "sec": 63201,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2b191c4531c52e25"
+   ]
+  },
+  {
+   "id": "3A2F9A9918F2CD6DA0BB",
+   "group": 6,
+   "time": "17:33:21",
+   "sec": 63201,
+   "sender": "m:89ecf743f6",
+   "text": "גימל הנוטר 22 על האחד",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7F8F3052566E57A1F8",
+   "group": 6,
+   "time": "17:33:21",
+   "sec": 63201,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2b191c4531c52e25"
+   ]
+  },
+  {
+   "id": "3A00A784257F00BE792A",
+   "group": 3,
+   "time": "17:46:20",
+   "sec": 63980,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ABC83F0CBB37146FB40",
+   "group": 1,
+   "time": "17:47:05",
+   "sec": 64025,
+   "sender": "m:89ecf743f6",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A9A8F98404E3BC73368",
+   "group": 6,
+   "time": "17:47:54",
+   "sec": 64074,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A45B58D00D69C976016",
+   "group": 4,
+   "time": "17:48:01",
+   "sec": 64081,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
