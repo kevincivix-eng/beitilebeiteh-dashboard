@@ -161,7 +161,9 @@ const MembersView = (() => {
     const width = LEFT + weeks * (CELL + GAP) + DAY_COL;
     const height = TOP + 7 * (CELL + GAP);
 
-    let svg = `<svg class="members-cal__svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="לוח שנה של מצטרפים חדשים ביום">`;
+    let svg = `<svg class="members-cal__svg" viewBox="0 0 ${width} ${height}" role="img"`
+      + ` aria-label="לוח שנה של מצטרפים חדשים ביום, מ-${dmy(dates[0])} עד ${dmy(dates[dates.length - 1])}.`
+      + ' כל ריבוע הוא יום, וכיסוי הצבע מציין את מספר המצטרפים. הנתונים המלאים בטבלה שמתחת ללוח.">';
     [0, 2, 4, 6].forEach((r) => {
       svg += `<text x="${width - 2}" y="${TOP + r * (CELL + GAP) + CELL - 2}" text-anchor="end" class="members-cal__lbl">${DAYS[r]}</text>`;
     });
@@ -181,6 +183,12 @@ const MembersView = (() => {
 
     const wrap = document.getElementById('membersCal');
     wrap.innerHTML = svg;
+    // 2.1.1 Keyboard: the calendar scrolls sideways on narrow screens, and a
+    // scrollable region that cannot be focused cannot be scrolled without a
+    // mouse. tabindex makes the arrow keys work on it.
+    wrap.setAttribute('tabindex', '0');
+    wrap.setAttribute('role', 'group');
+    wrap.setAttribute('aria-label', 'לוח מצטרפים יומי — ניתן לגלול לצדדים בחצי המקלדת');
     // on narrow screens the calendar scrolls sideways — open on the latest weeks
     wrap.scrollLeft = wrap.scrollWidth;
 
@@ -204,10 +212,33 @@ const MembersView = (() => {
     wrap.addEventListener('click', pick);
     wrap.addEventListener('mouseleave', () => pick({ target: {} }));
 
+    // 1.4.1 Use of Colour: the scale was six colour chips whose only label was
+    // a title attribute — invisible to a screen reader and to touch. Each chip
+    // now carries its range as text.
     document.getElementById('membersCalLegend').innerHTML =
       '<span>פחות</span>' +
-      STEPS.map((s) => `<i style="background:${s.color}" title="${s.label}"></i>`).join('') +
+      STEPS.map((s) => `<i style="background:${s.color}" aria-hidden="true"></i>`
+        + `<span class="sr-only">${s.label} מצטרפים</span>`).join('') +
       '<span>יותר</span>';
+
+    // 1.1.1: the text alternative for the heatmap. Only the days someone
+    // actually joined on — a row of zeros for every quiet day would bury the
+    // information instead of conveying it, and the caption says so.
+    const active = joined
+      .map((v, i) => ({ v, d: dates[i] }))
+      .filter((r) => r.v > 0)
+      .reverse();
+    const totalJoined = joined.reduce((a, b) => a + b, 0);
+    A11y.dataTable({
+      id: 'chartdata-members-cal',
+      host: wrap.closest('.card') || wrap.parentElement,
+      caption: `מצטרפים חדשים לפי יום — ${active.length} ימים שבהם נרשמה הצטרפות, `
+        + `מתוך ${joined.length} ימים, ובסך הכול ${fmt(totalJoined)} מצטרפים. `
+        + 'ימים ללא הצטרפות אינם מופיעים בטבלה. הימים מסודרים מהחדש לישן.',
+      columns: ['תאריך', 'יום בשבוע', 'מצטרפים חדשים'],
+      rows: active.map((r) => [dmy(r.d), DAYS[r.d.getUTCDay()], r.v]),
+      label: 'הצג את נתוני לוח המצטרפים כטבלה',
+    });
   }
 
   return { init };

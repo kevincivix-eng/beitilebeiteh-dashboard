@@ -111,11 +111,34 @@ const MovementView = (() => {
     drawSankey();
   }
 
+  function sankeyDataTable() {
+    const host = document.getElementById('sankey');
+    if (!host) return;
+    const unit = metric === 'items' ? 'חפצים' : 'תנועות';
+    const rows = allFlows
+      .filter((f) => f.from !== f.to && flowVal(f) > 0)
+      .sort((a, b) => flowVal(b) - flowVal(a))
+      .map((f) => [f.from, f.to, flowVal(f)]);
+    A11y.dataTable({
+      id: 'chartdata-sankey',
+      host: host.closest('.card') || host.parentElement,
+      caption: `זרימת מסירות בין יישובים, לפי ${unit}. `
+        + 'תרשים הזרימה מציג את אותם הנתונים; מסירות בתוך אותו יישוב אינן מופיעות בתרשים.',
+      columns: ['מוצא', 'יעד', unit],
+      rows,
+      label: `הצג את נתוני תרשים הזרימה כטבלה (${unit})`,
+    });
+  }
+
   function drawSankey() {
     // sankey excludes self-loops; drop zero-value flows for the active metric
     const flows = allFlows.filter((f) => f.from !== f.to && flowVal(f) > 0);
     const host = document.getElementById('sankey');
     host.innerHTML = '';
+    host.setAttribute('role', 'img');
+    host.setAttribute('aria-label',
+      `תרשים זרימה של מסירות בין יישובי מוצא ויעד, לפי ${metric === 'items' ? 'מספר חפצים' : 'מספר תנועות'}. `
+      + 'הנתונים המלאים בטבלה שמיד לאחר התרשים.');
 
     // Origins must appear on the RIGHT (RTL reading) and destinations on the LEFT.
     // d3-sankey always places link-sources on the left and link-targets on the
@@ -130,6 +153,8 @@ const MovementView = (() => {
       source: idx.get(dstName(f)), target: idx.get(orgName(f)),
       value: flowVal(f), from: f.from, to: f.to,
     }));
+
+    sankeyDataTable();
 
     const top = 38, botPad = 14, margin = 28;
     const width = Math.max(host.clientWidth || 700, 560);

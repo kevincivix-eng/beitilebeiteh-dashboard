@@ -2,11 +2,21 @@
   --pink: #da91bf;
   --pink-deep: #c46ca6;
   --pink-soft: #f3dcea;
+  /* Accessibility (IS 5568 / WCAG AA): white text on --pink measures 2.39:1,
+     far under the 4.5:1 floor. --pink-strong is the same hue taken deep
+     enough to carry white text (4.52:1); --pink-text is the pink that may be
+     used AS text on the light backgrounds (5.86:1 on white, 4.53:1 on
+     --pink-soft). --pink itself is unchanged and stays the brand colour
+     everywhere it is decorative. */
+  --pink-strong: #b95095;
+  --pink-text: #a14180;
+  --focus: #1a1620;   /* >=3:1 against every surface it lands on */
+  --line-strong: #8f8a97;  /* visible control borders (3.36:1 on white) */
   --green: #4e724d;
   --green-soft: #dfe8de;
   --cream: #f5f3e6;
   --ink: #3a3340;
-  --muted: #8b8392;
+  --muted: #746c7b;
   --card: #ffffff;
   --line: #ece8df;
   --shadow: 0 4px 20px rgba(120, 90, 110, 0.08);
@@ -61,7 +71,7 @@ html, body {
   transition: background .18s, color .18s, transform .18s;
 }
 .nav__item:hover { background: var(--pink-soft); transform: translateX(-3px); }
-.nav__item.active { background: var(--pink); color: #fff; box-shadow: 0 4px 14px rgba(196,108,166,.35); }
+.nav__item.active { background: var(--pink-strong); color: #fff; box-shadow: 0 4px 14px rgba(185,80,149,.35); }
 .nav__icon { font-size: 18px; line-height: 1; }
 
 .sidebar__footer {
@@ -111,7 +121,16 @@ html, body {
 
 /* ---------- Cards / grid ---------- */
 .grid { display: grid; gap: 22px; }
-.grid--2 { grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); }
+/* 1.4.10 Reflow — at a 320px viewport the content box is 284px, so a hard
+   340px minimum track pushed the page 38px wider than the screen and forced
+   horizontal scrolling. min() lets the track collapse to the width that is
+   actually available while keeping the two-column layout everywhere it fits. */
+.grid--2 { grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); }
+/* A grid item defaults to min-width:auto, so one wide child (the sankey's SVG,
+   a data table of long rows) stretches its whole track and takes the page with
+   it. The scroll belongs to the inner container that was built to scroll. */
+.grid > *, .movement-grid > * { min-width: 0; }
+.card { min-width: 0; }
 .card {
   background: var(--card); border-radius: var(--radius);
   padding: 22px; box-shadow: var(--shadow); border: 1px solid var(--line);
@@ -126,7 +145,10 @@ html, body {
 .view { padding-bottom: 48px; }
 #view-home:not([hidden]) {
   display: flex; flex-direction: column;
-  height: calc(100vh - 32px); padding-bottom: 0;
+  /* min-height, not height: the map still fills the screen (it is flex:1), but
+     the data table that 1.1.1 requires below it now has somewhere to go
+     instead of overflowing a fixed box. */
+  min-height: calc(100vh - 32px); padding-bottom: 0;
 }
 #view-home .card--map { flex: 1; min-height: 0; }
 #view-home .card--map[hidden] { display: none; }
@@ -146,7 +168,7 @@ html, body {
   border-radius: 12px; padding: 12px 14px; box-shadow: var(--shadow);
   font-size: 12px; max-width: 200px;
 }
-.map-legend h4 { margin: 6px 0 8px; font-size: 13px; color: var(--green); }
+.map-legend h2 { margin: 6px 0 8px; font-size: 13px; color: var(--green); }
 .legend-item {
   display: flex; align-items: center; gap: 8px; padding: 3px 6px;
   cursor: pointer; border-radius: 6px; transition: opacity .15s, background .15s;
@@ -160,14 +182,15 @@ html, body {
 .legend-mode { display: flex; flex-direction: column; gap: 6px; align-items: stretch; padding-bottom: 8px; border-bottom: 1px solid var(--line); margin-bottom: 4px; }
 .legend-mode__label { font-size: 12px; font-weight: 700; color: var(--green); text-align: center; }
 .legend-mode__btn {
-  border: 1px solid var(--line); background: var(--cream); color: var(--ink);
+  border: 1px solid var(--line-strong); background: var(--cream); color: var(--ink);
   border-radius: 10px; padding: 6px 10px; cursor: pointer; font-family: 'Heebo', sans-serif;
-  font-size: 13px; font-weight: 600; transition: all .2s;
+  font-size: 13px; font-weight: 600;
+  transition: background .2s, color .2s, border-color .2s;
 }
-.legend-mode__btn:hover { background: var(--pink); color: #fff; border-color: var(--pink); }
+.legend-mode__btn:hover { background: var(--pink-strong); color: #fff; border-color: var(--pink-strong); }
 .legend-reset {
   display: none; margin-top: 10px; text-align: center; cursor: pointer;
-  color: var(--pink-deep); font-size: 12px; text-decoration: underline;
+  color: var(--pink-text); font-size: 12px; text-decoration: underline;
 }
 
 /* animated flow dash */
@@ -209,23 +232,29 @@ html, body {
 .post-card__meta { display: flex; flex-wrap: wrap; gap: 10px; font-size: 12px; color: var(--muted); }
 .post-card__meta b { color: var(--green); font-weight: 700; }
 .post-card__date { font-size: 11px; color: var(--muted); margin-top: 4px; }
-.post-type { display: inline-block; background: var(--pink-soft); color: var(--pink-deep); font-weight: 700; border-radius: 6px; padding: 1px 7px; font-size: 11px; }
+.post-type { display: inline-block; background: var(--pink-soft); color: var(--pink-text); font-weight: 700; border-radius: 6px; padding: 1px 7px; font-size: 11px; }
 .social-soon { text-align: center; padding: 48px 22px; }
 .social-soon__icon { font-size: 44px; }
 .social-soon h3 { margin: 12px 0 4px; color: var(--green); }
 .social-soon p { margin: 0; color: var(--muted); }
 
 /* card header row with a segmented toggle */
-.card__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; flex: 0 0 auto; }
+/* 1.4.10 Reflow — the title and its toggle are 348px side by side, inside a
+   238px card on a 320px screen. Without wrapping they simply ran off the
+   edge and took the page's width with them. */
+.card__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; flex: 0 0 auto; flex-wrap: wrap; }
+.card__head .card__title { min-width: 0; }
 .card__head .card__title { margin: 0; }
 .seg-toggle { display: inline-flex; background: var(--cream); border: 1px solid var(--line); border-radius: 999px; padding: 3px; gap: 2px; }
 .seg-btn {
   border: 0; background: transparent; color: var(--muted);
   font-family: 'Heebo', sans-serif; font-size: 13px; font-weight: 600;
-  padding: 6px 14px; border-radius: 999px; cursor: pointer; transition: all .18s;
+  padding: 6px 14px; border-radius: 999px; cursor: pointer;
+  /* not `all`: a transitioned outline makes the focus ring fade in */
+  transition: background .18s, color .18s, box-shadow .18s;
 }
 .seg-btn:hover { color: var(--ink); }
-.seg-btn.active { background: var(--pink); color: #fff; box-shadow: 0 2px 8px rgba(196,108,166,.3); }
+.seg-btn.active { background: var(--pink-strong); color: #fff; box-shadow: 0 2px 8px rgba(185,80,149,.3); }
 
 .sankey-wrap { width: 100%; height: 100%; overflow: auto; }
 .sankey-wrap text { font-family: 'Heebo', sans-serif; font-size: 12px; fill: var(--ink); }
@@ -268,7 +297,7 @@ html, body {
 /* ---------- Mobile ---------- */
 .menu-toggle {
   display: none; position: fixed; top: 14px; right: 14px; z-index: 1300;
-  background: var(--pink); color: #fff; border: none; border-radius: 10px;
+  background: var(--pink-strong); color: #fff; border: none; border-radius: 10px;
   width: 44px; height: 44px; font-size: 20px; cursor: pointer; box-shadow: var(--shadow);
 }
 .sidebar__scrim {
@@ -294,7 +323,7 @@ html, body {
   display: inline-block; margin-inline-start: 5px; font-size: 13px; font-weight: 400;
   color: var(--muted); vertical-align: 1px; transition: color .15s;
 }
-.info-tip:hover .info-tip__icon { color: var(--pink-deep); }
+.info-tip:hover .info-tip__icon { color: var(--pink-text); }
 
 /* floating note for [data-tip] (see app.js) */
 [data-tip] { cursor: help; }
@@ -302,10 +331,12 @@ html, body {
   position: fixed; z-index: 10000; max-width: 280px; padding: 8px 11px;
   background: var(--ink); color: #fff; font: 400 13px/1.55 'Heebo', sans-serif;
   border-radius: 9px; box-shadow: 0 6px 20px rgba(0, 0, 0, .18);
-  direction: rtl; text-align: right; white-space: normal; pointer-events: none;
+  direction: rtl; text-align: right; white-space: normal;
+  /* 1.4.13 Hoverable: the note accepts the pointer instead of refusing it, so
+     travelling onto it to read it does not dismiss it. */
+  pointer-events: auto;
 }
 .tip-pop[hidden] { display: none; }
-.info-tip:focus-visible { outline: 2px solid var(--pink-deep); outline-offset: 2px; border-radius: 4px; }
 
 /* ---------- Members over time ---------- */
 .members-card { margin-bottom: 22px; }
@@ -328,11 +359,180 @@ html, body {
 .members-cal__svg { display: block; width: 100%; min-width: 620px; height: auto; }
 .members-cal__svg rect { cursor: pointer; stroke: transparent; stroke-width: 2; }
 .members-cal__svg rect.is-on, .members-cal__svg rect:hover { stroke: var(--ink); }
-.members-cal__lbl { font-family: Heebo, sans-serif; font-size: 10px; fill: #8a8590; }
+.members-cal__lbl { font-family: Heebo, sans-serif; font-size: 10px; fill: #7a7480; }
 .members-cal__legend { display: flex; align-items: center; gap: 4px; font-size: 12px; color: var(--muted); }
 .members-cal__legend i { display: block; width: 13px; height: 13px; border-radius: 3px; }
 .members-cal__legend span { margin: 0 4px; }
 @media (max-width: 640px) {
   .members-panel--cum { height: 190px; }
   .members-panel--new { height: 140px; }
+}
+
+/* ==========================================================================
+   Accessibility — IS 5568 (WCAG 2.1 AA)
+   Everything below exists to satisfy a specific success criterion; the
+   criterion is named so a later reader can tell what may and may not change.
+   ========================================================================== */
+
+/* 2.4.7 Focus Visible + 1.4.11 Non-text Contrast. One ring for every control.
+   A dark ring alone disappears on the dark pink pill and on the green headings,
+   so it is paired with a white halo: whichever surface it lands on, one of the
+   two edges contrasts. Measured >=3:1 on cream, white, --pink, --pink-strong
+   and --green. */
+:where(a, button, [tabindex], summary, input, select, textarea, details):focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, .95);
+  border-radius: 6px;
+}
+/* Keyboard focus inside the map must clear Leaflet's own stacking */
+.leaflet-container :focus-visible { position: relative; z-index: 1000; }
+
+/* 2.4.1 Bypass Blocks */
+.skip-link {
+  position: fixed; top: 0; inset-inline-start: 0; z-index: 2000;
+  background: var(--ink); color: #fff; font-weight: 700; font-size: 15px;
+  padding: 12px 20px; border-radius: 0 0 12px 12px; text-decoration: none;
+  transform: translateY(-130%); transition: transform .15s;
+}
+.skip-link:focus { transform: translateY(0); }
+
+/* Text for assistive technology only — never for information that sighted
+   users also need (that belongs on screen). */
+.sr-only {
+  position: absolute !important; width: 1px; height: 1px;
+  padding: 0; margin: -1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+
+/* 1.1.1 Non-text Content — the text alternative for every chart, map and
+   heatmap. Open to everyone, not hidden for screen readers only: the numbers
+   behind a chart help anyone who cannot read a canvas tooltip, including
+   keyboard and touch users. */
+.chart-data { margin-top: 14px; font-size: 13px; }
+.chart-data > summary {
+  cursor: pointer; color: var(--pink-text); font-weight: 600;
+  padding: 6px 4px; border-radius: 8px; width: fit-content;
+}
+.chart-data > summary:hover { text-decoration: underline; }
+.chart-data__scroll { max-height: 340px; overflow: auto; margin-top: 8px; }
+.chart-data table { border-collapse: collapse; width: 100%; }
+.chart-data caption {
+  caption-side: top; text-align: start; padding: 0 0 8px;
+  color: var(--muted); font-size: 12.5px;
+}
+.chart-data th, .chart-data td {
+  border: 1px solid var(--line-strong); padding: 5px 9px;
+  text-align: start; font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.chart-data thead th { background: var(--cream); position: sticky; top: 0; }
+.chart-data tbody th { font-weight: 600; }
+
+/* 1.4.1 Use of Colour — a chart series must not be told apart by colour alone.
+   The swatch in a data table is paired with the series name in text. */
+.series-dot {
+  display: inline-block; width: 11px; height: 11px; border-radius: 3px;
+  margin-inline-end: 6px; vertical-align: -1px;
+  outline: 1px solid rgba(0, 0, 0, .25);
+}
+
+/* 2.2.2 Pause, Stop, Hide — the animated flow dashes on the map run
+   indefinitely, so there has to be a way to stop them. */
+.a11y-toggle {
+  display: flex; align-items: center; gap: 7px; width: 100%;
+  margin-top: 10px; padding: 6px 9px;
+  border: 1px solid var(--line-strong); border-radius: 9px;
+  background: var(--card); color: var(--ink);
+  font: 600 12px 'Heebo', sans-serif; cursor: pointer; text-align: start;
+}
+.a11y-toggle:hover { background: var(--pink-soft); }
+.a11y-toggle[aria-pressed="true"] { background: var(--pink-soft); border-color: var(--pink-text); }
+.motion-paused .flow-anim { animation: none !important; }
+
+/* 2.3.3 / respect the operating-system setting without being asked */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .001ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important; scroll-behavior: auto !important;
+  }
+  .nav__item:hover { transform: none; }
+  .post-card:hover { transform: none; }
+}
+
+/* 2.1.1 Keyboard — the map legend rows filter the map, so they are buttons
+   now. This keeps the look they had as divs. */
+.legend-item {
+  width: 100%; border: 0; background: transparent; color: var(--ink);
+  font: 500 12px 'Heebo', sans-serif; text-align: start;
+}
+.legend-reset {
+  border: 0; background: transparent; font: 600 12px 'Heebo', sans-serif;
+  width: 100%; padding: 0;
+}
+
+/* 1.3.1 Info and Relationships — a group of statistics is a list, and each
+   figure is read with its own label rather than as a loose number. */
+.kpi-strip { list-style: none; padding: 0; margin: 0 0 22px; }
+.kpi-strip .kpi { margin: 0; }
+
+/* 2.4.4 Link Purpose — "opens in a new window" belongs in the link's name */
+.post-card__meta .sr-only { position: absolute !important; }
+
+/* 4.1.3 Status Messages — the live region that announces a view change */
+.a11y-announcer {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+
+/* 2.4.3 Focus Order — the off-canvas drawer kept its links in the tab order
+   while invisible, so keyboard users tabbed into a menu they could not see. */
+@media (max-width: 880px) {
+  .sidebar { visibility: hidden; transition: transform .25s, visibility .25s; }
+  .sidebar.open { visibility: visible; }
+}
+
+/* ---------- Accessibility statement page ---------- */
+.a11y-page { max-width: 760px; }
+.a11y-page .card { margin-bottom: 18px; }
+.a11y-page h2 { font-size: 18px; color: var(--green); margin: 0 0 10px; }
+.a11y-page h3 { font-size: 15px; color: var(--ink); margin: 18px 0 6px; }
+.a11y-page p, .a11y-page li { font-size: 14.5px; line-height: 1.65; }
+.a11y-page ul { margin: 6px 0; padding-inline-start: 22px; }
+.a11y-page a { color: var(--pink-text); }
+.a11y-page dl { margin: 0; }
+.a11y-page dt { font-weight: 700; margin-top: 10px; }
+.a11y-page dd { margin: 2px 0 0; color: var(--ink); }
+.a11y-todo {
+  background: #fff6e0; border: 1px solid #c8a63a; border-radius: 10px;
+  padding: 10px 13px; font-size: 13.5px; color: #6b5313;
+}
+
+/* 1.4.12 Text Spacing — nothing clips when a reader overrides spacing */
+.kpi__label, .card__title, .post-card__text { overflow-wrap: break-word; }
+
+/* Windows high-contrast / forced-colours: keep state visible when the author's
+   colours are discarded. */
+@media (forced-colors: active) {
+  .nav__item.active, .seg-btn.active { forced-color-adjust: none; background: Highlight; color: HighlightText; }
+  .kpi, .card { border: 1px solid CanvasText; }
+  .series-dot { forced-color-adjust: none; }
+}
+
+/* The accessibility statement must be reachable from anywhere (תקנה 35ה asks
+   for a prominent place), so it lives in the sidebar footer, which is on every
+   screen. */
+.sidebar__footer p { margin: 0 0 8px; }
+.nav__a11y-link {
+  display: inline-block; color: var(--pink-text); font-size: 12px;
+  font-weight: 600; text-decoration: underline; border-radius: 6px;
+}
+.nav__a11y-link:hover { color: var(--ink); }
+
+/* The white halo in the global focus rule is set with :where(), which has no
+   specificity, so a component that sets its own box-shadow (an active tab, an
+   active nav pill) would win and leave the ring with no light edge. These two
+   restate it at class specificity. The dark outline alone already measures
+   3.94:1 on --pink-strong, so this is belt and braces, not the only defence. */
+.seg-btn:focus-visible, .nav__item:focus-visible, .legend-item:focus-visible {
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, .95);
 }

@@ -10,6 +10,9 @@ const App = {
     'items-time': () => ItemsTimeView.init(App.data),
     weights: () => WeightsView.init(App.data),
     social: () => SocialView.init(App.data),
+    // Static content: nothing to initialise, but it has to be a known
+    // route or #accessibility would silently land on the home map.
+    accessibility: () => {},
   },
 };
 
@@ -64,7 +67,9 @@ function kpiCard(val, label, green) {
   const v = m ? `${m[1]}<span class="kpi__unit">${m[2]}</span>` : val;
   // very long values ("161,550 ק\"ג") step down a size so they still fit a narrow card
   const long = String(val).replace(/<[^>]*>/g, '').length >= 10;
-  return `<div class="kpi ${green ? 'kpi--green' : ''}"><div class="kpi__val${long ? ' kpi__val--long' : ''}">${v}</div><div class="kpi__label">${label}</div></div>`;
+  // <li>, because the strip around it is a <ul>: a screen reader then says
+  // "list, 6 items" instead of running six unrelated numbers together.
+  return `<li class="kpi ${green ? 'kpi--green' : ''}"><div class="kpi__val${long ? ' kpi__val--long' : ''}">${v}</div><div class="kpi__label">${label}</div></li>`;
 }
 
 async function loadData() {
@@ -90,8 +95,22 @@ function showView(name) {
     App.initialized[name] = true;
   }
   // close mobile sidebar
-  document.getElementById('sidebar').classList.remove('open');
+  closeSidebar();
+  // 2.4.2 / 4.1.3 / 2.4.8 — see a11y.js
+  A11y.onView(name);
+  // KPI strips and post lists are written after the view initialises, so any
+  // data-tip inside them needs its off-screen copy adding now.
+  A11y.exposeTips(document.getElementById('view-' + name));
+}
+
+// 1.3.2 Meaningful Sequence + 2.4.3 Focus Order: the drawer is closed from
+// several places, and each one has to put the button's state back as well.
+function closeSidebar() {
+  const sidebar = document.getElementById('sidebar');
+  const toggle = document.getElementById('menuToggle');
+  sidebar.classList.remove('open');
   document.querySelector('.sidebar__scrim')?.classList.remove('show');
+  if (toggle) toggle.setAttribute('aria-expanded', 'false');
 }
 
 function router() {
@@ -105,13 +124,24 @@ document.addEventListener('DOMContentLoaded', async () => {
   const scrim = document.createElement('div');
   scrim.className = 'sidebar__scrim';
   document.body.appendChild(scrim);
-  document.getElementById('menuToggle').addEventListener('click', () => {
-    sidebar.classList.toggle('open');
-    scrim.classList.toggle('show');
+  const toggle = document.getElementById('menuToggle');
+  toggle.addEventListener('click', () => {
+    const open = !sidebar.classList.contains('open');
+    sidebar.classList.toggle('open', open);
+    scrim.classList.toggle('show', open);
+    // 4.1.2: the button's name says "menu"; aria-expanded is what says whether
+    // the menu is currently open.
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) sidebar.querySelector('.nav__item')?.focus();
   });
-  scrim.addEventListener('click', () => {
-    sidebar.classList.remove('open');
-    scrim.classList.remove('show');
+  scrim.addEventListener('click', closeSidebar);
+  // 2.1.2 No Keyboard Trap: Escape closes the drawer and hands focus back to
+  // the button that opened it, so the keyboard never ends up inside a panel
+  // that is sliding off-screen.
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !sidebar.classList.contains('open')) return;
+    closeSidebar();
+    toggle.focus();
   });
 
   await loadData();
@@ -120,8 +150,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     const d = new Date(App.data.kpis.updated);
     document.getElementById('lastUpdated').textContent =
       'עודכן: ' + d.toLocaleDateString('he-IL');
+    document.getElementById('lastUpdated')
+      .setAttribute('aria-label', 'הנתונים עודכנו בתאריך ' + d.toLocaleDateString('he-IL'));
   }
 
+  A11y.init();
   window.addEventListener('hashchange', router);
   router();
 });
@@ -140,6 +173,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       tipEl = document.createElement('div');
       tipEl.className = 'tip-pop';
       tipEl.setAttribute('role', 'tooltip');
+      tipEl.addEventListener('mouseleave', hide);
       tipEl.hidden = true;
       document.body.appendChild(tipEl);
     }
@@ -162,12 +196,19 @@ document.addEventListener('DOMContentLoaded', async () => {
     el.style.top = `${top}px`;
   };
   const hide = () => { if (tipEl) tipEl.hidden = true; current = null; };
+  // 1.4.13 Dismissable: the note can be closed from the keyboard without
+  // moving focus, so it can never sit on top of the thing it explains.
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && tipEl && !tipEl.hidden) { e.stopPropagation(); hide(); }
+  });
   const tipOf = (e) => (e.target && e.target.closest ? e.target.closest('[data-tip]') : null);
 
   document.addEventListener('mouseover', (e) => { const t = tipOf(e); if (t) show(t); });
   document.addEventListener('mouseout', (e) => {
     const t = tipOf(e);
-    if (t && !t.contains(e.relatedTarget)) hide();
+    // 1.4.13 Hoverable: moving the pointer onto the note itself must not close
+    // it — someone magnifying the screen reads the note by travelling over it.
+    if (t && !t.contains(e.relatedTarget) && e.relatedTarget !== tipEl) hide();
   });
   document.addEventListener('focusin', (e) => { const t = tipOf(e); if (t) show(t); });
   document.addEventListener('focusout', (e) => { if (tipOf(e)) hide(); });

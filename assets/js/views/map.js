@@ -147,15 +147,21 @@ const MapView = (() => {
   }
 
   function updateLegendUI() {
+    // 1.4.3 Contrast: the dimming used to be 0.4 opacity, which drops this
+    // text to 2.21:1 — unreadable, and these rows are still operable while
+    // dimmed. 0.7 measures 4.81:1 and still reads as "not the active filter".
+    const DIM = '0.7';
     document.querySelectorAll('#mapLegend .legend-item[data-type="location"]').forEach((it) => {
       const on = filters.location === it.dataset.value;
       it.classList.toggle('active-filter', on);
-      it.style.opacity = filters.location && !on ? '0.4' : '1';
+      it.setAttribute('aria-pressed', on ? 'true' : 'false');
+      it.style.opacity = filters.location && !on ? DIM : '1';
     });
     document.querySelectorAll('#mapLegend .legend-item[data-type="thickness"]').forEach((it) => {
       const on = filters.thickness === it.dataset.value;
       it.classList.toggle('active-filter', on);
-      it.style.opacity = filters.thickness && !on ? '0.4' : '1';
+      it.setAttribute('aria-pressed', on ? 'true' : 'false');
+      it.style.opacity = filters.thickness && !on ? DIM : '1';
     });
     const reset = document.getElementById('mapReset');
     if (reset) reset.style.display = filters.location || filters.thickness ? 'block' : 'none';
@@ -176,19 +182,24 @@ const MapView = (() => {
     el.innerHTML = `
       <div class="legend-mode">
         <span class="legend-mode__label" id="mapModeLabel">${out ? 'מוצא החפץ' : 'יעד החפץ'}</span>
-        <button class="legend-mode__btn" id="mapModeBtn" title="החלפת כיוון">${out ? '↗︎ יוצא' : '↙︎ נכנס'}</button>
+        <button type="button" class="legend-mode__btn" id="mapModeBtn"
+          aria-describedby="mapModeLabel">${out ? '↗︎ יוצא' : '↙︎ נכנס'}<span class="sr-only"> — החלפת כיוון בין פריטים יוצאים לנכנסים</span></button>
       </div>
-      <h4>מקרא (לחץ לסינון)</h4>
+      <h2>מקרא (לחצו לסינון)</h2>
       ${cities.map((o) => `
-        <div class="legend-item" data-type="location" data-value="${o}">
-          <span class="legend-dot" style="background:${locColors[o]}"></span><span>${o}</span>
-        </div>`).join('')}
+        <button type="button" class="legend-item" aria-pressed="false" data-type="location" data-value="${o}">
+          <span class="legend-dot" style="background:${locColors[o]}" aria-hidden="true"></span><span>${o}</span>
+        </button>`).join('')}
       <hr class="legend-hr">
-      <h4>עובי קו (כמות)</h4>
-      <div class="legend-item" data-type="thickness" data-value="low"><span class="legend-dot" style="height:3px"></span><span>1–10</span></div>
-      <div class="legend-item" data-type="thickness" data-value="medium"><span class="legend-dot" style="height:6px"></span><span>11–50</span></div>
-      <div class="legend-item" data-type="thickness" data-value="high"><span class="legend-dot" style="height:10px"></span><span>50+</span></div>
-      <div id="mapReset" class="legend-reset">נקה סינון</div>`;
+      <h2>עובי קו (כמות)</h2>
+      <button type="button" class="legend-item" aria-pressed="false" data-type="thickness" data-value="low"><span class="legend-dot" style="height:3px" aria-hidden="true"></span><span>1–10</span></button>
+      <button type="button" class="legend-item" aria-pressed="false" data-type="thickness" data-value="medium"><span class="legend-dot" style="height:6px" aria-hidden="true"></span><span>11–50</span></button>
+      <button type="button" class="legend-item" aria-pressed="false" data-type="thickness" data-value="high"><span class="legend-dot" style="height:10px" aria-hidden="true"></span><span>50+</span></button>
+      <button type="button" id="mapReset" class="legend-reset">נקה סינון</button>
+      <!-- 2.2.2 Pause, Stop, Hide: the flow lines animate indefinitely -->
+      <button type="button" id="mapMotionBtn" class="a11y-toggle" aria-pressed="false">
+        <span aria-hidden="true">⏸</span><span id="mapMotionLabel">עצירת האנימציה</span>
+      </button>`;
 
     el.querySelectorAll('.legend-item').forEach((it) =>
       it.addEventListener('click', () => {
@@ -201,6 +212,19 @@ const MapView = (() => {
     document.getElementById('mapReset').addEventListener('click', () => {
       filters.location = null; filters.thickness = null; updateMapVisibility();
     });
+    // 2.2.2: stopping the animation is a CSS class on <body>, so it survives a
+    // legend rebuild and applies to every animated line at once.
+    const motionBtn = document.getElementById('mapMotionBtn');
+    const paintMotion = () => {
+      const paused = document.body.classList.contains('motion-paused');
+      motionBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+      document.getElementById('mapMotionLabel').textContent = paused ? 'הפעלת האנימציה' : 'עצירת האנימציה';
+    };
+    motionBtn.addEventListener('click', () => {
+      document.body.classList.toggle('motion-paused');
+      paintMotion();
+    });
+    paintMotion();
     document.getElementById('mapModeBtn').addEventListener('click', () => {
       filters.viewMode = filters.viewMode === 'outbound' ? 'inbound' : 'outbound';
       filters.location = null;
@@ -251,6 +275,9 @@ const MapView = (() => {
           + `<div class="vol-row"><span>משקל</span><b>${fmt(r.weightTon)} טון</b></div>`
         );
       L.marker([loc.lat, loc.lng], {
+        // keyboard: false — a label is not a control. These were focusable with
+        // no accessible name, so tabbing the map hit a run of silent stops.
+        keyboard: false,
         icon: L.divIcon({ className: 'location-label', html: r.name, iconSize: [90, 18], iconAnchor: [45, -8] }),
       }).addTo(volumeMap);
     });
@@ -288,6 +315,48 @@ const MapView = (() => {
     });
   }
 
+  /* 1.1.1 Non-text Content — the maps' text alternative.
+     A pan-and-zoom map cannot be made to read out loud usefully, and the
+     honest answer is not a one-line summary ("a map of the Negev") but the
+     same numbers the map was drawn from. Both tables are built from the very
+     arrays that feed the markers, so they cannot drift out of step with it. */
+  function buildDataTables(data) {
+    const view = document.getElementById('view-home');
+    if (!view) return;
+    let host = document.getElementById('homeMapData');
+    if (!host) {
+      host = document.createElement('div');
+      host.id = 'homeMapData';
+      view.appendChild(host);
+    }
+
+    const rows = [...(data.flows || [])]
+      .sort((a, b) => (b.count || 0) - (a.count || 0))
+      .map((f) => [f.from, f.to, f.count || 0, f.items || 0]);
+    A11y.dataTable({
+      id: 'chartdata-map-flows', host,
+      caption: 'מסלולי מסירה בין יישובים — מוצא, יעד, מספר התנועות ומספר החפצים בכל מסלול',
+      columns: ['מוצא', 'יעד', 'תנועות', 'חפצים'],
+      rows,
+      label: 'הצג את נתוני מסלולי המסירה כטבלה',
+    });
+
+    const byCity = (kpiData && kpiData.byCity) || {};
+    const volRows = Object.entries(byCity)
+      .map(([name, v]) => ({ name, ...(v.out || {}) }))
+      .filter((r) => r.deliveries > 0)
+      .sort((a, b) => b.deliveries - a.deliveries)
+      .map((r) => [r.name, r.deliveries || 0, r.items || 0, r.weightTon != null ? r.weightTon : '—']);
+    A11y.dataTable({
+      id: 'chartdata-map-volume', host,
+      caption: 'כמויות שיצאו מכל יישוב — מסירות, חפצים ומשקל בטונות. '
+        + 'הטבלה כוללת גם יישובים שאין להם מיקום על המפה.',
+      columns: ['יישוב', 'מסירות', 'חפצים', 'משקל (טון)'],
+      rows: volRows,
+      label: 'הצג את נתוני הכמויות לפי יישוב כטבלה',
+    });
+  }
+
   function init(data) {
     kpiData = data.kpis || {};
     renderKpis(null);
@@ -318,6 +387,7 @@ const MapView = (() => {
           updateMapVisibility();
         });
       L.marker([loc.lat, loc.lng], {
+        keyboard: false,
         icon: L.divIcon({ className: 'location-label', html: key, iconSize: [90, 18], iconAnchor: [45, -8] }),
       }).addTo(map);
     });
@@ -325,6 +395,7 @@ const MapView = (() => {
     buildLegend();
     drawFlows();
     wireTabs();
+    buildDataTables(data);
     setTimeout(() => map.invalidateSize(), 200);
   }
 

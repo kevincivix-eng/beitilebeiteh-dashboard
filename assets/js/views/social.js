@@ -52,32 +52,65 @@ const SocialView = (() => {
     return 'פוסט';
   };
 
+  // 1.1.1 Non-text Content: a post's figures used to be an emoji and a number
+  // ("👁 79"), which a screen reader reads out as "eye 79" — or, depending on
+  // the voice, as nothing at all. The emoji stays exactly as it was for sighted
+  // readers but is hidden from assistive technology, and the word it stood for
+  // is spelled out next to the number instead.
+  const REACT_NAME = {
+    like: 'אהבתי', love: 'לב', care: 'חיבוק', haha: 'חחח',
+    wow: 'וואו', sorry: 'עצוב', anger: 'כועס',
+  };
+  // 3.1.2 Language of Parts: the page is Hebrew and the posts are Arabic. Left
+  // unmarked, a Hebrew voice reads Arabic text letter by letter.
+  const langOf = (t) => (/[\u0600-\u06FF]/.test(t || '') ? 'ar' : 'he');
+
   function postCard(p, net) {
     const thumb = p.image
+      // 1.1.1: decorative on purpose. The image comes from Meta with no
+      // alternative text of its own, and the post's text sits right beside it —
+      // inventing a description here would be guessing at someone's photo.
       ? `<img src="${p.image}" alt="" loading="lazy" />`
-      : (net === 'instagram' ? '📸' : '📘');
-    const m = (icon, v, suf) => (v != null ? `<span>${icon} <b>${fmt(v)}${suf || ''}</b></span>` : '');
+      : `<span aria-hidden="true">${net === 'instagram' ? '📸' : '📘'}</span>`;
+    const m = (icon, name, v, suf) => (v != null
+      ? `<span><span aria-hidden="true">${icon}</span> <b>${fmt(v)}${suf || ''}</b>`
+        + `<span class="sr-only"> ${name}</span></span>`
+      : '');
     const reacts = p.reactions
       ? Object.entries(p.reactions).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1])
-        .slice(0, 4).map(([k, v]) => `${REACT_EMOJI[k] || '👍'}${fmt(v)}`).join(' ')
+        .slice(0, 4).map(([k, v]) => `<span aria-hidden="true">${REACT_EMOJI[k] || '👍'}</span>${fmt(v)}`
+          + `<span class="sr-only"> ${REACT_NAME[k] || 'תגובות'} </span>`).join(' ')
       : '';
+    const reachName = net === 'facebook' ? 'צופים ייחודיים' : 'חשיפה';
     const meta = [
+      // data-tip-sr="skip": the note is already spelled out in the sr-only
+      // label below, and a11y.js would otherwise read it a second time.
       p.reach != null
-        ? `<span data-tip="${net === 'facebook' ? 'צופים ייחודיים' : 'Reach'}">👁 <b>${fmt(p.reach)}</b></span>` : '',
-      m('▶️', p.plays || p.videoViews), m('⏱', p.avgWatchSec, ' שנ׳'),
-      p.watchMin != null ? `<span>🎬 <b>${fmt(p.watchMin)} דק׳</b></span>` : '',
-      reacts ? `<span>${reacts}</span>` : m('❤️', p.likes),
-      m('💬', p.comments), m('🔖', p.saves), m('🔁', p.shares), m('🖱', p.clicks),
+        ? `<span data-tip="${net === 'facebook' ? 'צופים ייחודיים' : 'Reach'}" data-tip-sr="skip">`
+          + `<span aria-hidden="true">👁</span> <b>${fmt(p.reach)}</b>`
+          + `<span class="sr-only"> ${reachName}</span></span>` : '',
+      m('▶️', 'צפיות', p.plays || p.videoViews),
+      m('⏱', 'זמן צפייה ממוצע', p.avgWatchSec, ' שנ׳'),
+      p.watchMin != null
+        ? `<span><span aria-hidden="true">🎬</span> <b>${fmt(p.watchMin)} דק׳</b>`
+          + '<span class="sr-only"> סך זמן צפייה</span></span>' : '',
+      reacts ? `<span>${reacts}</span>` : m('❤️', 'לייקים', p.likes),
+      m('💬', 'תגובות', p.comments), m('🔖', 'שמירות', p.saves),
+      m('🔁', 'שיתופים', p.shares), m('🖱', 'קליקים', p.clicks),
       net === 'instagram' && p.reach > 0
-        ? `<span data-tip="שיעור מעורבות">📊 <b>${engRate(p.engagement || 0, p.reach)}%</b></span>` : '',
+        ? `<span data-tip="שיעור מעורבות" data-tip-sr="skip">`
+          + `<span aria-hidden="true">📊</span> <b>${engRate(p.engagement || 0, p.reach)}%</b>`
+          + '<span class="sr-only"> שיעור מעורבות</span></span>' : '',
     ].filter(Boolean).join('');
+    const text = (p.text || '—').replace(/</g, '&lt;');
     return `<a class="post-card" href="${p.link || '#'}" target="_blank" rel="noopener">
       <div class="post-card__thumb">${thumb}</div>
       <div class="post-card__body">
-        <p class="post-card__text">${(p.text || '—').replace(/</g, '&lt;')}</p>
+        <p class="post-card__text" lang="${langOf(p.text)}">${text}</p>
         <div class="post-card__meta">${meta || '<span>—</span>'}</div>
         <div class="post-card__date"><span class="post-type">${contentType(p, net)}</span> · ${shortDate(p.date)} · מעורבות ${fmt(p.engagement)}</div>
       </div>
+      <span class="sr-only">(הפוסט נפתח בחלון חדש)</span>
     </a>`;
   }
 
@@ -95,7 +128,10 @@ const SocialView = (() => {
         // of the page's content — close to reach, but not the same definition,
         // so it is labelled for what it is rather than as "Reach".
         (acct.reach28 != null
-          ? kpiCard(fmt(acct.reach28), net === 'facebook' ? 'צופים ייחודיים (28 ימים)' : 'Reach (28 ימים)')
+          ? kpiCard(fmt(acct.reach28), net === 'facebook'
+            ? 'צופים ייחודיים (28 ימים)'
+            // 3.1.2 Language of Parts: an English word inside a Hebrew label
+            : '<span lang="en">Reach</span> (28 ימים)')
           : '') +
         (acct.engagement28 ? kpiCard(fmt(acct.engagement28), 'מעורבות (28 ימים)', true) : '') +
         (acct.profileVisits28 ? kpiCard(fmt(acct.profileVisits28), 'כניסות לפרופיל (28 ימים)') : '') +
