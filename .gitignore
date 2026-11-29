@@ -27,3 +27,9 @@ wa-live-data/
 # to, so they can be identified. This repo is published in full by
 # upload-pages-artifact (path: .) — anything here would land on the open web.
 /wa-live-photos/
+
+# Local working file for the vision pass. It holds absolute paths to the
+# chat exports on whichever machine ran make-sheets.js, and the group names.
+# Nothing on the site reads it and CI never builds it, so it has no business
+# being published.
+/data/whatsapp/vision-todo.json
