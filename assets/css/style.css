@@ -138,7 +138,28 @@ html, body {
 .card__title { margin: 0 0 16px; font-size: 16px; font-weight: 700; color: var(--ink); }
 .card canvas { max-height: 360px; }
 .card--map { padding: 0; overflow: hidden; position: relative; }
-#map { height: 100%; min-height: 0; width: 100%; background: var(--cream); }
+
+/* The maps are sized by flex, not by `height: 100%`.
+ *
+ * #view-home used to carry `height: calc(100vh - 32px)`. That was changed to
+ * min-height so enlarged text can never be clipped (1.4.10 Reflow) — and it
+ * silently collapsed both maps to zero. A percentage height resolves against
+ * the parent's height only when that height is definite; once the view was
+ * sized by its content, `height: 100%` on the map became `auto`, which for an
+ * empty div is 0. Leaflet then laid the world out against a 0px viewport and
+ * put every marker at x = -15516, so the card rendered blank with the legend
+ * floating over nothing.
+ *
+ * Positioning it absolutely is not an option: Leaflet writes
+ * `position: relative` inline on its container, which no stylesheet rule can
+ * override. So the card becomes the flex container and the map the flex item,
+ * and the height comes from `align-items: stretch` with no percentage in the
+ * chain at all. min-height on the card is the floor that keeps a short
+ * viewport from collapsing it again. */
+#map, #volumeMap {
+  flex: 1 1 auto; height: auto; min-height: 0; width: auto;
+  background: var(--cream);
+}
 
 /* Home view fills the viewport so the map reaches the bottom edge of the page */
 .main { padding-bottom: 0; }
@@ -150,10 +171,9 @@ html, body {
      instead of overflowing a fixed box. */
   min-height: calc(100vh - 32px); padding-bottom: 0;
 }
-#view-home .card--map { flex: 1; min-height: 0; }
+#view-home .card--map { flex: 1; min-height: 420px; display: flex; }
 #view-home .card--map[hidden] { display: none; }
 #view-home .seg-toggle--tabs { margin-bottom: 12px; align-self: flex-start; }
-#volumeMap { height: 100%; min-height: 0; width: 100%; background: var(--cream); }
 .vol-row { display: flex; justify-content: space-between; gap: 18px; font-size: 13px; padding: 3px 0; }
 .vol-row b { font-variant-numeric: tabular-nums; }
 .vol-note {
