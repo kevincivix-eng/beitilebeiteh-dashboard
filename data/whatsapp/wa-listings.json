@@ -1,12 +1,12 @@
 {
- "generated": "2026-11-19T06:42:10.028Z",
- "blocks": 6447,
- "listings": 3476,
- "nonListings": 2971,
- "cityResolved": 2240,
- "cityInherited": 583,
- "itemsResolved": 2556,
- "unidentified": 920,
+ "generated": "2026-11-29T11:07:34.755Z",
+ "blocks": 6544,
+ "listings": 3562,
+ "nonListings": 2982,
+ "cityResolved": 2304,
+ "cityInherited": 595,
+ "itemsResolved": 2649,
+ "unidentified": 913,
  "lexiconEntries": 65,
  "data": [
   {
@@ -6565,7 +6565,7 @@
    "blockCount": 1,
    "needsReview": false,
    "mediaCount": 8,
-   "rawText": "صبايا بدي انشر احذية بنمر مختلفة 🙋‍♀️ رجاءاً كل وحدة مش بحاجتهن ما تبعث للصبية خلينا نعطي المجال للعائلات والأمهات الي فعلاً بحاجه الاستلام مجاني من عرعرة الي معنيه فيهن تتواصل مع الاخت 👈🏻‪+972 [טלפון] 39"
+   "rawText": "صبايا بدي انشر احذية بنمر مختلفة 🙋‍♀️ رجاءاً كل وحدة مش بحاجتهن ما تبعث للصبية خلينا نعطي المجال للعائلات والأمهات الي فعلاً بحاجه الاستلام مجاني من عرعرة الي معنيه فيهن تتواصل مع الاخت 👈🏻‪+[טלפון] 39"
   },
   {
    "id": "wa-2025-09-16-140959-1",
@@ -10850,7 +10850,7 @@
    "blockCount": 1,
    "needsReview": false,
    "mediaCount": 2,
-   "rawText": "تم الحجز 052287274754 כרטיס איש קשר הושמט כרטיס איש קשר הושמט"
+   "rawText": "تم الحجز [טלפון]54 כרטיס איש קשר הושמט כרטיס איש קשר הושמט"
   },
   {
    "id": "wa-2025-10-03-142852-1",
@@ -13888,6 +13888,7 @@
     2
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 2,
@@ -15454,6 +15455,7 @@
     2
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 2,
@@ -16001,6 +16003,7 @@
     2
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 2,
@@ -18137,12 +18140,13 @@
     2
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 2,
    "needsReview": false,
    "mediaCount": 3,
-   "rawText": "مسا الخير عندي لبس جيل ثلاث سنين بنات واربعه وخمس سنين ولد اربع سنين لبس كويس انا من حوره الي معنيه ومتاكده تحكي معاي 05068686503 وعندي فستاين للمناسبات كمان الي معنيه وبدها تحكي معاي"
+   "rawText": "مسا الخير عندي لبس جيل ثلاث سنين بنات واربعه وخمس سنين ولد اربع سنين لبس كويس انا من حوره الي معنيه ومتاكده تحكي معاي [טלפון]3 وعندي فستاين للمناسبات كمان الي معنيه وبدها تحكي معاي"
   },
   {
    "id": "wa-2025-10-24-185226-1",
@@ -20449,12 +20453,12 @@
     2
    ],
    "mergedBy": [
-    "time"
+    "phone"
    ],
    "blockCount": 2,
    "needsReview": false,
    "mediaCount": 4,
-   "rawText": "35 35 39 40 [טלפון] الاخت من حوره"
+   "rawText": "3[טלפון]02543429 الاخت من حوره"
   },
   {
    "id": "wa-2025-11-06-155111-1",
@@ -21382,6 +21386,7 @@
     2
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 2,
@@ -24060,7 +24065,7 @@
    "blockCount": 1,
    "needsReview": false,
    "mediaCount": 10,
-   "rawText": "صبايا الاستلام من حوره [טלפון] [טלפון] الاستلام من حوره"
+   "rawText": "صبايا الاستلام من حوره [טלפון][טלפון] الاستلام من حوره"
   },
   {
    "id": "wa-2025-11-21-175612-1",
@@ -26227,12 +26232,13 @@
     2
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 2,
    "needsReview": false,
    "mediaCount": 3,
-   "rawText": "صباح الخير موجود عندي لبس نمره ميديوم سمول فساتين وتايسات ولبس ازلام وكنادر 27 26 37 الي متاكده وبدها تستلم بسرعه [טלפון] [טלפון] من حوره"
+   "rawText": "صباح الخير موجود عندي لبس نمره ميديوم سمول فساتين وتايسات ولبس ازلام وكنادر 27 26 37 الي متاكده وبدها تستلم بسرعه [טלפון][טלפון] من حوره"
   },
   {
    "id": "wa-2025-12-03-120525-1",
@@ -27491,6 +27497,7 @@
     2
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 2,
@@ -29077,6 +29084,7 @@
     2
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 2,
@@ -32878,6 +32886,7 @@
     2
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 2,
@@ -33952,12 +33961,13 @@
     2
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 2,
    "needsReview": false,
    "mediaCount": 2,
-   "rawText": "من التل كندا للبنات 25 26 [טלפון] تواصلن مع الصبيه"
+   "rawText": "من التل كندا للبنات 2[טלפון]3380 تواصلن مع الصبيه"
   },
   {
    "id": "wa-2026-01-19-200003-2",
@@ -34883,6 +34893,7 @@
     2
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 2,
@@ -35509,12 +35520,13 @@
     2
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 2,
    "needsReview": false,
    "mediaCount": 2,
-   "rawText": "סרטון הווידאו הושמט مرحبا موجود جلي الاستلام من التل المعنيه تيعت عهاذا الرقم تلفون [טלפון] [טלפון] لتواصل انحجزن"
+   "rawText": "סרטון הווידאו הושמט مرحبا موجود جلي الاستلام من التل المعنيه تيعت عهاذا الرقم تلفون [טלפון][טלפון] لتواصل انحجزن"
   },
   {
    "id": "wa-2026-01-28-200549-1",
@@ -44531,7 +44543,7 @@
    "blockCount": 3,
    "needsReview": false,
    "mediaCount": 1,
-   "rawText": "مرحبا موجود كيس احذيه نمر 34 35 26 30 36 33 29 32 27 31 26 28 +تجاليد كتب+ اكلاليل بنات(أطواق) [טלפון]"
+   "rawText": "مرحبا موجود كيس احذيه نمر 34 3[טלפון] 29 32 27 31 26 28 +تجاليد كتب+ اكلاليل بنات(أطواق) [טלפון]"
   },
   {
    "id": "wa-2026-02-26-182021-3",
@@ -46446,13 +46458,12 @@
     3
    ],
    "mergedBy": [
-    "phone",
-    "time"
+    "phone"
    ],
    "blockCount": 3,
    "needsReview": false,
    "mediaCount": 3,
-   "rawText": "[טלפון] [טלפון] عرعره"
+   "rawText": "[טלפון][טלפון] عرعره"
   },
   {
    "id": "wa-2026-03-07-143913-1",
@@ -48420,6 +48431,7 @@
     3
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 3,
@@ -51108,6 +51120,7 @@
     3
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 3,
@@ -54290,7 +54303,7 @@
     3
    ],
    "mergedBy": [
-    "time"
+    "phone"
    ],
    "blockCount": 3,
    "needsReview": false,
@@ -57321,7 +57334,7 @@
    "blockCount": 3,
    "needsReview": false,
    "mediaCount": 4,
-   "rawText": "حافات تنجيد ايد للحابه تاخذهن من شقيب السلام شوفي اذا حدا بدو ياه بس بدون فرشه وناقص براغي الاستلام اليوم كسيفه [טלפון] الي بدها تحجز تمون متأكده تروح تأخذه اليوم السلام عليكم عندي 15 مخده صغيره للكنب وعربايه وسركل للبيبي وحاف وسدين لتخت بيبي 05251404446 ام جود *ملاحضه صغيره لو سمحتو الي بدها تحجزهن اليوم بدها تيجي تاخذهن وتكون جديده ما بدي اخليهن عند ولا يوم … عرعره النقب"
+   "rawText": "حافات تنجيد ايد للحابه تاخذهن من شقيب السلام شوفي اذا حدا بدو ياه بس بدون فرشه وناقص براغي الاستلام اليوم كسيفه [טלפון] الي بدها تحجز تمون متأكده تروح تأخذه اليوم السلام عليكم عندي 15 مخده صغيره للكنب وعربايه وسركل للبيبي وحاف وسدين لتخت بيبي [טלפון]6 ام جود *ملاحضه صغيره لو سمحتو الي بدها تحجزهن اليوم بدها تيجي تاخذهن وتكون جديده ما بدي اخليهن عند ولا يوم … عرعره النقب"
   },
   {
    "id": "wa-2026-05-01-173733-1",
@@ -58405,6 +58418,7 @@
     3
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 3,
@@ -63766,7 +63780,7 @@
    "blockCount": 2,
    "needsReview": false,
    "mediaCount": 1,
-   "rawText": "38–35–33 [טלפון]"
+   "rawText": "38–3[טלפון]0388"
   },
   {
    "id": "wa-2026-06-08-183006-3",
@@ -63799,7 +63813,7 @@
    "blockCount": 3,
    "needsReview": false,
    "mediaCount": 2,
-   "rawText": "38–35–33 [טלפון] بلبسوا من جيل ١٢ و١٤ وفوق [טלפון]"
+   "rawText": "38–3[טלפון]0388 بلبسوا من جيل ١٢ و١٤ وفوق [טלפון]"
   },
   {
    "id": "wa-2026-06-08-185805-4",
@@ -63827,6 +63841,7 @@
     4
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 4,
@@ -65916,12 +65931,13 @@
     4
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 4,
    "needsReview": false,
    "mediaCount": 2,
-   "rawText": "🌸 صبايا “من بيتي لبيتك” الغاليات 🌸 بدنا نشاركن اليوم بشي مميز ❤️ وراء كل نجاح وخطوة حلوة بالمبادرة، في مجموعة نساء رائعات بيعطن من وقتهن وجهدهن وقلبهن حتى تكبر المبادرة وتوصل لبيوت أكثر ونساء أكثر. اليوم اجتمعنا بيوم تعليمي ملهم، تعلمنا، فكرنا، وتبادلنا أفكار جديدة حتى نكمل المشوار ونكبر الأثر مع بعض 🌿 إذا بتحبن تشوفن تفاصيل أكتر عن يومنا، فوتن ادعمنا على صفحاتنا بالفيسبوك والإنستغرام 📱 https://m.facebook.com/story.php?story_fbid=pfbid0FS1MRXjT55Va19uNCFuyWd2rBJsdcpoX7HecyBnvvqZ6DLndAwA1MPfSenEf38eal&id=61589425828645&mibextid=Nif5oz https://www.instagram.com/p/DZnSqDlFr2f/?img_index=7&igsh=MXNhamNpbzF6ZnhvdQ=="
+   "rawText": "🌸 صبايا “من بيتي لبيتك” الغاليات 🌸 بدنا نشاركن اليوم بشي مميز ❤️ وراء كل نجاح وخطوة حلوة بالمبادرة، في مجموعة نساء رائعات بيعطن من وقتهن وجهدهن وقلبهن حتى تكبر المبادرة وتوصل لبيوت أكثر ونساء أكثر. اليوم اجتمعنا بيوم تعليمي ملهم، تعلمنا، فكرنا، وتبادلنا أفكار جديدة حتى نكمل المشوار ونكبر الأثر مع بعض 🌿 إذا بتحبن تشوفن تفاصيل أكتر عن يومنا، فوتن ادعمنا على صفحاتنا بالفيسبوك والإنستغرام 📱 https://m.facebook.com/story.php?story_fbid=pfbid0FS1MRXjT55Va19uNCFuyWd2rBJsdcpoX7HecyBnvvqZ6DLndAwA1MPfSenEf38eal&id=61[טלפון]645&mibextid=Nif5oz https://www.instagram.com/p/DZnSqDlFr2f/?img_index=7&igsh=MXNhamNpbzF6ZnhvdQ=="
   },
   {
    "id": "wa-2026-06-15-202948-4",
@@ -69692,12 +69708,13 @@
     4
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 4,
    "needsReview": false,
    "mediaCount": 8,
-   "rawText": "السلام عليكم عندي كراسي للسيارة لمن يحتاج من شقيب السلام ٠0527442993 انحجزن"
+   "rawText": "السلام عليكم عندي كراسي للسيارة لمن يحتاج من شقيب السلام ٠[טלפון] انحجزن"
   },
   {
    "id": "wa-2026-06-26-210823-3",
@@ -72339,12 +72356,13 @@
    ],
    "mergedBy": [
     "media",
+    "phone",
     "text"
    ],
    "blockCount": 5,
    "needsReview": false,
    "mediaCount": 3,
-   "rawText": "طاولة \"مكتب\" زاوية رهط مقابل مسجد الفاروق متحام5 [טלפון] الطاولة مش بافضل حال"
+   "rawText": "طاولة \"مكتب\" زاوية رهط مقابل مسجد الفاروق متحام[טלפון]45 الطاولة مش بافضل حال"
   },
   {
    "id": "wa-2026-07-01-131955-4",
@@ -84630,9 +84648,15 @@
    "city": "לקיה",
    "cityInherited": false,
    "cityResolved": true,
-   "items": [],
-   "unidentified": true,
-   "itemSource": null,
+   "items": [
+    {
+     "nameHe": "ארונית",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
    "isListing": true,
    "reserved": false,
    "sender": "ראניה בלאל",
@@ -91916,6 +91940,7 @@
    ],
    "mergedBy": [
     "media",
+    "phone",
     "text"
    ],
    "blockCount": 5,
@@ -96083,12 +96108,12 @@
    ],
    "mergedBy": [
     "media",
-    "time"
+    "phone"
    ],
    "blockCount": 6,
    "needsReview": false,
    "mediaCount": 17,
-   "rawText": "مخدات ومفرش تل السبع رهط +972 [טלפון] [טלפון] احنا من رهط"
+   "rawText": "مخدات ومفرش تل السبع رهط +[טלפון][טלפון] احنا من رهط"
   },
   {
    "id": "wa-2026-08-05-090803-2",
@@ -96357,12 +96382,13 @@
    ],
    "mergedBy": [
     "media",
+    "phone",
     "text"
    ],
    "blockCount": 6,
    "needsReview": false,
    "mediaCount": 7,
-   "rawText": "+972 [טלפון] [טלפון] الله يسعدكي الي ودها تجي تبعث لي ببعث لها ميكوم ما بحجز لوحده وتتأخر فالجيه وفالاخير ما تاخذها السلام عليكم ويعطيكي العافيه في عندي بناطيل نمر كبيرة36 مع بلايز xxl وبناطيل 31|32 ومع بلايزs/m وكنادر نمرة31 شراشف للطاولات"
+   "rawText": "+[טלפון][טלפון] الله يسعدكي الي ودها تجي تبعث لي ببعث لها ميكوم ما بحجز لوحده وتتأخر فالجيه وفالاخير ما تاخذها السلام عليكم ويعطيكي العافيه في عندي بناطيل نمر كبيرة36 مع بلايز xxl وبناطيل 31|32 ومع بلايزs/m وكنادر نمرة31 شراشف للطاولات"
   },
   {
    "id": "wa-2026-08-05-112324-6",
@@ -102805,7 +102831,7 @@
    "blockCount": 6,
    "needsReview": false,
    "mediaCount": 6,
-   "rawText": "انحجزن كتب صف خامس مدرسه الزهراء الابتدائيه [טלפון] موجود هذول نمره 44-45 الي معنيه تجي تاخذهن اليوم رهط [טלפון] [טלפון] شقيب"
+   "rawText": "انحجزن كتب صف خامس مدرسه الزهراء الابتدائيه [טלפון] موجود هذول نمره 44-45 الي معنيه تجي تاخذهن اليوم رهط [טלפון][טלפון] شقيب"
   },
   {
    "id": "wa-2026-08-11-170919-4",
@@ -116111,6 +116137,7 @@
    ],
    "mergedBy": [
     "media",
+    "phone",
     "text"
    ],
    "blockCount": 6,
@@ -118507,7 +118534,7 @@
    "blockCount": 5,
    "needsReview": false,
    "mediaCount": 3,
-   "rawText": "[טלפון] [טלפון]"
+   "rawText": "[טלפון][טלפון]"
   },
   {
    "id": "wa-2026-08-21-143537-3",
@@ -119471,23 +119498,25 @@
    "unidentified": false,
    "itemSource": "text",
    "isListing": true,
-   "reserved": false,
+   "reserved": true,
    "sender": "אם בקר מתנדבת מביתי לביתך",
    "seenInGroups": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ],
    "mergedBy": [
     "media",
+    "phone",
     "text"
    ],
-   "blockCount": 5,
-   "needsReview": false,
+   "blockCount": 11,
+   "needsReview": true,
    "mediaCount": 3,
-   "rawText": "انجليزي كتاب +كراس عبراني الكنز كراس انطلاقة مسارات زائد العلوم والكيمياء دين عربي لصف تاسع هندسة المعالي التربية السلامية الفيزياء والتكنولوجيا المعالي جزء الاول فصول في تاريخ السلام تل السبع والاعدادي النخيل [טלפון] [טלפון] رهط"
+   "rawText": "انجليزي كتاب +كراس عبراني الكنز كراس انطلاقة مسارات زائد العلوم والكيمياء دين عربي لصف تاسع هندسة المعالي التربية السلامية الفيزياء والتكنولوجيا المعالي جزء الاول فصول في تاريخ السلام تل السبع والاعدادي النخيل [טלפון][טלפון] رهط"
   },
   {
    "id": "wa-2026-08-22-133740-6",
@@ -119523,7 +119552,7 @@
    "blockCount": 5,
    "needsReview": false,
    "mediaCount": 9,
-   "rawText": "انشري اذا حد وده اياهن 05426399723 رهط السلام عليكم امانه انشري هذول إذا حد بدي اياهن مريم رقم الهاتف[טלפון] كتب للصف الأول مدرسة الزهراء حوره كتب لاتوأم...وضعهن كثير كويس[טלפון]"
+   "rawText": "انشري اذا حد وده اياهن [טלפון]3 رهط السلام عليكم امانه انشري هذول إذا حد بدي اياهن مريم رقم الهاتف[טלפון] كتب للصف الأول مدرسة الزهراء حوره كتب لاتوأم...وضعهن كثير كويس[טלפון]"
   },
   {
    "id": "wa-2026-08-22-134029-1",
@@ -119553,12 +119582,13 @@
    ],
    "mergedBy": [
     "media",
+    "phone",
     "text"
    ],
    "blockCount": 5,
    "needsReview": false,
    "mediaCount": 10,
-   "rawText": "رهط للمعاينة بدون اتصال بس رسايل [טלפון] [טלפון]"
+   "rawText": "رهط للمعاينة بدون اتصال بس رسايل [טלפון][טלפון]"
   },
   {
    "id": "wa-2026-08-22-134938-6",
@@ -119801,43 +119831,6 @@
    "needsReview": false,
    "mediaCount": 0,
    "rawText": "‫בקשה לצירוף של ‪[טלפון]‬ נשלחה על ידי ~ 🌷 ﷽ 🌷‬"
-  },
-  {
-   "id": "wa-2026-08-22-155322-1",
-   "date": "2026-08-22",
-   "time": "15:53:22",
-   "city": "תל שבע",
-   "cityInherited": false,
-   "cityResolved": true,
-   "items": [
-    {
-     "nameHe": "ספרים",
-     "qty": 1,
-     "matched": "كتاب"
-    }
-   ],
-   "unidentified": false,
-   "itemSource": "text",
-   "isListing": true,
-   "reserved": true,
-   "sender": "ראניה בלאל",
-   "seenInGroups": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "mergedBy": [
-    "media",
-    "phone",
-    "text"
-   ],
-   "blockCount": 6,
-   "needsReview": false,
-   "mediaCount": 2,
-   "rawText": "انحجز انحجزن عندي هدول لصف ثالث في العلوم والتكنولوجيا الحياه معنا في اسرائيل انجليزي كتاب +كراس عبراني الكنز كراس انطلاقة مسارات زائد العلوم والكيمياء دين عربي[טלפון] تل السبع لمدرسة السلام ابو بكر"
   },
   {
    "id": "wa-2026-08-22-163113-1",
@@ -128329,7 +128322,7 @@
    ],
    "mergedBy": [
     "media",
-    "time"
+    "phone"
    ],
    "blockCount": 6,
    "needsReview": false,
@@ -132277,9 +132270,15 @@
    "city": "רהט",
    "cityInherited": false,
    "cityResolved": true,
-   "items": [],
-   "unidentified": true,
-   "itemSource": null,
+   "items": [
+    {
+     "nameHe": "מתלה בגדים",
+     "qty": 3,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
    "isListing": true,
    "reserved": true,
    "sender": "ראניה בלאל",
@@ -136715,9 +136714,15 @@
    "city": "ערערה בנגב",
    "cityInherited": false,
    "cityResolved": true,
-   "items": [],
-   "unidentified": true,
-   "itemSource": null,
+   "items": [
+    {
+     "nameHe": "עצי הסקה",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
    "isListing": true,
    "reserved": false,
    "sender": "ריהאם אבו קוש",
@@ -139916,7 +139921,7 @@
     6
    ],
    "mergedBy": [
-    "time"
+    "phone"
    ],
    "blockCount": 5,
    "needsReview": false,
@@ -142385,7 +142390,7 @@
    "blockCount": 1,
    "needsReview": false,
    "mediaCount": 2,
-   "rawText": "[טלפון] [טלפון]"
+   "rawText": "[טלפון][טלפון]"
   },
   {
    "id": "wa-2026-09-13-190311-4",
@@ -143747,6 +143752,7 @@
     6
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 5,
@@ -144117,12 +144123,13 @@
    ],
    "mergedBy": [
     "media",
+    "phone",
     "text"
    ],
    "blockCount": 6,
    "needsReview": false,
    "mediaCount": 6,
-   "rawText": "يعطيكي العافية عندي أواعي مشكل بلايز بتلاقين باكستانيات نمرة ٤٠-٤٢ وفيه كم فستان / جلباب المعينة تجي تأخذهن اليوم رجاءا رهط متحام 5 [טלפון]"
+   "rawText": "يعطيكي العافية عندي أواعي مشكل بلايز بتلاقين باكستانيات نمرة ٤٠-٤٢ وفيه كم فستان / جلباب المعينة تجي تأخذهن اليوم رجاءا رهط متحام [טלפון]80"
   },
   {
    "id": "wa-2026-09-16-113630-3",
@@ -153224,9 +153231,15 @@
    "city": "ערערה בנגב",
    "cityInherited": false,
    "cityResolved": true,
-   "items": [],
-   "unidentified": true,
-   "itemSource": null,
+   "items": [
+    {
+     "nameHe": "מדפסת",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
    "isListing": true,
    "reserved": true,
    "sender": "אם בקר מתנדבת מביתי לביתך",
@@ -160951,6 +160964,7 @@
    ],
    "mergedBy": [
     "media",
+    "phone",
     "text"
    ],
    "blockCount": 7,
@@ -172414,12 +172428,13 @@
     6
    ],
    "mergedBy": [
+    "phone",
     "text"
    ],
    "blockCount": 4,
    "needsReview": false,
    "mediaCount": 1,
-   "rawText": "+972 [טלפון] 0-3 عرعرة النقب الاستلام اليوم"
+   "rawText": "+[טלפון] 0-3 عرعرة النقب الاستلام اليوم"
   },
   {
    "id": "wa-2026-10-29-124345-4",
@@ -172932,7 +172947,7 @@
    "blockCount": 1,
    "needsReview": false,
    "mediaCount": 6,
-   "rawText": "صالون ومكتبه الطيبه +972 [טלפון] 15 متر الطيبه [טלפון]"
+   "rawText": "صالون ومكتبه الطيبه +[טלפון] 15 متر الطيبه [טלפון]"
   },
   {
    "id": "wa-2026-10-30-111512-1",
@@ -175994,9 +176009,15 @@
    "city": "רהט",
    "cityInherited": false,
    "cityResolved": true,
-   "items": [],
-   "unidentified": true,
-   "itemSource": null,
+   "items": [
+    {
+     "nameHe": "חבל כביסה",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
    "isListing": true,
    "reserved": true,
    "sender": "ראניה בלאל",
@@ -177239,28 +177260,6 @@
    "city": "אחר",
    "cityInherited": false,
    "cityResolved": false,
-   "items": [],
-   "unidentified": true,
-   "itemSource": null,
-   "isListing": false,
-   "reserved": false,
-   "sender": "אם בקר מתנדבת מביתי לביתך",
-   "seenInGroups": [
-    6
-   ],
-   "mergedBy": [],
-   "blockCount": 1,
-   "needsReview": false,
-   "mediaCount": 0,
-   "rawText": "حاره 17. [טלפון]"
-  },
-  {
-   "id": "wa-2026-11-06-170229-1",
-   "date": "2026-11-06",
-   "time": "17:02:29",
-   "city": "אחר",
-   "cityInherited": false,
-   "cityResolved": false,
    "items": [
     {
      "nameHe": "ספות",
@@ -177278,12 +177277,13 @@
     2,
     3,
     4,
-    5
+    5,
+    6
    ],
    "mergedBy": [
-    "time"
+    "phone"
    ],
-   "blockCount": 5,
+   "blockCount": 6,
    "needsReview": false,
    "mediaCount": 2,
    "rawText": "حاره 17. [טלפון]"
@@ -180312,7 +180312,7 @@
    "blockCount": 1,
    "needsReview": false,
    "mediaCount": 0,
-   "rawText": "‫בקשה לצירוף של ‪+970 [טלפון]‬ נשלחה על ידי ראניה בלאל‬"
+   "rawText": "‫בקשה לצירוף של ‪+97[טלפון]‬ נשלחה על ידי ראניה בלאל‬"
   },
   {
    "id": "wa-2026-11-11-165919-2",
@@ -182622,9 +182622,15 @@
    "city": "ערערה בנגב",
    "cityInherited": false,
    "cityResolved": true,
-   "items": [],
-   "unidentified": true,
-   "itemSource": null,
+   "items": [
+    {
+     "nameHe": "קולט אדים",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
    "isListing": true,
    "reserved": false,
    "sender": "ריהאם אבו קוש",
@@ -182741,9 +182747,15 @@
    "city": "רהט",
    "cityInherited": false,
    "cityResolved": true,
-   "items": [],
-   "unidentified": true,
-   "itemSource": null,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 10,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
    "isListing": true,
    "reserved": false,
    "sender": "m:8e2a6825b6",
@@ -182808,9 +182820,15 @@
    "city": "שגב שלום",
    "cityInherited": true,
    "cityResolved": true,
-   "items": [],
-   "unidentified": true,
-   "itemSource": null,
+   "items": [
+    {
+     "nameHe": "אמבטיה לתינוק",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
    "isListing": true,
    "reserved": false,
    "sender": "m:8e2a6825b6",
@@ -182876,9 +182894,15 @@
    "city": "רהט",
    "cityInherited": true,
    "cityResolved": true,
-   "items": [],
-   "unidentified": true,
-   "itemSource": null,
+   "items": [
+    {
+     "nameHe": "שולחן טלוויזיה",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
    "isListing": true,
    "reserved": false,
    "sender": "m:8e2a6825b6",
@@ -182926,6 +182950,3493 @@
    "needsReview": false,
    "mediaCount": 0,
    "rawText": "🌸 تنبيه لصاحبات المشاريع 🌸 يا صبايا مجموعة المبادرة مخصّصة لتبادل الأغراض بين الصبايا وليست للبيع أو للترويج للمشاريع لذلك ممنوع إزعاج الصباي بالرسائل الخاصة أو عرض وبيع أغراض المشاريع داخل المجموعة نرجو الالتزام بقوانين المجموعة واحترام راحة الجميع"
+  },
+  {
+   "id": "wa-2026-11-18-175821-2",
+   "date": "2026-11-18",
+   "time": "17:58:21",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "תנור",
+     "qty": 1,
+     "matched": "تنور"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "هاذ تنور جديد ما في يا شي خربان رهط [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-19-085034-6",
+   "date": "2026-11-19",
+   "time": "08:50:34",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "מיטה",
+     "qty": 1,
+     "matched": "تخت"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:458935bf01",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "تخت مزوج مع فرشته في حاله ممتازه بس الي معها توصيل وجديه تحكي معي [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-19-170232-1",
+   "date": "2026-11-19",
+   "time": "17:02:32",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 1,
+     "matched": "وكندره"
+    },
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "هدوم"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "مسالخير كيف الحال عندي كسين هدوم وفي اكمن سندل وكندره اذا بدكي اياهن في عابيتين نمره لارج وباقي هدوم من جيل سنتين لخمس سنين بناتي [טלפון] رهط"
+  },
+  {
+   "id": "wa-2026-11-19-184513-2",
+   "date": "2026-11-19",
+   "time": "18:45:13",
+   "city": "ערד",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "ولبس"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:458935bf01",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "موجود هليخون بيبي ولبس اولاد صيفي وشتوي نمره ٤-٥ ولبس ستاتي صيفي وشتوي 38-40 الاستلام بعراد عند البريد . [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-20-125223-1",
+   "date": "2026-11-20",
+   "time": "12:52:23",
+   "city": "שגב שלום",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שולחן",
+     "qty": 1,
+     "matched": "طاوله"
+    },
+    {
+     "nameHe": "כיסאות",
+     "qty": 6,
+     "matched": "كراسي"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "طاوله سفره مع ست كراسي بوضع ممتاز كبيره بتنفتح بتتوسع استلام فوري من شقيب السلام [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-20-125340-6",
+   "date": "2026-11-20",
+   "time": "12:53:40",
+   "city": "שגב שלום",
+   "cityInherited": true,
+   "cityResolved": true,
+   "items": [],
+   "unidentified": true,
+   "itemSource": null,
+   "isListing": false,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "صبايا الحجز عن طريقه صاحبه الغرض الرقم موجود تحت الصوره"
+  },
+  {
+   "id": "wa-2026-11-20-125428-1",
+   "date": "2026-11-20",
+   "time": "12:54:28",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "ملابس"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "السلام عليكم كيف حالكي موجود عندي ملابس لولد صغير عمر ثلاث اربع شهور وفي اصغر ابرهولات شتويات [טלפון] استلام من رهط فقط رسائل"
+  },
+  {
+   "id": "wa-2026-11-20-170431-1",
+   "date": "2026-11-20",
+   "time": "17:04:31",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "اواعي"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 5,
+   "rawText": "أواعي صيفيه ستاتي أواعي شتويه ستاتي بجامات شتويه لعمر 14-15 كم قميص وبنطلون صيفيه لعمر 14-15 جكيتين شتوي ثقيل رجالي + بنطلون رجالي [טלפון] هذا رقمي"
+  },
+  {
+   "id": "wa-2026-11-20-172744-2",
+   "date": "2026-11-20",
+   "time": "17:27:44",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "תיק בית ספר",
+     "qty": 3,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 6,
+   "rawText": "بدون اتصال من عرعره النقب [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-21-123951-7",
+   "date": "2026-11-21",
+   "time": "12:39:51",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "תיק בית ספר",
+     "qty": 1,
+     "matched": "شنته"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:61077419e0",
+   "seenInGroups": [
+    7
+   ],
+   "mergedBy": [],
+   "blockCount": 1,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "كرسة سياره شنته منيحه وستره نمره يا 4 او 6 وامباطيه لبيبي"
+  },
+  {
+   "id": "wa-2026-11-21-124023-7",
+   "date": "2026-11-21",
+   "time": "12:40:23",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [],
+   "unidentified": true,
+   "itemSource": null,
+   "isListing": false,
+   "reserved": false,
+   "sender": "m:61077419e0",
+   "seenInGroups": [
+    7
+   ],
+   "mergedBy": [],
+   "blockCount": 1,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "من الطيبه الي معنيه ومتاكده انها رح توخذهن تبعثلي المره بدهاش تحط رقمها"
+  },
+  {
+   "id": "wa-2026-11-21-124119-7",
+   "date": "2026-11-21",
+   "time": "12:41:19",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "الاواعي"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": false,
+   "reserved": true,
+   "sender": "m:61077419e0",
+   "seenInGroups": [
+    7
+   ],
+   "mergedBy": [],
+   "blockCount": 1,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "الاواعي هون كمان بعد موجودات الي بعثن قبل وحكتلهن انحجزن ما اناخذن !!"
+  },
+  {
+   "id": "wa-2026-11-21-124132-2",
+   "date": "2026-11-21",
+   "time": "12:41:32",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "ארון בגדים",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mergedBy": [
+    "time"
+   ],
+   "blockCount": 5,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": ""
+  },
+  {
+   "id": "wa-2026-11-21-124132-3",
+   "date": "2026-11-21",
+   "time": "12:41:32",
+   "city": "תל שבע",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "ארון בגדים",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 11,
+   "needsReview": true,
+   "mediaCount": 4,
+   "rawText": "تل السبع البسها اليوم تستلم [טלפון] صبايا التزمن بالحجز مش معقول اربع مرات انشره تحجزن وما تستلمن"
+  },
+  {
+   "id": "wa-2026-11-21-124205-7",
+   "date": "2026-11-21",
+   "time": "12:42:05",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [],
+   "unidentified": true,
+   "itemSource": null,
+   "isListing": false,
+   "reserved": false,
+   "sender": "m:61077419e0",
+   "seenInGroups": [
+    7
+   ],
+   "mergedBy": [],
+   "blockCount": 1,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "مهم ننتبه صبايا الي بتحجز غرض تيحي توخذوا هاي مسؤوليه حرام بتقطعي بنصيب غيرك وكمان بتوخذيش !!"
+  },
+  {
+   "id": "wa-2026-11-21-124340-2",
+   "date": "2026-11-21",
+   "time": "12:43:40",
+   "city": "תל שבע",
+   "cityInherited": true,
+   "cityResolved": true,
+   "items": [],
+   "unidentified": true,
+   "itemSource": null,
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    2,
+    3
+   ],
+   "mergedBy": [
+    "time"
+   ],
+   "blockCount": 2,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": ""
+  },
+  {
+   "id": "wa-2026-11-21-124538-2",
+   "date": "2026-11-21",
+   "time": "12:45:38",
+   "city": "תל שבע",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "מזגן נייד",
+     "qty": 1,
+     "matched": "مكيف"
+    },
+    {
+     "nameHe": "מיטה",
+     "qty": 1,
+     "matched": "وسرير"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "مرحبا عندي مكيف متنقل. وستناد الخشب وسرير بابيبي وكم حرام وعراض منكور لك جيل وعندي المزنون شوي حرقه في [טלפון] تل السبع"
+  },
+  {
+   "id": "wa-2026-11-21-125802-2",
+   "date": "2026-11-21",
+   "time": "12:58:02",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "ملابس"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "جداد مش مستعملات كثيير مع ملابس لجيل سنتين لبنا رهط [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-21-132401-7",
+   "date": "2026-11-21",
+   "time": "13:24:01",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "מיטה זוגית",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:9d7ee3e9a1",
+   "seenInGroups": [
+    7
+   ],
+   "mergedBy": [],
+   "blockCount": 1,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "[טלפון] تمام"
+  },
+  {
+   "id": "wa-2026-11-21-150338-1",
+   "date": "2026-11-21",
+   "time": "15:03:38",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "סטים של כלי מטבח וכלי בישול - צלחות, כוסות, סירים, וכו",
+     "qty": 12,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8ff2f7ab6d",
+   "seenInGroups": [
+    1,
+    2,
+    5
+   ],
+   "mergedBy": [
+    "media",
+    "text"
+   ],
+   "blockCount": 3,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "موجود جلي بوضع ممتاز الاستلام من عرعره المعنيه فيهن تبعت عرقمي"
+  },
+  {
+   "id": "wa-2026-11-21-153623-1",
+   "date": "2026-11-21",
+   "time": "15:36:23",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "סט ספות",
+     "qty": 1,
+     "matched": "كنب"
+    },
+    {
+     "nameHe": "כרית",
+     "qty": 1,
+     "matched": "المخدات"
+    },
+    {
+     "nameHe": "סדינים למיטה",
+     "qty": 1,
+     "matched": "والشرشف"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8ff2f7ab6d",
+   "seenInGroups": [
+    1,
+    2,
+    5
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 3,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "السلام عليكم موجد كنب الي بالصوره بذون المخدات والشرشف بس بتك من الجلد بحاجه لشرشف يغطي الاستلام من عرعره المعنيه تبعت عهاذا الرقم [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-21-163936-2",
+   "date": "2026-11-21",
+   "time": "16:39:36",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "בלנדר",
+     "qty": 1,
+     "matched": "الخلاط"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "عندي هذا الخلاط وضعه كويس مع كل قطعه الي معنيه فيه تبعث تاخذه من عرعره النقب [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-21-164121-1",
+   "date": "2026-11-21",
+   "time": "16:41:21",
+   "city": "ערערה בנגב",
+   "cityInherited": true,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 26,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "مرحبا حطيهن ع المجموعه ع اكثر من وحده مش كلو لوحده [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-21-165300-3",
+   "date": "2026-11-21",
+   "time": "16:53:00",
+   "city": "ערערה בנגב",
+   "cityInherited": true,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "وفساتين"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 3,
+   "rawText": "في ملابس خريفي وشتوي بنات لجيل 4و6و9 سنين وفساتين الي معنيه فيهن تبعث رساله وتاخذهن اليوم [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-22-085258-5",
+   "date": "2026-11-22",
+   "time": "08:52:58",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "لبس"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8ff2f7ab6d",
+   "seenInGroups": [
+    1,
+    2,
+    5
+   ],
+   "mergedBy": [
+    "phone",
+    "text"
+   ],
+   "blockCount": 3,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "السلام عليكم موجول لبس ولد جيل ٣ سنين وملابس بنات ستاتي جيل كبير ملابس زلام نمره ال الاستلام من عرعره المعنبه تبعت عهاذا الرقم [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-22-085637-1",
+   "date": "2026-11-22",
+   "time": "08:56:37",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "קולט אדים",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1
+   ],
+   "mergedBy": [],
+   "blockCount": 1,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "جديد للي معنيه"
+  },
+  {
+   "id": "wa-2026-11-22-085713-3",
+   "date": "2026-11-22",
+   "time": "08:57:13",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "هدوم"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "مرحبا عندي هدوم من بناتي من جيل 17 سنه ولفوق [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-22-090504-1",
+   "date": "2026-11-22",
+   "time": "09:05:04",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "כיריים גז",
+     "qty": 1,
+     "matched": "للغاز"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1
+   ],
+   "mergedBy": [],
+   "blockCount": 1,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "عرعره النقب شويف للغاز"
+  },
+  {
+   "id": "wa-2026-11-22-095128-2",
+   "date": "2026-11-22",
+   "time": "09:51:28",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "بناطيل"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 12,
+   "needsReview": true,
+   "mediaCount": 3,
+   "rawText": "متوفر بناطيل جينز ولادي صف سادس وهدوم ستاتي طويل بنطايل ترينج رجالي نمر 36 ل 38 بناتي ٣ سنين مع ابوات جداد نمر26 و 28 [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-22-105117-2",
+   "date": "2026-11-22",
+   "time": "10:51:17",
+   "city": "תל שבע",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "فساتين"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 7,
+   "rawText": "عندي كميه فساتين سهره فيهن ميدوت لارج اكس لارج وفي كمان اكم واحد لبنت صف ثاني دتتبرع فيهن اول وحده بتحجز تجي تاخذهن من تل السبع وفي مليان ما صورتهن"
+  },
+  {
+   "id": "wa-2026-11-22-105350-1",
+   "date": "2026-11-22",
+   "time": "10:53:50",
+   "city": "תל שבע",
+   "cityInherited": true,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "الفستان"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 3,
+   "rawText": "عندي هذا الفستان نمره 2 وشالات وفساتين نمره ميديوم وبلايز وعبايات كيس كبير في منهن ما صورتو عندي الفستان هذا نمره 2 الي متاكده بدها الغرض تبعث وتس غير كذي لاااا حد يبعث"
+  },
+  {
+   "id": "wa-2026-11-22-112432-3",
+   "date": "2026-11-22",
+   "time": "11:24:32",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 8,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "عده تقريبا جديده المعنيه اليوم امانه كبيره 36/42 [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-22-112838-2",
+   "date": "2026-11-22",
+   "time": "11:28:38",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 60,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:458935bf01",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": ""
+  },
+  {
+   "id": "wa-2026-11-22-114646-2",
+   "date": "2026-11-22",
+   "time": "11:46:46",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "כיריים גז",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": ""
+  },
+  {
+   "id": "wa-2026-11-22-132948-2",
+   "date": "2026-11-22",
+   "time": "13:29:48",
+   "city": "לקיה",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 9,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "ابوات بنات من ٣٧ ل ٣٩ النمر ..اللقيه اللقيه [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-22-133022-1",
+   "date": "2026-11-22",
+   "time": "13:30:22",
+   "city": "לקיה",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "מיטת תינוק",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "[טלפון] اللقيه"
+  },
+  {
+   "id": "wa-2026-11-22-135407-2",
+   "date": "2026-11-22",
+   "time": "13:54:07",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "סל קל לרכב",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "عافيه أنا من رهط دتبرع فيها استعملتها سنه تقريبا ومغسله ونظيفه والمعنيه فيها [טלפון]لي بحجتها"
+  },
+  {
+   "id": "wa-2026-11-22-144516-4",
+   "date": "2026-11-22",
+   "time": "14:45:16",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 6,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "39 40 [טלפון] عرعره"
+  },
+  {
+   "id": "wa-2026-11-22-151945-4",
+   "date": "2026-11-22",
+   "time": "15:19:45",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "כיריים גז",
+     "qty": 1,
+     "matched": "غاز"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:458935bf01",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "غاز شايش بحالة ممتازة حارة 7 [טלפון] غاز شايش بحالة ممتازة حارة 7 [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-22-155905-4",
+   "date": "2026-11-22",
+   "time": "15:59:05",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "מזרן",
+     "qty": 1,
+     "matched": "فرشه"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "text"
+   ],
+   "blockCount": 5,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "السلام عليكم فرشة مجوز كبيره جديده بحالة ممتازة الي ودها اياها تجي تاخذها اليوم رهط حاره 25"
+  },
+  {
+   "id": "wa-2026-11-22-162124-2",
+   "date": "2026-11-22",
+   "time": "16:21:24",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "מיטה",
+     "qty": 1,
+     "matched": "تخت"
+    },
+    {
+     "nameHe": "מזרן",
+     "qty": 1,
+     "matched": "فرشه"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "مرحبا ابعتي الي بدها فرشة تخت مفرد [טלפון] رهط"
+  },
+  {
+   "id": "wa-2026-11-22-162243-2",
+   "date": "2026-11-22",
+   "time": "16:22:43",
+   "city": "רהט",
+   "cityInherited": true,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "هدوم"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "متوفر هدوم بناتي وجيل 3 سنين [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-22-162451-2",
+   "date": "2026-11-22",
+   "time": "16:24:51",
+   "city": "שגב שלום",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 1,
+     "matched": "كنادر"
+    },
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "فساتين"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 10,
+   "rawText": "بنات واولاد جيل 3-4 مخربط في كم قطعه 2 بيبي ولاد وبنات مخلوط حريم وصبايا قمصان بلايز فساتين وهيك جيل 7 سنين نمره لارج نمره50 نمره38 اكسين لارج نمره 40 44 شقيب السلام بس يلي متاكده انها دتاخذهن تشيع امن حجز ع الفاضي لا تحجز الله يسعدكن هدوم مشكلات وعادي مش اي وحده تقول صوري وصوري😓 كلو كويس يعطيكن العافيه🌺. وفي فكيس صغير مناديل وكيس كنادر وصندل صغار 26 22-23-25 مشكل كلو [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-22-165044-2",
+   "date": "2026-11-22",
+   "time": "16:50:44",
+   "city": "שגב שלום",
+   "cityInherited": true,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "هدوم"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "متوفر هدوم لجيل ثلاث سنوات اللي معنيه بأي نمره معينه تتواصل معي كلشي موجود [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-22-175622-2",
+   "date": "2026-11-22",
+   "time": "17:56:22",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "وعبايات"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "عنديذفساتين جداد وعبايات مقاس 42 وفي كمان جلي للي حابه تستلم فوري عالرقم [טלפון] وفي كمان جلي جديد"
+  },
+  {
+   "id": "wa-2026-11-22-192045-4",
+   "date": "2026-11-22",
+   "time": "19:20:45",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שטיחים לבית",
+     "qty": 1,
+     "matched": "سجاده"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "سجاده سكني وضع ممتاز 120×200 [טלפון] عرعره"
+  },
+  {
+   "id": "wa-2026-11-23-082932-1",
+   "date": "2026-11-23",
+   "time": "08:29:32",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [],
+   "unidentified": true,
+   "itemSource": null,
+   "isListing": false,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "صبايا المبادرة الغاليات ❤️ منرجو من الجميع التأكد إنّ أي غرض يتم عرضه في المجموعة يكون صالحًا للاستعمال ونظيفًا وبحالة جيدة يعني غرض ممكن إنسان ثاني يستفيد منه ويستخدمه بكل راحة فكرة المبادرة قائمة على العطاء والمحبة وتبادل الأغراض، مش على التخلص من الأشياء التالفة أو غير الصالحة خلّينا نتذكر دائمًا: الغرض اللي بنعطيه لغيرنا، لازم يكون غرض بنرضى ناخده ونستعمله إحنا كمان. بالتعاون والاحترام بنحافظ على قيمة مبادرتنا وهدفها الجميل. 🌷"
+  },
+  {
+   "id": "wa-2026-11-23-092401-3",
+   "date": "2026-11-23",
+   "time": "09:24:01",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [],
+   "unidentified": true,
+   "itemSource": null,
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:70cf9abd83",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "كل ما انضمّينا أكثر، استفدنا أكثر ..شاركي الرابط👇🏻 https://chat.whatsapp.com/IzpArriydwb5nm7Dee9WKG?mode=gi_t"
+  },
+  {
+   "id": "wa-2026-11-23-092952-2",
+   "date": "2026-11-23",
+   "time": "09:29:52",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "מערכת שמע",
+     "qty": 3,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "في زي هذول 3 [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-23-093321-1",
+   "date": "2026-11-23",
+   "time": "09:33:21",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "סט ספות",
+     "qty": 1,
+     "matched": "كنب"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "هذول كنب للي ودها تحجزهن تاخذهن اليوم وحده من الرجلين ودها تركيب [טלפון] رهط متحام ٥"
+  },
+  {
+   "id": "wa-2026-11-23-120156-4",
+   "date": "2026-11-23",
+   "time": "12:01:56",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "اواعي"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": true,
+   "mediaCount": 2,
+   "rawText": "اواعي ولادي جيل ٨ سنوات عرعره [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-23-153935-5",
+   "date": "2026-11-23",
+   "time": "15:39:35",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "מיטה",
+     "qty": 1,
+     "matched": "تخت"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8ff2f7ab6d",
+   "seenInGroups": [
+    1,
+    2,
+    5
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 3,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "السلام عليكم موجود تخت مع شيداه بوضع ممتاز بس بدهم تركيب الاستلام من رهط حارة١٣ بيت ٥٧ المعنيه تبعت عهاذا الرقم [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-23-162708-2",
+   "date": "2026-11-23",
+   "time": "16:27:08",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "هدوم"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "رهط هدوم ولادي بلبسن 12-18 شهر [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-23-162826-2",
+   "date": "2026-11-23",
+   "time": "16:28:26",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "فساتين"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "جداد .. وفي كمان فساتين ولبس بنت ثمن سنوات … بس المعنيه مو تحجز وبعدين تطلع بحجه مشش حلون عالرقم [טלפון] عرعره"
+  },
+  {
+   "id": "wa-2026-11-23-181420-7",
+   "date": "2026-11-23",
+   "time": "18:14:20",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "חיתולי תינוק",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:76e149f5c7",
+   "seenInGroups": [
+    7
+   ],
+   "mergedBy": [],
+   "blockCount": 1,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "اللي بحاجه تتواصل معي"
+  },
+  {
+   "id": "wa-2026-11-24-102427-2",
+   "date": "2026-11-24",
+   "time": "10:24:27",
+   "city": "תל שבע",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "סטים של כלי מטבח וכלי בישול - צלחות, כוסות, סירים, וכו",
+     "qty": 12,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 3,
+   "rawText": "سوبه شغاله [טלפון] تل السبع"
+  },
+  {
+   "id": "wa-2026-11-24-103620-1",
+   "date": "2026-11-24",
+   "time": "10:36:20",
+   "city": "כסיפה",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "اواعي"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "يعطيك العافية أنا من كسيفه في عندي كيس اواعي موجود فيه لولد جيل أربع سنين أكم من قطعة ولا بنت جيل ستة سنين ولا بنتي جيل سبع سنين [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-24-142516-4",
+   "date": "2026-11-24",
+   "time": "14:25:16",
+   "city": "חורה",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "حوره [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-25-082747-4",
+   "date": "2026-11-25",
+   "time": "08:27:47",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 14,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 3,
+   "rawText": "سراويل ابيض لحجاج كبار 11قطعه وثلاثه مفتوحا مو ملبسات وهذا46 ولا لبسه [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-25-090819-2",
+   "date": "2026-11-25",
+   "time": "09:08:19",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 8,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 8,
+   "rawText": "الي ودها اياهن نمره 38 و40 رهط [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-25-093220-2",
+   "date": "2026-11-25",
+   "time": "09:32:20",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 3,
+     "matched": "فساتين"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 3,
+   "rawText": "حابه أتبرع بثلاث فساتين ثنين منهم ولا مره التبسن.و الاحمر مره وحده نمره44 رقمي [טלפון] رهط"
+  },
+  {
+   "id": "wa-2026-11-25-105520-6",
+   "date": "2026-11-25",
+   "time": "10:55:20",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "כיריים גז",
+     "qty": 1,
+     "matched": "وغاز"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:458935bf01",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 3,
+   "rawText": "ثلاجتين وغاز بحاله جيده . بعرعره النقب حاره 10 المعنيه وجديه تتواصل على رقم [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-25-130257-3",
+   "date": "2026-11-25",
+   "time": "13:02:57",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 1,
+     "matched": "كنادر"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 4,
+   "rawText": "في كمان للبيبي وفي كنادر [טלפון] عرعره الاستلام اليوم"
+  },
+  {
+   "id": "wa-2026-11-25-130341-2",
+   "date": "2026-11-25",
+   "time": "13:03:41",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [],
+   "unidentified": true,
+   "itemSource": null,
+   "isListing": false,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mergedBy": [
+    "time"
+   ],
+   "blockCount": 5,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "عرعره الاستلام اليوم"
+  },
+  {
+   "id": "wa-2026-11-25-131514-6",
+   "date": "2026-11-25",
+   "time": "13:15:14",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [],
+   "unidentified": true,
+   "itemSource": null,
+   "isListing": false,
+   "reserved": false,
+   "sender": "m:808d1308f9",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "صبايا، في كمية أكل متوفّرة بمدرسة السلام في رهط. اللي حابّة تاخد منه، يا ريت توصل خلال العشرين دقيقة الجايّة، لأنّ المدرسة رح تسكّر بعد شوي. انواصلوا مع هاذ الرقم عشان يطلعلكوا الاكل بره ‭[טלפון]"
+  },
+  {
+   "id": "wa-2026-11-25-163221-4",
+   "date": "2026-11-25",
+   "time": "16:32:21",
+   "city": "תל שבע",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שולחן",
+     "qty": 1,
+     "matched": "طاوله"
+    },
+    {
+     "nameHe": "כיסאות",
+     "qty": 1,
+     "matched": "كراسيها"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "phone",
+    "text"
+   ],
+   "blockCount": 12,
+   "needsReview": true,
+   "mediaCount": 3,
+   "rawText": "مرحبا متوفر طاوله سفره مترين وبتفتح بتصير 3 متر مع كراسيها للاستلام الفوري من تل السبع *ما في توصيل* ومفضل الي ياخذها ييجي بسياره كبيره ❗️الطاوله ثقيله بتحتاج اكثر من شخص يحملها التواصل ع الرقم : [טלפון] ولا وحده تحجز ومت تأخذها الي معها سياره تروح تاخذها"
+  },
+  {
+   "id": "wa-2026-11-25-163248-1",
+   "date": "2026-11-25",
+   "time": "16:32:48",
+   "city": "שגב שלום",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "מראה",
+     "qty": 1,
+     "matched": "مرايا"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "phone",
+    "text"
+   ],
+   "blockCount": 9,
+   "needsReview": true,
+   "mediaCount": 1,
+   "rawText": "مرايا بوضع كويس شقيب السلام [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-25-175330-2",
+   "date": "2026-11-25",
+   "time": "17:53:30",
+   "city": "לקיה",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "מקרר",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "اللقيه [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-26-132224-3",
+   "date": "2026-11-26",
+   "time": "13:22:24",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [],
+   "unidentified": true,
+   "itemSource": null,
+   "isListing": false,
+   "reserved": false,
+   "sender": "m:808d1308f9",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "🌷 يعطيكن العافيه صبايا وأهلاً وسهلاً بكل من انضمت لعائلتنا جديد 🌷 *مجموعة من بيتي لبيتك هي مساحة للنساء فقط لتبادل الأغراض المستعملة بحالة جيدة مجاناً 🤍♻️* كيف تمرري أغراض من خلال مبادرة من بيتي لبيتك على مجموعات الواتساب 🤔🤔 1️⃣ إذا عندك غرض انتي مش بحاجة إله، *ابعثي صورته لمشرفة النشر على الخاص.* 2️⃣ المشرفة بتبعث الغرض عالمجموعة مع *التفاصيل ورقم التلفون واسم بلدك*. 3️⃣ إذا عجبك الغرض، *تواصلي مباشرة مع صاحبة الغرض* على الرقم الموجود عالمجموعة واحجزيه منها. *🔖ساعات استقبال الرسائل من الثامنة صباحاً 08:00 وحتى الثامنة مساءً 20:00 ⏰ * *#أسهل من كذي ما في!*"
+  },
+  {
+   "id": "wa-2026-11-26-144746-3",
+   "date": "2026-11-26",
+   "time": "14:47:46",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "סט ספות",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 5,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "مرحبا معنية اعطي طقم كنبيات للمعنية تكون جدية وتستلم مكسيموم لبكرا الصبح مندون الطاولان من رهط [טלפון]-ام انس"
+  },
+  {
+   "id": "wa-2026-11-26-161357-2",
+   "date": "2026-11-26",
+   "time": "16:13:57",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "סט ספות",
+     "qty": 1,
+     "matched": "الكنب"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": false,
+   "reserved": true,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "mergedBy": [
+    "text"
+   ],
+   "blockCount": 4,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "الكنب انحجز لا ترنن على صاحبيتو الكنب انحجز لا ترنن على صاحبيتو"
+  },
+  {
+   "id": "wa-2026-11-26-165805-1",
+   "date": "2026-11-26",
+   "time": "16:58:05",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "فساتين"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 4,
+   "rawText": "ل ٦ شهور فساتين بناتي من ٠ ل ٣ شهور مخلوط شتوي وصيفي من ٠ لسنه [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-26-181213-2",
+   "date": "2026-11-26",
+   "time": "18:12:13",
+   "city": "תל שבע",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "מטרנה לתינוק",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "السلام عليكم جديده جبتها لولدي وما اخذها تل السبع [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-26-181402-2",
+   "date": "2026-11-26",
+   "time": "18:14:02",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "ציוד תינוק",
+     "qty": 8,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 3,
+   "rawText": "ثلاث زي هذا رهط منحام اربعه [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-26-190556-4",
+   "date": "2026-11-26",
+   "time": "19:05:56",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 8,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "لعيد ميلاد عمرو السنه مع لبسه جديد مش مستعملات رهط متحام اربعه [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-27-083458-4",
+   "date": "2026-11-27",
+   "time": "08:34:58",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [],
+   "unidentified": true,
+   "itemSource": null,
+   "isListing": false,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "🌸 صبايا مجموعة المبادرة الغاليات 🌸 صباحكن معطر بذكر الله جمعه مباركه عليكن 💙 حتى تظل مجموعتنا مرتبة وناجحة ونستفيد منها جميعًا بنحب نذكّركن ببعض القوانين المهمة 1️⃣ الأغراض المعروضة: يا ريت كل غرض يتم عرضه يكون بحالة جيدة، نظيفًا وصالحًا للاستعمال، ويكون فعلًا قابلًا للاستخدام والاستفادة منه، لأن هدف المبادرة هو تبادل الأشياء المفيدة وليس التخلص من الأغراض التالفة. 2️⃣ الحجز: الرجاء عدم حجز أي غرض إلا إذا كنتِ جادّة فعلًا 3️⃣ الالتزام بالحجز: إذا حجزتِ غرضًا، الرجاء الالتزام وعدم التراجع بعد أن ترفض صاحبة الغرض طلبات أخريات بسببه. وإذا تغيّر رأيكِ، أخبري صاحبة الغرض بأسرع وقت. 4️⃣ احترام القوانين: الرجاء الالتزام بتعليمات المجموعة فالمجموعة ليست للبيع والشراء وإنما مبادرة لتبادل الأغراض والمحافظة على البيئة 5️⃣ احترام الجميع: نرجو التعامل بأدب واحترام، وعدم إحراج العضوات أو إزعاج الإدارة بالاستفسارات والطلبات الخاصة بالحجوزات 💚 تذكّرن دائمًا أن نجاح المبادرة يعتمد على تعاونكن واحترامكن لبعض إيد بإيد بنقدر نعمل مبادرة أجمل وأنجح، ونوصل الخير والفائدة لأكبر عدد ممكن. مع محبتنا وتقديرنا لجميع الصبايا 🌷 إن شاء الله تظل مجموعة المبادرة مليانة خير وعطاء وتعاون وبالتزام الصبايا بنحافظ على نجاحها واستمرارها 💚"
+  },
+  {
+   "id": "wa-2026-11-27-094306-1",
+   "date": "2026-11-27",
+   "time": "09:43:06",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שטיחים לבית",
+     "qty": 3,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 3,
+   "rawText": "ثلاث سجدات حجم ٢*٣ عرعرة [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-27-094347-2",
+   "date": "2026-11-27",
+   "time": "09:43:47",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "ארון",
+     "qty": 1,
+     "matched": "وخزانه"
+    },
+    {
+     "nameHe": "מיטה",
+     "qty": 1,
+     "matched": "تخت"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "عندي تخت وخزانه رهط [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-27-094439-2",
+   "date": "2026-11-27",
+   "time": "09:44:39",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "حرمات"
+    },
+    {
+     "nameHe": "שטיחים לבית",
+     "qty": 1,
+     "matched": "السجاد"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": true,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 2,
+   "rawText": "[טלפון] عرعره صباحك للي حابه تستلم حرمات وكنتدر للجيل ست سنوات السجاد انحجز"
+  },
+  {
+   "id": "wa-2026-11-27-094753-1",
+   "date": "2026-11-27",
+   "time": "09:47:53",
+   "city": "ערערה בנגב",
+   "cityInherited": true,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "כרית",
+     "qty": 1,
+     "matched": "ومخدات"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "الحاف ومخدات متخام 3 [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-27-100448-2",
+   "date": "2026-11-27",
+   "time": "10:04:48",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "ארונית",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "[טלפון] رهط"
+  },
+  {
+   "id": "wa-2026-11-27-103220-3",
+   "date": "2026-11-27",
+   "time": "10:32:20",
+   "city": "תל שבע",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "חיתולי תינוק",
+     "qty": 2,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "السلام عليكم حطي هضول في المجموعه تل السبع [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-27-120611-2",
+   "date": "2026-11-27",
+   "time": "12:06:11",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "قمصان"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "قمصان وبلايز بناتي بحاله ممتازه جيل 13/14 راهط [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-27-120744-3",
+   "date": "2026-11-27",
+   "time": "12:07:44",
+   "city": "תל שבע",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "תיק בית ספר",
+     "qty": 1,
+     "matched": "الشنته"
+    },
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "ملابس"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "text"
+   ],
+   "blockCount": 7,
+   "needsReview": true,
+   "mediaCount": 2,
+   "rawText": "السلام عليكم موجوده عندي هذه بحاله ممتازه وشغاله ، موجود معهن ملابس لطفل ولد من عمر يوم لست شهور بحاله ممتازه لبسه وحده بس مع حرامات ومقاطات برضو معهن الشنته هذه تل السبع [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-27-120858-2",
+   "date": "2026-11-27",
+   "time": "12:08:58",
+   "city": "תל שבע",
+   "cityInherited": true,
+   "cityResolved": true,
+   "items": [],
+   "unidentified": true,
+   "itemSource": null,
+   "isListing": false,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    2,
+    3
+   ],
+   "mergedBy": [
+    "time"
+   ],
+   "blockCount": 2,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "[טלפון] [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-27-121110-1",
+   "date": "2026-11-27",
+   "time": "12:11:10",
+   "city": "שגב שלום",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "عبايات"
+    },
+    {
+     "nameHe": "תנור",
+     "qty": 1,
+     "matched": "فرن"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 12,
+   "needsReview": true,
+   "mediaCount": 5,
+   "rawText": "السلام عليكم هذول عبايات وجاكيتات ومناديل وفي كمان فرن ومكروقال وجوارير عليهن شوية غبره عشانهن برا الجوارير اعرضيهن للمعنيه امانه [טלפון] الشقيب"
+  },
+  {
+   "id": "wa-2026-11-27-150124-4",
+   "date": "2026-11-27",
+   "time": "15:01:24",
+   "city": "ערערה בנגב",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1,
+     "matched": "اواعي"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "أواعي صبايه لارج لي بدها يا هم [טלפון] عرعره"
+  },
+  {
+   "id": "wa-2026-11-27-151849-1",
+   "date": "2026-11-27",
+   "time": "15:18:49",
+   "city": "תל שבע",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "נדנדה לתינוק",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "[טלפון]تل السبع"
+  },
+  {
+   "id": "wa-2026-11-27-153909-2",
+   "date": "2026-11-27",
+   "time": "15:39:09",
+   "city": "תל שבע",
+   "cityInherited": true,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 6,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:8e2a6825b6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 6,
+   "needsReview": false,
+   "mediaCount": 6,
+   "rawText": "في كم قطعه رجالي هيك بنمرتهن [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-28-125028-4",
+   "date": "2026-11-28",
+   "time": "12:50:28",
+   "city": "לקיה",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "וילונות",
+     "qty": 1,
+     "matched": "للبرادي"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone"
+   ],
+   "blockCount": 9,
+   "needsReview": true,
+   "mediaCount": 2,
+   "rawText": "מסילות حدايد للبرادي للمعنية اللقية ‪[טלפון]"
+  },
+  {
+   "id": "wa-2026-11-28-173043-1",
+   "date": "2026-11-28",
+   "time": "17:30:43",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "ארון",
+     "qty": 1,
+     "matched": "الخزانه"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    3,
+    6
+   ],
+   "mergedBy": [
+    "phone",
+    "time"
+   ],
+   "blockCount": 3,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "هاي الخزانه عندي גימל הנוטר 22 על האחד [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-28-173158-3",
+   "date": "2026-11-28",
+   "time": "17:31:58",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "ארון בגדים",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "mergedBy": [
+    "time"
+   ],
+   "blockCount": 4,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "[טלפון]"
+  },
+  {
+   "id": "wa-2026-11-29-085021-3",
+   "date": "2026-11-29",
+   "time": "08:50:21",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 5,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "mergedBy": [
+    "media"
+   ],
+   "blockCount": 5,
+   "needsReview": false,
+   "mediaCount": 5,
+   "rawText": ""
+  },
+  {
+   "id": "wa-2026-11-29-085258-3",
+   "date": "2026-11-29",
+   "time": "08:52:58",
+   "city": "רהט",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "מיטה",
+     "qty": 1,
+     "matched": "تخت"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "phone",
+    "text"
+   ],
+   "blockCount": 5,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "عندي تخت زي هذا بيبي من رهط متخام اربعه [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-29-090412-1",
+   "date": "2026-11-29",
+   "time": "09:04:12",
+   "city": "רהט",
+   "cityInherited": true,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "מיטה",
+     "qty": 1,
+     "matched": "التخت"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "mergedBy": [
+    "text"
+   ],
+   "blockCount": 5,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "التخت بدو تندر ما بينفك"
+  },
+  {
+   "id": "wa-2026-11-29-091707-1",
+   "date": "2026-11-29",
+   "time": "09:17:07",
+   "city": "רהט",
+   "cityInherited": true,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "קולט אדים",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": true,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    3,
+    6
+   ],
+   "mergedBy": [
+    "media",
+    "text"
+   ],
+   "blockCount": 4,
+   "needsReview": true,
+   "mediaCount": 1,
+   "rawText": "الي مش متاكده تاخذو ما تبعث لان انحجز مرتين وما انوخذ"
+  },
+  {
+   "id": "wa-2026-11-29-093306-4",
+   "date": "2026-11-29",
+   "time": "09:33:06",
+   "city": "לקיה",
+   "cityInherited": false,
+   "cityResolved": true,
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 10,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "mergedBy": [
+    "phone"
+   ],
+   "blockCount": 5,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "من نمر ٣٧ ل ٣٩ اللقيه [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-29-112906-4",
+   "date": "2026-11-29",
+   "time": "11:29:06",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "מקרר",
+     "qty": 1,
+     "source": "vision"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "vision",
+   "isListing": true,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "mergedBy": [
+    "phone",
+    "text"
+   ],
+   "blockCount": 5,
+   "needsReview": false,
+   "mediaCount": 1,
+   "rawText": "بس مهم جدا تكتبي انها في طابق ثاني يعني بدها ناس يشيلوها [טלפון]"
+  },
+  {
+   "id": "wa-2026-11-29-113003-4",
+   "date": "2026-11-29",
+   "time": "11:30:03",
+   "city": "אחר",
+   "cityInherited": false,
+   "cityResolved": false,
+   "items": [
+    {
+     "nameHe": "כיריים גז",
+     "qty": 1,
+     "matched": "غاز"
+    }
+   ],
+   "unidentified": false,
+   "itemSource": "text",
+   "isListing": false,
+   "reserved": false,
+   "sender": "m:89ecf743f6",
+   "seenInGroups": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "mergedBy": [
+    "text"
+   ],
+   "blockCount": 5,
+   "needsReview": false,
+   "mediaCount": 0,
+   "rawText": "هيذي ثلاجتي القديمه مره بتصقع مره لا ودها يمكن غاز او هوايه جديده وباقي كله تمام حرام ارميها بتعرفي ناس محتاجه تجي تاخذها"
   }
  ]
 }

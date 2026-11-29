@@ -2,48 +2,48 @@
  "source": "whatsapp",
  "period": {
   "from": "2026-06-01",
-  "to": "2026-11-18"
+  "to": "2026-11-29"
  },
- "deliveries": 1872,
- "items": 2552,
- "weightTon": 50.56,
+ "deliveries": 1958,
+ "items": 2676,
+ "weightTon": 53.07,
  "weightEstimatedTon": 0,
  "weightEstimatedPct": 0,
- "unidentifiedListings": 159,
+ "unidentifiedListings": 152,
  "unidentifiedPct": 8,
  "cities": 14,
- "reservedCount": 432,
+ "reservedCount": 434,
  "byCity": {
   "לקיה": {
    "out": {
-    "deliveries": 100,
-    "items": 143,
-    "weightTon": 3.04,
-    "unidentified": 10
+    "deliveries": 105,
+    "items": 149,
+    "weightTon": 3.18,
+    "unidentified": 9
    }
   },
   "כסיפה": {
    "out": {
-    "deliveries": 92,
-    "items": 124,
-    "weightTon": 2.25,
+    "deliveries": 93,
+    "items": 125,
+    "weightTon": 2.26,
     "unidentified": 8
    }
   },
   "אחר": {
    "out": {
-    "deliveries": 570,
-    "items": 716,
-    "weightTon": 13.78,
-    "unidentified": 63
+    "deliveries": 592,
+    "items": 740,
+    "weightTon": 14.46,
+    "unidentified": 64
    }
   },
   "ערערה בנגב": {
    "out": {
-    "deliveries": 250,
-    "items": 348,
-    "weightTon": 6.64,
-    "unidentified": 16
+    "deliveries": 268,
+    "items": 378,
+    "weightTon": 6.94,
+    "unidentified": 13
    }
   },
   "נווה מדבר": {
@@ -56,42 +56,42 @@
   },
   "שגב שלום": {
    "out": {
-    "deliveries": 79,
-    "items": 94,
-    "weightTon": 1.68,
-    "unidentified": 8
+    "deliveries": 84,
+    "items": 108,
+    "weightTon": 1.89,
+    "unidentified": 7
    }
   },
   "רהט": {
    "out": {
-    "deliveries": 547,
-    "items": 762,
-    "weightTon": 15.57,
-    "unidentified": 35
+    "deliveries": 569,
+    "items": 795,
+    "weightTon": 16.41,
+    "unidentified": 31
    }
   },
   "חורה": {
    "out": {
-    "deliveries": 76,
-    "items": 139,
+    "deliveries": 77,
+    "items": 140,
     "weightTon": 3.07,
     "unidentified": 5
    }
   },
   "ערד": {
    "out": {
-    "deliveries": 10,
-    "items": 14,
-    "weightTon": 0.32,
+    "deliveries": 11,
+    "items": 15,
+    "weightTon": 0.33,
     "unidentified": 3
    }
   },
   "תל שבע": {
    "out": {
-    "deliveries": 126,
-    "items": 183,
-    "weightTon": 3.26,
-    "unidentified": 11
+    "deliveries": 137,
+    "items": 197,
+    "weightTon": 3.59,
+    "unidentified": 12
    }
   },
   "להבים": {
@@ -127,5 +127,5 @@
    }
   }
  },
- "updated": "2026-11-19T06:42:12.867Z"
+ "updated": "2026-11-29T11:07:34.840Z"
 }

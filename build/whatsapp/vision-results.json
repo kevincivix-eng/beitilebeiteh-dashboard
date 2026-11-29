@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-19T06:42:07.154Z",
+ "generated": "2026-11-29T12:59:51.204682+02:00",
  "note": "Keyed by the representative photo filename, which survives re-clustering.",
- "count": 934,
+ "count": 978,
  "results": {
   "00000059-PHOTO-2026-06-08-13-39-35.jpg": {
    "items": [
@@ -7286,6 +7286,358 @@
   "00003654-PHOTO-2026-11-13-11-44-41.jpg": {
    "items": [],
    "notAnItem": true
+  },
+  "00006263-PHOTO-2026-07-19-18-08-15.jpg": {
+   "items": [
+    {
+     "nameHe": "ארונית",
+     "qty": 1
+    }
+   ]
+  },
+  "00011376-PHOTO-2026-09-03-13-35-42.jpg": {
+   "items": [
+    {
+     "nameHe": "מתלה בגדים",
+     "qty": 3
+    }
+   ]
+  },
+  "00011768-PHOTO-2026-09-06-12-39-33.jpg": {
+   "items": [
+    {
+     "nameHe": "עצי הסקה",
+     "qty": 1
+    }
+   ]
+  },
+  "00013106-PHOTO-2026-09-27-12-04-59.jpg": {
+   "items": [
+    {
+     "nameHe": "מדפסת",
+     "qty": 1
+    }
+   ]
+  },
+  "00015000-PHOTO-2026-11-03-09-50-55.jpg": {
+   "items": [
+    {
+     "nameHe": "חבל כביסה",
+     "qty": 1
+    }
+   ]
+  },
+  "00015702-PHOTO-2026-11-17-10-45-26.jpg": {
+   "items": [
+    {
+     "nameHe": "קולט אדים",
+     "qty": 1
+    }
+   ]
+  },
+  "cdf3781c13b508b025f1a067e10e96e0fc17c0dd9bd8a65942be3610a2570159.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 10
+    }
+   ]
+  },
+  "3fc61d1853659cb2bf778f529dae785963484548d421df2cb4bf8e99cc5c35f0.jpg": {
+   "items": [
+    {
+     "nameHe": "אמבטיה לתינוק",
+     "qty": 1
+    }
+   ]
+  },
+  "4232fa23be9d6a51a472b7d4054086f55df97f8a94eceb58af32486df96e28bd.jpg": {
+   "items": [
+    {
+     "nameHe": "שולחן טלוויזיה",
+     "qty": 1
+    }
+   ]
+  },
+  "caa8402a0fd05a1f723ec267c2ae1cd77bac94249fe1759a694923ba9c0b3019.jpg": {
+   "items": [
+    {
+     "nameHe": "תיק בית ספר",
+     "qty": 3
+    }
+   ]
+  },
+  "b3c0d030c04629822e06b5005eff4a638a4b20eb94ec170abb9e5f3979483e75.jpg": {
+   "items": [
+    {
+     "nameHe": "ארון בגדים",
+     "qty": 1
+    }
+   ]
+  },
+  "306529bb5662470080f4f7e6f6488a17a5c1c20b5c21bbf8c3f70171ab7f209e.jpg": {
+   "items": [
+    {
+     "nameHe": "ארון בגדים",
+     "qty": 1
+    }
+   ]
+  },
+  "5550c6c2249b670781b3a90bac06e6a557706eb0cd9103b1dfaf8dcb1b07f763.jpg": {
+   "items": [
+    {
+     "nameHe": "מיטה זוגית",
+     "qty": 1
+    }
+   ]
+  },
+  "0012947eb574cd9a258892420808776f868e6982877aae392762fa07472bf88c.jpg": {
+   "items": [
+    {
+     "nameHe": "סטים של כלי מטבח וכלי בישול - צלחות, כוסות, סירים, וכו",
+     "qty": 12
+    }
+   ]
+  },
+  "20953d859207c1d08c1b4e7ac0555d9ca69e9f505ba95e9b898bacce76c316c4.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 26
+    }
+   ]
+  },
+  "f046da5e73446e3cbae80736b826d4a62f0f5384e7b5752a02e553facde05b79.jpg": {
+   "items": [
+    {
+     "nameHe": "קולט אדים",
+     "qty": 1
+    }
+   ]
+  },
+  "b38005cfd06daabcad5c1939a2615096725bfcc42b620b8115afd9c48f528c3a.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 8
+    }
+   ]
+  },
+  "59f6f3d27a5a86ea190b8d4cd56f189d9afc04182963cb1a88f8219101f4916a.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 60
+    }
+   ]
+  },
+  "d9891a09213ea2e7e32773c17d227e1f0c36fcc7a7d2c41bb0d6b03f4db779e3.jpg": {
+   "items": [
+    {
+     "nameHe": "כיריים גז",
+     "qty": 1
+    }
+   ]
+  },
+  "835acda385173955123c9ffdfe9a9f144cd29bb9d4f64787d5b753b2ecdced0a.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 9
+    }
+   ]
+  },
+  "f736857d2776191feb086ba3b581e5c43765c5b8ae4e22c452878c9680d2ba06.jpg": {
+   "items": [
+    {
+     "nameHe": "מיטת תינוק",
+     "qty": 1
+    }
+   ]
+  },
+  "c3996192aea478780939440195ce21b2e6750a0ef364d5558ea5c19eb405953b.jpg": {
+   "items": [
+    {
+     "nameHe": "סל קל לרכב",
+     "qty": 1
+    }
+   ]
+  },
+  "d8f43660b58f4fb346d9e9032d4d4a11100c74f26631cc771d419474850a1d6b.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 6
+    }
+   ]
+  },
+  "87ac05e145e8021f0d88a55684a8d50b29eccdcc1f797fc37ed5600f923b59da.jpg": {
+   "items": [
+    {
+     "nameHe": "מערכת שמע",
+     "qty": 3
+    }
+   ]
+  },
+  "53e1499f479dd41011686cfd7e23d686ab637d5539b3554e950324a66ccb0e59.jpg": {
+   "items": [
+    {
+     "nameHe": "חיתולי תינוק",
+     "qty": 1
+    }
+   ]
+  },
+  "8934d5a39819289f8f79ec447e5c5fcf308a711684aa26680724dd4a9eea8966.jpg": {
+   "items": [
+    {
+     "nameHe": "סטים של כלי מטבח וכלי בישול - צלחות, כוסות, סירים, וכו",
+     "qty": 12
+    }
+   ]
+  },
+  "ade498b377980249ebcbb40da6398c25d6f2ec97d45602e932620bd7c65988c4.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 1
+    }
+   ]
+  },
+  "a1eea01e40501a39049224a9639caff1111a3d58a17592e3cd890f4f88d8ac0a.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 14
+    }
+   ]
+  },
+  "94e37c820b1cac4ec02084bff73ccb4ea4c1a2b7e6eb10b00d61e5e82c05adbd.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 8
+    }
+   ]
+  },
+  "797c70149e7078a2eaa1af44a68c49012399bdc648fff364912534d54bf72234.jpg": {
+   "items": [
+    {
+     "nameHe": "מקרר",
+     "qty": 1
+    }
+   ]
+  },
+  "511b817fee615f6b4d528f1fc273ce446ef9247d26e12e2a24ee5986dcb37df7.jpg": {
+   "items": [
+    {
+     "nameHe": "סט ספות",
+     "qty": 1
+    }
+   ]
+  },
+  "31f6098d8a6a9ec784e8c7c9180522e3ff8513efc9f7dbd562875e40675ae57b.jpg": {
+   "items": [
+    {
+     "nameHe": "מטרנה לתינוק",
+     "qty": 1
+    }
+   ]
+  },
+  "9c5a24591b84b3c237963f3c4b60d6cc0b12edcbffd317d88605278bfd6ebfc2.jpg": {
+   "items": [
+    {
+     "nameHe": "ציוד תינוק",
+     "qty": 8
+    }
+   ]
+  },
+  "dca2a45a058dcdbc84fde1c747d96f7b69e1ca7667f2af5548298dcc09e221af.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 8
+    }
+   ]
+  },
+  "70366ee52299fb2ca84100d515ce556f7471ebbf551f13525e6b1b3c74a0e9e2.jpg": {
+   "items": [
+    {
+     "nameHe": "שטיחים לבית",
+     "qty": 3
+    }
+   ]
+  },
+  "622c63354fc9dfd78e94f4b3e5c2534e65a93b79a92bec3ee922cb98aedc3a4c.jpg": {
+   "items": [
+    {
+     "nameHe": "ארונית",
+     "qty": 1
+    }
+   ]
+  },
+  "98781933e3ce71143563ce7b6d50203f581a5c3a9b4edbdacd1720e4cddce8b0.jpg": {
+   "items": [
+    {
+     "nameHe": "חיתולי תינוק",
+     "qty": 2
+    }
+   ]
+  },
+  "6b3518cfa2de7ccc335250a69fa32fd83f78a01862594b4047941f5a752e3f8d.jpg": {
+   "items": [
+    {
+     "nameHe": "נדנדה לתינוק",
+     "qty": 1
+    }
+   ]
+  },
+  "e7edb0cb9cb2493bf8f5fa2ba90d708404d3437178968d4da0f57e8213229231.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 6
+    }
+   ]
+  },
+  "058d6fd31cc8f08f42fbfeedfeebf30b68af46bbc751c25361ddc1d02ce6a282.jpg": {
+   "items": [
+    {
+     "nameHe": "ארון בגדים",
+     "qty": 1
+    }
+   ]
+  },
+  "2e4d4106bd563eb2dfe9e597037e57dee3c7764f5e4995af0798cee9f8b93501.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 5
+    }
+   ]
+  },
+  "4c5e18e08ea09414feb707612100eaab2284e54a1e35c9f6d0bc2d2e33565245.jpg": {
+   "items": [
+    {
+     "nameHe": "קולט אדים",
+     "qty": 1
+    }
+   ]
+  },
+  "190551181615843260a6d298a3b2e5dc9c631c0ab151791e2d2933f2a382f67d.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 10
+    }
+   ]
+  },
+  "329f150424eb6effb519e471782d7f1e8206b14c3d422d9ec5e2a4e3a3e4c0e4.jpg": {
+   "items": [
+    {
+     "nameHe": "מקרר",
+     "qty": 1
+    }
+   ]
   }
  }
 }

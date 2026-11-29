@@ -14,14 +14,14 @@
     "ton": 97.46
    },
    "new": {
-    "deliveries": 250,
-    "items": 348,
-    "ton": 6.64
+    "deliveries": 268,
+    "items": 378,
+    "ton": 6.94
    },
    "total": {
-    "deliveries": 1331,
-    "items": 8432,
-    "ton": 104.1
+    "deliveries": 1349,
+    "items": 8462,
+    "ton": 104.4
    }
   },
   {
@@ -32,14 +32,14 @@
     "ton": 20.54
    },
    "new": {
-    "deliveries": 547,
-    "items": 762,
-    "ton": 15.57
+    "deliveries": 569,
+    "items": 795,
+    "ton": 16.41
    },
    "total": {
-    "deliveries": 1027,
-    "items": 2008,
-    "ton": 36.11
+    "deliveries": 1049,
+    "items": 2041,
+    "ton": 36.95
    }
   },
   {
@@ -50,13 +50,13 @@
     "ton": 9.44
    },
    "new": {
-    "deliveries": 76,
-    "items": 139,
+    "deliveries": 77,
+    "items": 140,
     "ton": 3.07
    },
    "total": {
-    "deliveries": 213,
-    "items": 1186,
+    "deliveries": 214,
+    "items": 1187,
     "ton": 12.51
    }
   },
@@ -68,14 +68,14 @@
     "ton": 6.32
    },
    "new": {
-    "deliveries": 570,
-    "items": 716,
-    "ton": 13.78
+    "deliveries": 592,
+    "items": 740,
+    "ton": 14.46
    },
    "total": {
-    "deliveries": 817,
-    "items": 1138,
-    "ton": 20.1
+    "deliveries": 839,
+    "items": 1162,
+    "ton": 20.78
    }
   },
   {
@@ -86,14 +86,14 @@
     "ton": 8.09
    },
    "new": {
-    "deliveries": 92,
-    "items": 124,
-    "ton": 2.25
+    "deliveries": 93,
+    "items": 125,
+    "ton": 2.26
    },
    "total": {
-    "deliveries": 211,
-    "items": 723,
-    "ton": 10.34
+    "deliveries": 212,
+    "items": 724,
+    "ton": 10.35
    }
   },
   {
@@ -104,14 +104,14 @@
     "ton": 7.13
    },
    "new": {
-    "deliveries": 126,
-    "items": 183,
-    "ton": 3.26
+    "deliveries": 137,
+    "items": 197,
+    "ton": 3.59
    },
    "total": {
-    "deliveries": 257,
-    "items": 646,
-    "ton": 10.39
+    "deliveries": 268,
+    "items": 660,
+    "ton": 10.72
    }
   },
   {
@@ -122,14 +122,14 @@
     "ton": 4.03
    },
    "new": {
-    "deliveries": 100,
-    "items": 143,
-    "ton": 3.04
+    "deliveries": 105,
+    "items": 149,
+    "ton": 3.18
    },
    "total": {
-    "deliveries": 189,
-    "items": 447,
-    "ton": 7.07
+    "deliveries": 194,
+    "items": 453,
+    "ton": 7.21
    }
   },
   {
@@ -140,14 +140,14 @@
     "ton": 4.34
    },
    "new": {
-    "deliveries": 79,
-    "items": 94,
-    "ton": 1.68
+    "deliveries": 84,
+    "items": 108,
+    "ton": 1.89
    },
    "total": {
-    "deliveries": 147,
-    "items": 410,
-    "ton": 6.02
+    "deliveries": 152,
+    "items": 424,
+    "ton": 6.23
    }
   },
   {
@@ -194,14 +194,14 @@
     "ton": 0.54
    },
    "new": {
-    "deliveries": 10,
-    "items": 14,
-    "ton": 0.32
+    "deliveries": 11,
+    "items": 15,
+    "ton": 0.33
    },
    "total": {
-    "deliveries": 19,
-    "items": 42,
-    "ton": 0.86
+    "deliveries": 20,
+    "items": 43,
+    "ton": 0.87
    }
   },
   {
