@@ -973,6 +973,211 @@
    "phoneHashes": [
     "acac2e656d13eab0"
    ]
+  },
+  {
+   "id": "3A396243D4F6EB30E177",
+   "group": 4,
+   "time": "11:29:06",
+   "sec": 41346,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "329f150424eb6effb519e471782d7f1e8206b14c3d422d9ec5e2a4e3a3e4c0e4",
+     "md5": "5a27846ac99d4736c01957dad0b90c51",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A9F4C4D8D4B43DCA84C",
+   "group": 2,
+   "time": "11:29:07",
+   "sec": 41347,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "329f150424eb6effb519e471782d7f1e8206b14c3d422d9ec5e2a4e3a3e4c0e4",
+     "md5": "5a27846ac99d4736c01957dad0b90c51",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A78D34C83E1FBAAAC3E",
+   "group": 4,
+   "time": "11:29:07",
+   "sec": 41347,
+   "sender": "m:89ecf743f6",
+   "text": "بس مهم جدا تكتبي انها في طابق ثاني يعني بدها ناس يشيلوها\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "dfe60602a1db3417"
+   ]
+  },
+  {
+   "id": "3AA126064581ABB2C63D",
+   "group": 3,
+   "time": "11:29:08",
+   "sec": 41348,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "329f150424eb6effb519e471782d7f1e8206b14c3d422d9ec5e2a4e3a3e4c0e4",
+     "md5": "5a27846ac99d4736c01957dad0b90c51",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7C0772EC522562ED27",
+   "group": 2,
+   "time": "11:29:09",
+   "sec": 41349,
+   "sender": "m:89ecf743f6",
+   "text": "بس مهم جدا تكتبي انها في طابق ثاني يعني بدها ناس يشيلوها\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "dfe60602a1db3417"
+   ]
+  },
+  {
+   "id": "3A90954F6D82F9B4085C",
+   "group": 6,
+   "time": "11:29:09",
+   "sec": 41349,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "329f150424eb6effb519e471782d7f1e8206b14c3d422d9ec5e2a4e3a3e4c0e4",
+     "md5": "5a27846ac99d4736c01957dad0b90c51",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD3812AC9BC0B387BDA",
+   "group": 3,
+   "time": "11:29:10",
+   "sec": 41350,
+   "sender": "m:89ecf743f6",
+   "text": "بس مهم جدا تكتبي انها في طابق ثاني يعني بدها ناس يشيلوها\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "dfe60602a1db3417"
+   ]
+  },
+  {
+   "id": "3AD9894F5AF103DC9694",
+   "group": 6,
+   "time": "11:29:10",
+   "sec": 41350,
+   "sender": "m:89ecf743f6",
+   "text": "بس مهم جدا تكتبي انها في طابق ثاني يعني بدها ناس يشيلوها\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "dfe60602a1db3417"
+   ]
+  },
+  {
+   "id": "3ACA08F51BDBCF05C3CE",
+   "group": 1,
+   "time": "11:29:13",
+   "sec": 41353,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "329f150424eb6effb519e471782d7f1e8206b14c3d422d9ec5e2a4e3a3e4c0e4",
+     "md5": "5a27846ac99d4736c01957dad0b90c51",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF892A346653E0D3535",
+   "group": 1,
+   "time": "11:29:14",
+   "sec": 41354,
+   "sender": "m:89ecf743f6",
+   "text": "بس مهم جدا تكتبي انها في طابق ثاني يعني بدها ناس يشيلوها\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "dfe60602a1db3417"
+   ]
+  },
+  {
+   "id": "3AB3C2D3ACF8B47D86EE",
+   "group": 4,
+   "time": "11:30:03",
+   "sec": 41403,
+   "sender": "m:89ecf743f6",
+   "text": "هيذي ثلاجتي القديمه مره بتصقع مره لا ودها يمكن غاز او هوايه جديده وباقي كله تمام حرام ارميها بتعرفي ناس محتاجه تجي تاخذها",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8F3F6F5F1B47B05A9A",
+   "group": 3,
+   "time": "11:30:04",
+   "sec": 41404,
+   "sender": "m:89ecf743f6",
+   "text": "هيذي ثلاجتي القديمه مره بتصقع مره لا ودها يمكن غاز او هوايه جديده وباقي كله تمام حرام ارميها بتعرفي ناس محتاجه تجي تاخذها",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD07842A869DD68596D",
+   "group": 6,
+   "time": "11:30:04",
+   "sec": 41404,
+   "sender": "m:89ecf743f6",
+   "text": "هيذي ثلاجتي القديمه مره بتصقع مره لا ودها يمكن غاز او هوايه جديده وباقي كله تمام حرام ارميها بتعرفي ناس محتاجه تجي تاخذها",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3B9347F9D020B2AA04",
+   "group": 1,
+   "time": "11:30:05",
+   "sec": 41405,
+   "sender": "m:89ecf743f6",
+   "text": "هيذي ثلاجتي القديمه مره بتصقع مره لا ودها يمكن غاز او هوايه جديده وباقي كله تمام حرام ارميها بتعرفي ناس محتاجه تجي تاخذها",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A5BDBE9A0C7AE65E79A",
+   "group": 2,
+   "time": "11:30:05",
+   "sec": 41405,
+   "sender": "m:89ecf743f6",
+   "text": "هيذي ثلاجتي القديمه مره بتصقع مره لا ودها يمكن غاز او هوايه جديده وباقي كله تمام حرام ارميها بتعرفي ناس محتاجه تجي تاخذها",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1044,6 +1249,16 @@
    "count": 1,
    "whoHashes": [
     "928cacd727a95483"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-11-29T08:59:47.799Z",
+   "time": "10:59:47",
+   "count": 1,
+   "whoHashes": [
+    "fe7510464c0c6481"
    ]
   }
  ]
