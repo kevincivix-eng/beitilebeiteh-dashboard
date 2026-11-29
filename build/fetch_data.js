@@ -1,11 +1,17 @@
 #!/usr/bin/env node
 /**
  * Build-time data fetch for "מביתי לביתך" dashboard.
- * Pulls EVENT + חפצים מועברים from Airtable, aggregates, and writes data/*.json.
- * Token is read from env (AIRTABLE_API_KEY) — never shipped to the browser.
+ * Aggregates EVENT + חפצים מועברים and writes data/*.json.
  *
- * Local dev: AIRTABLE_API_KEY=pat... node build/fetch_data.js
- * CI: token provided via GitHub Actions secret.
+ * The two Airtable tables are read from data/airtable-source.json, not from
+ * Airtable. The base stopped receiving records on 2026-05-07, when the
+ * initiative moved to the WhatsApp groups, so the build no longer holds a
+ * credential for it. Refresh the snapshot by hand with
+ * build/airtable_snapshot.js if that ever changes.
+ *
+ * Still fetched live, because these do still change: SharePoint (membership)
+ * and the Meta Graph API (social). Both fail soft — the build keeps the
+ * committed snapshot rather than publishing a gap.
  */
 const fs = require('fs');
 const { mergeWhatsApp } = require('./merge_whatsapp');
@@ -25,11 +31,9 @@ function dayMeasured(endTime) {
   return new Date(t - 864e5).toISOString().slice(0, 10);
 }
 const path = require('path');
-const https = require('https');
 
-const API_KEY = process.env.AIRTABLE_API_KEY;
-const BASE_ID = 'appOPXerkRuO4YH1D';
 const DATA_DIR = path.join(__dirname, '..', 'data');
+const AIRTABLE_SNAPSHOT = path.join(DATA_DIR, 'airtable-source.json');
 
 // Microsoft Graph (SharePoint Excel — membership tracking)
 const MS_TENANT = process.env.MS_TENANT_ID;
@@ -43,37 +47,31 @@ const META_PAGE = process.env.META_PAGE_ID;
 const META_IG = process.env.META_IG_USER_ID;
 const GRAPH = 'https://graph.facebook.com/v21.0';
 
-if (!API_KEY) {
-  console.error('❌ AIRTABLE_API_KEY missing.');
-  process.exit(1);
-}
-
-function fetchTable(table, fields) {
-  return new Promise((resolve, reject) => {
-    const records = [];
-    const go = (offset) => {
-      let q = `pageSize=100`;
-      if (fields) fields.forEach((f) => (q += `&fields%5B%5D=${encodeURIComponent(f)}`));
-      if (offset) q += `&offset=${offset}`;
-      const url = `https://api.airtable.com/v0/${BASE_ID}/${encodeURIComponent(table)}?${q}`;
-      https
-        .get(url, { headers: { Authorization: `Bearer ${API_KEY}` } }, (res) => {
-          const chunks = [];
-          res.on('data', (c) => chunks.push(c));
-          res.on('end', () => {
-            const data = Buffer.concat(chunks).toString('utf8');
-            if (res.statusCode < 200 || res.statusCode >= 300)
-              return reject(new Error(`${table} ${res.statusCode}: ${data}`));
-            const j = JSON.parse(data);
-            records.push(...j.records);
-            if (j.offset) go(j.offset);
-            else resolve(records);
-          });
-        })
-        .on('error', reject);
-    };
-    go();
-  });
+/**
+ * The frozen Airtable tables, in the shape fetchTable() used to return, so the
+ * aggregation below is unchanged: the RAW rows are what is committed, not the
+ * totals, and every derivation downstream still runs on each build.
+ *
+ * A missing snapshot is fatal. It is 39% of the deliveries, 80% of the items
+ * and 71% of the tonnage, and flows.json and the beneficiary count have no
+ * other source — the WhatsApp groups record only where an item came FROM.
+ * Publishing without it would silently show a third of the initiative's work.
+ */
+function airtableTable(key) {
+  let snap;
+  try {
+    snap = JSON.parse(fs.readFileSync(AIRTABLE_SNAPSHOT, 'utf8'));
+  } catch (e) {
+    console.error(`❌ data/airtable-source.json is missing or unreadable: ${e.message}`);
+    console.error('   Rebuild it with: AIRTABLE_API_KEY=pat... node build/airtable_snapshot.js');
+    process.exit(1);
+  }
+  const t = snap.tables && snap.tables[key];
+  if (!t || !Array.isArray(t.records)) {
+    console.error(`❌ data/airtable-source.json has no '${key}' table.`);
+    process.exit(1);
+  }
+  return t.records;
 }
 
 const f = (r, k) => r.fields[k];
@@ -509,23 +507,9 @@ async function fetchSocial() {
 }
 
 (async () => {
-  console.log('⏳ Fetching Airtable…');
-  const events = await fetchTable('EVENT', [
-    'מאיפה יוצאת המסירה',
-    'לאן נמסרת',
-    'אנשים שמועבר עליהם',
-    'תאריך',
-  ]);
-  const items = await fetchTable('חפצים מועברים', [
-    'כמות',
-    'קטגוריה לBI',
-    'חפץ לBI',
-    'משקל חפץ כפול כמות',
-    'עיר מוצא',
-    'תאריך העברה',
-    'העברות',
-  ]);
-  console.log(`✅ EVENT: ${events.length}, חפצים מועברים: ${items.length}`);
+  const events = airtableTable('events');
+  const items = airtableTable('items');
+  console.log(`📦 Airtable snapshot — EVENT: ${events.length}, חפצים מועברים: ${items.length}`);
 
   // ---- membership tracking (SharePoint Excel via Graph) ----
   const membersData = await fetchMembers();

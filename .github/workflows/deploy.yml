@@ -46,9 +46,12 @@ jobs:
           node build/whatsapp/build-exp.js
           node build/whatsapp/vision-wanted.js
 
-      - name: Fetch fresh data (Airtable + SharePoint + Meta social)
+      # Airtable is not here on purpose. Its base stopped receiving records on
+      # 2026-05-07 and the rows are committed in data/airtable-source.json, so
+      # CI holds no Airtable credential. build/airtable_snapshot.js refreshes
+      # it by hand if the base is ever maintained again.
+      - name: Fetch fresh data (SharePoint + Meta social)
         env:
-          AIRTABLE_API_KEY: ${{ secrets.AIRTABLE_API_KEY }}
           MS_TENANT_ID: ${{ secrets.MS_TENANT_ID }}
           MS_CLIENT_ID: ${{ secrets.MS_CLIENT_ID }}
           MS_CLIENT_SECRET: ${{ secrets.MS_CLIENT_SECRET }}

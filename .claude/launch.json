@@ -4,8 +4,19 @@
     {
       "name": "dashboard",
       "runtimeExecutable": "node",
-      "runtimeArgs": [".claude/serve.js"],
+      "runtimeArgs": [
+        ".claude/serve.js"
+      ],
       "port": 8766
+    },
+    {
+      "name": "dashboard (local data)",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "LOCAL_DATA=1 node .claude/serve.js"
+      ],
+      "port": 8767
     }
   ]
 }

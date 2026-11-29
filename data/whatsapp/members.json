@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-19T06:39:49.662Z",
+ "generated": "2026-11-29T12:39:25.749Z",
  "note": "Counted from the chat exports. Only covers days inside each chat's own window — see coverage.",
  "totals": {
-  "joined": 13661,
-  "left": 8952,
+  "joined": 13753,
+  "left": 9072,
   "undatedJoined": 15,
   "undatedLeft": 0
  },
@@ -5263,13 +5263,177 @@
   },
   {
    "date": "2026-11-18",
-   "joined": 1,
-   "left": 3,
-   "cumulative": 13661,
+   "joined": 2,
+   "left": 7,
+   "cumulative": 13662,
    "groups": [
     2,
     4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-11-19",
+   "joined": 3,
+   "left": 5,
+   "cumulative": 13665,
+   "groups": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-11-20",
+   "joined": 9,
+   "left": 11,
+   "cumulative": 13674,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-11-21",
+   "joined": 7,
+   "left": 17,
+   "cumulative": 13681,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-11-22",
+   "joined": 9,
+   "left": 14,
+   "cumulative": 13690,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-11-23",
+   "joined": 27,
+   "left": 5,
+   "cumulative": 13717,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-11-24",
+   "joined": 1,
+   "left": 12,
+   "cumulative": 13718,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-11-25",
+   "joined": 3,
+   "left": 13,
+   "cumulative": 13721,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
     5
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-11-26",
+   "joined": 15,
+   "left": 11,
+   "cumulative": 13736,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-11-27",
+   "joined": 12,
+   "left": 12,
+   "cumulative": 13748,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-11-28",
+   "joined": 2,
+   "left": 10,
+   "cumulative": 13750,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-11-29",
+   "joined": 3,
+   "left": 6,
+   "cumulative": 13753,
+   "groups": [
+    1,
+    2,
+    5,
+    6,
+    7
    ],
    "live": true
   }
