@@ -187,6 +187,16 @@ html, body {
   background: rgba(255,255,255,.92); backdrop-filter: blur(4px);
   border-radius: 12px; padding: 12px 14px; box-shadow: var(--shadow);
   font-size: 12px; max-width: 200px;
+  /* The legend is anchored to the bottom and grows upward: one row per council,
+   * plus the line-width scale and the motion control. At 16 rows it is 585px,
+   * which is taller than the map card on a laptop screen — and the card is
+   * `overflow: hidden`, so the top of the list was simply cut off, councils and
+   * all. A fixed card height would only move the cliff, since the list grows
+   * whenever a council is added. So it scrolls instead: nothing is ever
+   * unreachable, and the buttons inside keep it reachable by keyboard too. */
+  max-height: calc(100% - 32px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 .map-legend h2 { margin: 6px 0 8px; font-size: 13px; color: var(--green); }
 .legend-item {
