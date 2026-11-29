@@ -832,6 +832,17 @@
    "phoneHashes": []
   },
   {
+   "id": "3ABFD2A493CB72E0DFC9",
+   "group": 1,
+   "time": "09:33:10",
+   "sec": 34390,
+   "sender": "m:89ecf743f6",
+   "text": "اللقيه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
    "id": "3AB4B0E04425D09080EC",
    "group": 2,
    "time": "09:33:10",
@@ -847,6 +858,121 @@
    ],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3AB446984BE0EE8240BE",
+   "group": 1,
+   "time": "09:33:11",
+   "sec": 34391,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "acac2e656d13eab0"
+   ]
+  },
+  {
+   "id": "3A65AFF4022C3B07ED50",
+   "group": 2,
+   "time": "09:33:11",
+   "sec": 34391,
+   "sender": "m:89ecf743f6",
+   "text": "اللقيه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA125769511E080823E",
+   "group": 3,
+   "time": "09:33:11",
+   "sec": 34391,
+   "sender": "m:89ecf743f6",
+   "text": "اللقيه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A5B1789287A434F7431",
+   "group": 4,
+   "time": "09:33:11",
+   "sec": 34391,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "acac2e656d13eab0"
+   ]
+  },
+  {
+   "id": "3AF837B64C307CEC7020",
+   "group": 2,
+   "time": "09:33:12",
+   "sec": 34392,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "acac2e656d13eab0"
+   ]
+  },
+  {
+   "id": "3A83F230D5623F3BE545",
+   "group": 3,
+   "time": "09:33:12",
+   "sec": 34392,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "acac2e656d13eab0"
+   ]
+  },
+  {
+   "id": "3A6487E258CC9FA76830",
+   "group": 6,
+   "time": "09:33:13",
+   "sec": 34393,
+   "sender": "m:89ecf743f6",
+   "text": "من نمر ٣٧ ل ٣٩",
+   "media": [
+    {
+     "sha256": "190551181615843260a6d298a3b2e5dc9c631c0ab151791e2d2933f2a382f67d",
+     "md5": "104db27e43e73924ea2973b7ecababc2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A90F37280DB01D7F258",
+   "group": 6,
+   "time": "09:33:14",
+   "sec": 34394,
+   "sender": "m:89ecf743f6",
+   "text": "اللقيه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A1DE9A74D3AD8CAD956",
+   "group": 6,
+   "time": "09:33:14",
+   "sec": 34394,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "acac2e656d13eab0"
+   ]
   }
  ],
  "events": [
