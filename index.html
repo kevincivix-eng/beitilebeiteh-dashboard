@@ -41,7 +41,6 @@
     </nav>
     <div class="sidebar__footer">
       <p id="lastUpdated">—</p>
-      <a href="#accessibility" class="nav__a11y-link">הצהרת נגישות</a>
     </div>
   </aside>
 
@@ -220,105 +219,12 @@
       </div>
     </section>
 
-    <!-- ======================================================================
-         ACCESSIBILITY STATEMENT — required by תקנה 35ה of the Equal Rights for
-         Persons with Disabilities (Service Accessibility) Regulations, 2013.
-         The regulation requires it to be published in a prominent place; it is
-         linked from the sidebar footer, which is on every screen of the app.
-
-         The three fields marked data-a11y-todo are the ones no developer can
-         fill in: the responsible body's legal name and the accessibility
-         contact. Until they are filled the statement is incomplete, which is
-         why they are displayed as a visible warning rather than hidden in a
-         comment.
-         ====================================================================== -->
-    <section class="view a11y-page" id="view-accessibility" aria-labelledby="h-accessibility" hidden>
-      <header class="view__head">
-        <h1 id="h-accessibility">הצהרת נגישות</h1>
-        <p>נגישות הדשבורד לפי תקן ישראלי 5568 ברמת AA</p>
-      </header>
-
-      <div class="card">
-        <p class="a11y-todo" data-a11y-todo="true">
-          <strong>להשלמה לפני פרסום:</strong> שם הגוף האחראי, ושם ודרכי ההתקשרות של רכז/ת הנגישות
-          בסוף העמוד. שלושת השדות מסומנים בטקסט כ־<code>[להשלמה]</code>.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>המחויבות שלנו</h2>
-        <p>
-          מיזם «מביתי לביתך» רואה בנגישות חלק מהשירות עצמו, ולא תוספת לו. הדשבורד הזה מציג
-          את נתוני המיזם לציבור, ולכן הושקעה עבודה כדי שיהיה שמיש גם באמצעות קורא מסך,
-          באמצעות מקלדת בלבד, בהגדלת טקסט ובניגודיות גבוהה.
-        </p>
-        <p>
-          הדשבורד נבנה לפי <strong>תקן ישראלי ת"י 5568 ברמת התאמה AA</strong>, המבוסס על
-          הנחיות <span lang="en">WCAG 2.0</span> של ארגון <span lang="en">W3C</span>, כנדרש
-          בתקנה 35 לתקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), תשע"ג־2013.
-          במקומות שבהם הדבר לא הצריך פשרה, יושמו גם קריטריונים מגרסת <span lang="en">WCAG 2.1</span> ברמת AA.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>מה הונגש</h2>
-        <ul>
-          <li>ניווט מלא במקלדת בכל חלקי הדשבורד, כולל הטאבים, מפתח המפה והמפות עצמן.</li>
-          <li>סימון פוקוס ברור ובעל ניגודיות מספקת בכל רכיב שניתן להפעיל.</li>
-          <li>קישור «דילוג לתוכן הראשי» כפריט הראשון בסדר הגלישה.</li>
-          <li>ניגודיות צבעים של 4.5:1 לפחות בטקסט רגיל ו־3:1 בטקסט גדול וברכיבי ממשק.</li>
-          <li>
-            לכל תרשים, מפה ולוח שנה יש חלופה טקסטואלית: טבלת נתונים מלאה שנפתחת תחת
-            התרשים ונגישה לכולם, לא רק לקוראי מסך.
-          </li>
-          <li>תיאור מילולי לכל סמל גרפי, והסתרת סמלים דקורטיביים מקוראי מסך.</li>
-          <li>סימון שפת התוכן: הדף בעברית, ותוכן הפוסטים מסומן כערבית, כך שקורא מסך יקרא אותו במבטא הנכון.</li>
-          <li>מבנה כותרות היררכי ואזורי תוכן מסומנים, לניווט מהיר בקורא מסך.</li>
-          <li>אפשרות לעצור את האנימציה במפה, וכיבוד הגדרת «צמצום אנימציות» של מערכת ההפעלה.</li>
-          <li>תמיכה בהגדלת טקסט עד 200% ובשינוי ריווח טקסט, בלי אובדן תוכן או תפקוד.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <h2>מה עדיין אינו נגיש במלואו</h2>
-        <p>אנחנו מעדיפים לומר במדויק מה חסר, במקום להצהיר על נגישות מלאה:</p>
-        <ul>
-          <li>
-            <strong>המפות האינטראקטיביות.</strong> אפשר למקד אותן ולהזיז אותן במקלדת, אבל
-            קווי המסירה הבודדים אינם ניתנים למיקוד בנפרד. החלופה המלאה היא טבלת הנתונים
-            שמתחת לכל מפה, הכוללת את אותם הנתונים בדיוק.
-          </li>
-          <li>
-            <strong>חלוניות המידע בתרשימים.</strong> התרשימים מצוירים ב־<span lang="en">canvas</span>,
-            וחלונית המידע שנפתחת במעבר עכבר אינה נחשפת לקוראי מסך. הנתונים שבה זמינים
-            במלואם בטבלה שמתחת לכל תרשים.
-          </li>
-          <li>
-            <strong>תמונות מתוך הרשתות החברתיות.</strong> התמונות נשלפות מפייסבוק
-            ומאינסטגרם ואין להן טקסט חלופי במקור. הן מסומנות כדקורטיביות, והתיאור בפועל
-            הוא טקסט הפוסט המופיע לידן.
-          </li>
-        </ul>
-        <p>
-          אם נתקלתם במשהו שאינו נגיש — גם אם אינו מופיע ברשימה הזאת — נשמח לשמוע ונתקן.
-        </p>
-      </div>
-
-      <div class="card">
-        <h2>פנייה בנושא נגישות</h2>
-        <p>בכל שאלה, בקשה או תקלת נגישות אפשר לפנות אלינו:</p>
-        <dl>
-          <dt>הגוף האחראי</dt>
-          <dd data-a11y-todo="true">[להשלמה: השם המלא של הגוף המפעיל את המיזם]</dd>
-          <dt>רכז/ת נגישות</dt>
-          <dd data-a11y-todo="true">[להשלמה: שם ותפקיד]</dd>
-          <dt>דרכי התקשרות</dt>
-          <dd data-a11y-todo="true">[להשלמה: טלפון וכתובת דואר אלקטרוני]</dd>
-          <dt>תאריך עריכת ההצהרה</dt>
-          <dd><time datetime="2026-11-29">29 בנובמבר 2026</time></dd>
-        </dl>
-      </div>
-    </section>
+    <!-- The accessibility statement required by תקנה 35ה lives on branch
+         a11y-statement, held back until three facts exist that no developer
+         can supply: the operating body's legal name, the accessibility
+         coordinator's name and role, and a phone and email for enquiries.
+         Everything else from that work - contrast, keyboard, text
+         alternatives - is live here. -->
   </main>
 
   <!-- Libraries -->

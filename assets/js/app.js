@@ -10,9 +10,6 @@ const App = {
     'items-time': () => ItemsTimeView.init(App.data),
     weights: () => WeightsView.init(App.data),
     social: () => SocialView.init(App.data),
-    // Static content: nothing to initialise, but it has to be a known
-    // route or #accessibility would silently land on the home map.
-    accessibility: () => {},
   },
 };
 
