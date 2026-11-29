@@ -256,7 +256,12 @@ function parseChat({ chat, group, format }, byStamp = {}) {
 // separators, and redact it if what remains is an Israeli mobile number.
 const DIGIT = '[0-9\\u0660-\\u0669]';
 const SEP = '[\\s\\u00a0.\\-\\u2010-\\u2015\\u200e\\u200f\\u202a-\\u202e]*';
-const PHONE_RE = new RegExp(`\\+?${SEP}${DIGIT}(?:${SEP}${DIGIT}){7,14}`, 'g');
+// No upper bound on the run. It used to stop at 15 digits, which split a pair
+// of numbers written one after the other — the first was redacted and the tail
+// of the second fell outside the match and was published. redactRun() only
+// ever replaces a valid 9-12 digit window inside the run, so a long run costs
+// nothing and a greedy one can no longer cut a number in half.
+const PHONE_RE = new RegExp(`\\+?${SEP}${DIGIT}(?:${SEP}${DIGIT}){7,}`, 'g');
 const MOBILE_RE = /^(?:972)?0?5\d{8}$/;
 const asciiDigits = (s) => s.replace(/[\u0660-\u0669]/g,
   (d) => String.fromCharCode(d.charCodeAt(0) - 0x0660 + 48)).replace(/\D/g, '');
@@ -264,7 +269,51 @@ const asMobile = (run) => {
   const d = asciiDigits(run);
   return MOBILE_RE.test(d) ? '0' + d.replace(/^972/, '').replace(/^0/, '') : null;
 };
-const redact = (s) => (s || '').replace(PHONE_RE, (m) => (asMobile(m) ? '[טלפון]' : m));
+
+// The run above is greedy across separators, and a separator is any space. So
+// a size written next to the number — "نمره 36-38 0500000000", "+972 50-000-0000 39"
+// — lands inside the same run, the whole run is then 12-15 digits, it fails the
+// exact-mobile test, and a real number is published in the clear. 62 of them
+// were. Whenever the whole run is not a number, look for one inside it: scan
+// every window of 9-12 digits, longest first, and redact just that window.
+const DIGIT_RE = /[0-9٠-٩]/;
+const findMobile = (run) => {
+  const at = [];
+  for (let i = 0; i < run.length; i += 1) if (DIGIT_RE.test(run[i])) at.push(i);
+  for (let s = 0; s < at.length; s += 1) {
+    for (const len of [12, 11, 10, 9]) {
+      if (s + len > at.length) continue;
+      const from = at[s];
+      const to = at[s + len - 1] + 1;
+      const hit = asMobile(run.slice(from, to));
+      if (hit) return { from, to, mobile: hit };
+    }
+  }
+  return null;
+};
+const redactRun = (run) => {
+  if (asMobile(run)) return '[טלפון]';
+  const hit = findMobile(run);
+  if (!hit) return run;
+  return run.slice(0, hit.from) + '[טלפון]' + redactRun(run.slice(hit.to));
+};
+const redact = (s) => (s || '').replace(PHONE_RE, redactRun);
+
+// Every mobile in a string, by the same search, so the phone-based merge in
+// toBlocks() sees exactly what redact() hides — no more, no less.
+const mobilesIn = (s) => {
+  const out = [];
+  for (const m of (s || '').match(PHONE_RE) || []) {
+    let run = m;
+    const whole = asMobile(run);
+    if (whole) { out.push(whole); continue; }
+    for (let hit = findMobile(run); hit; hit = findMobile(run)) {
+      out.push(hit.mobile);
+      run = run.slice(hit.to);
+    }
+  }
+  return out;
+};
 
 const stripMarks = (s) => s.replace(/[‎‏]/g, '');
 const cleanText = (body) =>
@@ -302,7 +351,7 @@ function enrichBlock(b, mediaHashes) {
   b.mediaHashes = [...new Set(files.map((f) => (mediaHashes[b.group] || {})[f]).filter(Boolean))];
   // same detector as redact(), so a number that identifies a donor for the
   // dedupe is exactly one that gets masked on the way out
-  b.phones = [...new Set((b.text.match(PHONE_RE) || []).map(asMobile).filter(Boolean))];
+  b.phones = [...new Set(mobilesIn(b.text))];
   b.reserved = RESERVED_RE.test(b.text);
   // Arabic token set, used for the fuzzy-text dedupe signal
   b.tokens = [...new Set(

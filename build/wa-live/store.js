@@ -38,20 +38,48 @@ const DIGIT = '[0-9\\u0660-\\u0669]';
 const SEP = '[\\s\\u00a0.\\-\\u2010-\\u2015\\u200e\\u200f\\u202a-\\u202e]*';
 // No separator before the first digit: letting it eat the leading space glued
 // the previous word to the marker and broke the word tokens the dedupe compares.
-const PHONE_RE = new RegExp(`\\+?${DIGIT}(?:${SEP}${DIGIT}){7,14}`, 'g');
+const PHONE_RE = new RegExp(`\\+?${DIGIT}(?:${SEP}${DIGIT}){7,}`, 'g');
 const MOBILE_RE = /^(?:972)?0?5\d{8}$/;
 const asciiDigits = (s) => s.replace(/[٠-٩]/g,
   (d) => String.fromCharCode(d.charCodeAt(0) - 0x0660 + 48)).replace(/\D/g, '');
+const asMobile = (run) => {
+  const d = asciiDigits(run);
+  return MOBILE_RE.test(d) ? '0' + d.replace(/^972/, '').replace(/^0/, '') : null;
+};
+
+// A separator is any space, so a size written beside the number — "نمره 36-38
+// 0500000000" — joins the same run, the run is then too long to be a number,
+// and the test above used to pass the whole thing through in the clear. Look
+// inside the run instead: the first 9-12 digit window that IS a number gets
+// replaced, and whatever is left of the run is searched again.
+const DIGIT_RE = /[0-9٠-٩]/;
+const findMobile = (run) => {
+  const at = [];
+  for (let i = 0; i < run.length; i += 1) if (DIGIT_RE.test(run[i])) at.push(i);
+  for (let s = 0; s < at.length; s += 1) {
+    for (const len of [12, 11, 10, 9]) {
+      if (s + len > at.length) continue;
+      const from = at[s];
+      const to = at[s + len - 1] + 1;
+      const mobile = asMobile(run.slice(from, to));
+      if (mobile) return { from, to, mobile };
+    }
+  }
+  return null;
+};
 
 /** Replace every phone number with a marker, and return the hashes separately. */
 function redact(text) {
   const hashes = [];
-  const clean = (text || '').replace(PHONE_RE, (m) => {
-    const d = asciiDigits(m);
-    if (!MOBILE_RE.test(d)) return m;
-    hashes.push(hashPhone('0' + d.replace(/^972/, '').replace(/^0/, '')));
-    return '[טלפון]';
-  });
+  const run1 = (run) => {
+    const whole = asMobile(run);
+    if (whole) { hashes.push(hashPhone(whole)); return '[טלפון]'; }
+    const hit = findMobile(run);
+    if (!hit) return run;
+    hashes.push(hashPhone(hit.mobile));
+    return run.slice(0, hit.from) + '[טלפון]' + run1(run.slice(hit.to));
+  };
+  const clean = (text || '').replace(PHONE_RE, run1);
   return { text: clean, phoneHashes: [...new Set(hashes)] };
 }
 
