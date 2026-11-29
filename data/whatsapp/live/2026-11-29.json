@@ -2947,6 +2947,46 @@
    "at": "2026-11-29T15:48:41.000Z",
    "time": "17:48:41",
    "targetId": "AC79633A8AFB20333780D2C73F9D2C8C"
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-11-29T19:20:10.681Z",
+   "time": "21:20:10",
+   "count": 1,
+   "whoHashes": [
+    "663554adf7503b3e"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-11-29T19:20:16.325Z",
+   "time": "21:20:16",
+   "count": 1,
+   "whoHashes": [
+    "aeeb6041f5daa443"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-11-29T19:20:19.455Z",
+   "time": "21:20:19",
+   "count": 1,
+   "whoHashes": [
+    "c384b67903e838af"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-11-29T19:20:21.550Z",
+   "time": "21:20:21",
+   "count": 1,
+   "whoHashes": [
+    "a31e4e2b8bcb708f"
+   ]
   }
  ]
 }
