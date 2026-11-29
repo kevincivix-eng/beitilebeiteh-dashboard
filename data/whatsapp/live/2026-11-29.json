@@ -1270,6 +1270,16 @@
    "whoHashes": [
     "288957d84b53cfe6"
    ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-11-29T13:48:09.633Z",
+   "time": "15:48:09",
+   "count": 1,
+   "whoHashes": [
+    "db0349dce8c9272c"
+   ]
   }
  ]
 }
