@@ -249,7 +249,7 @@ function parseChat({ chat, group, format }, byStamp = {}) {
  * file. Dedupe still uses the real numbers, but only in memory.
  */
 // Donors write their number every way imaginable: with +972, with a leading
-// 0, with neither ("[טלפון]"), in Arabic-Indic digits, and split by
+// 0, with neither ("50-000-0000"), in Arabic-Indic digits, and split by
 // spaces, ASCII hyphens, U+2011 hyphens, dots or direction marks. Matching a
 // fixed shape missed the bare-local form and leaked real numbers into the
 // published files, so instead: pull out every run of 8-15 digits, strip the
