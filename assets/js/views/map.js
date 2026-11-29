@@ -22,6 +22,44 @@ const MapView = (() => {
   const locColors = {};
 
   let map, flows = [], kpiData = {};
+
+  /**
+   * Keep a Leaflet map honest about the size of its own container.
+   *
+   * Leaflet measures the container when the map is created and then only when
+   * it is told to measure again. Every call to invalidateSize() below names a
+   * moment someone predicted — a tab switch, the end of init. Anything that
+   * resizes the container WITHOUT a window resize is missed, and the failure
+   * is quiet and confusing: the tiles redraw to fill the new box, but the
+   * overlay keeps the old origin, so the basemap looks fine while every flow
+   * line sits thousands of pixels off screen. That is precisely how this map
+   * broke — a stylesheet changed under an already-open page and the lines
+   * vanished while the map stayed.
+   *
+   * Watching the element removes the guessing. Two guards matter:
+   *   - the work is deferred to the next frame, so we never write layout from
+   *     inside ResizeObserver's callback and trip its own loop detection;
+   *   - a zero size is ignored. The volume map lives in a hidden tab panel and
+   *     reports 0x0 until it is shown; invalidating there would just record a
+   *     wrong origin that something else has to correct later.
+   */
+  const watchSize = (instance, el) => {
+    if (typeof ResizeObserver === 'undefined' || !instance || !el) return;
+    let lastW = 0, lastH = 0, queued = false;
+    const ro = new ResizeObserver(() => {
+      const r = el.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      if (Math.abs(r.width - lastW) < 1 && Math.abs(r.height - lastH) < 1) return;
+      lastW = r.width; lastH = r.height;
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(() => {
+        queued = false;
+        try { instance.invalidateSize(false); } catch (e) { /* map already removed */ }
+      });
+    });
+    ro.observe(el);
+  };
   const filters = { location: null, thickness: null, viewMode: 'outbound' };
 
   const HOME_SUBTITLE = 'זרימת המסירות בין יישובי הנגב המזרחי';
@@ -246,6 +284,7 @@ const MapView = (() => {
     if (volumeMap) { setTimeout(() => volumeMap.invalidateSize(), 60); return; }
 
     volumeMap = L.map('volumeMap', { center: [31.22, 34.92], zoom: 10, zoomControl: false });
+    watchSize(volumeMap, volumeMap.getContainer());
     L.control.zoom({ position: 'topleft' }).addTo(volumeMap);
     L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
       attribution: '&copy; OpenStreetMap &copy; Esri', maxZoom: 19, maxNativeZoom: 16,
@@ -366,6 +405,7 @@ const MapView = (() => {
     allCities.forEach((c) => (locColors[c] = councilColor(c)));
 
     map = L.map('map', { center: [31.22, 34.92], zoom: 10, zoomControl: false });
+    watchSize(map, map.getContainer());
     L.control.zoom({ position: 'topleft' }).addTo(map);
     // CARTO's free basemap tiles now require an API key (they show an
     // "API KEY REQUIRED" watermark without one) — use Esri's light gray
