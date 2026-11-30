@@ -1792,6 +1792,120 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3AF90948F8FE921B302F",
+   "group": 1,
+   "time": "17:30:56",
+   "sec": 63056,
+   "sender": "m:89ecf743f6",
+   "text": "في كمان للبيبي",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A771261874019A83A6C",
+   "group": 1,
+   "time": "17:30:57",
+   "sec": 63057,
+   "sender": "m:89ecf743f6",
+   "text": "وفي كنادر",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A209B5C6311C2B0F252",
+   "group": 1,
+   "time": "17:30:57",
+   "sec": 63057,
+   "sender": "m:89ecf743f6",
+   "text": "ابو جامع عرعره النقب",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A2E06DA5C767D65C2B2",
+   "group": 1,
+   "time": "17:30:58",
+   "sec": 63058,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cceae46f77fd41eb9673a1546190a2103c5fd7c716418aacdc48b0431e1bbc4a",
+     "md5": "c702ff79e98bb5593eaa419ef77f73f5",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8D6B35179A1F28C175",
+   "group": 1,
+   "time": "17:30:59",
+   "sec": 63059,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "f3cdb909a73d9ab572fdaa80e199b8e394f4561b6ae156115c1fde425d56c455",
+     "md5": "5a6098f3471832f6a59e0ae7a0d3eb50",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A76FFDBBFA2D3EDF94F",
+   "group": 1,
+   "time": "17:30:59",
+   "sec": 63059,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "41cc992f60b2e88f0c4c01de5f0286c630cc18f6928ec183b5d7b0e6a0114b06",
+     "md5": "f1aa78d892f8f24de96679284313c1cc",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A19B73F37C5C2C23B9D",
+   "group": 1,
+   "time": "17:31:00",
+   "sec": 63060,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "11f60da250b20381b9df5598af05bcb909e7516056ea8bb000ca1e8d3119f68d",
+     "md5": "b4c8eb0a899f80c18bfe23e2cfc06984",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A77905A5B9785311701",
+   "group": 1,
+   "time": "17:33:04",
+   "sec": 63184,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "94557ba4729f8221"
+   ]
   }
  ],
  "events": [
@@ -1978,6 +2092,23 @@
    "whoHashes": [
     "b9b2c7f7328bc63e"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-11-30T15:14:43.641Z",
+   "time": "17:14:43",
+   "count": 1,
+   "whoHashes": [
+    "2fad5699a42121cc"
+   ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-11-30T15:53:29.000Z",
+   "time": "17:53:29",
+   "targetId": "3A77905A5B9785311701"
   }
  ]
 }
