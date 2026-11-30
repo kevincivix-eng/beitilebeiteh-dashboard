@@ -2656,6 +2656,129 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3AFB323C7F1B1E18E9AF",
+   "group": 1,
+   "time": "19:17:59",
+   "sec": 69479,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "33c3d7e7c278564d34c5383c87eb30567c3b48558cab7a6bee5519392ef8c5dd",
+     "md5": "d12dd11ce69854b93ff577d21b7fe6db",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE90B6C42A048DC29A1",
+   "group": 1,
+   "time": "19:18:00",
+   "sec": 69480,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "987f3a385357b2d8"
+   ]
+  },
+  {
+   "id": "3AFED4CA2364305B8A0A",
+   "group": 1,
+   "time": "19:18:01",
+   "sec": 69481,
+   "sender": "m:89ecf743f6",
+   "text": "ملابس صبايا نمره s",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A67467A422306089B6A",
+   "group": 4,
+   "time": "19:18:10",
+   "sec": 69490,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "33c3d7e7c278564d34c5383c87eb30567c3b48558cab7a6bee5519392ef8c5dd",
+     "md5": "d12dd11ce69854b93ff577d21b7fe6db",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AAE25F3835451CBA003",
+   "group": 4,
+   "time": "19:18:11",
+   "sec": 69491,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "987f3a385357b2d8"
+   ]
+  },
+  {
+   "id": "3A193FC92018A008203A",
+   "group": 4,
+   "time": "19:18:12",
+   "sec": 69492,
+   "sender": "m:89ecf743f6",
+   "text": "ملابس صبايا نمره s",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA6AF20D8EF289498ED",
+   "group": 3,
+   "time": "19:18:19",
+   "sec": 69499,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "33c3d7e7c278564d34c5383c87eb30567c3b48558cab7a6bee5519392ef8c5dd",
+     "md5": "d12dd11ce69854b93ff577d21b7fe6db",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A74296DB134CCB289B3",
+   "group": 3,
+   "time": "19:18:20",
+   "sec": 69500,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "987f3a385357b2d8"
+   ]
+  },
+  {
+   "id": "3A5508CB694102EDA55C",
+   "group": 3,
+   "time": "19:18:20",
+   "sec": 69500,
+   "sender": "m:89ecf743f6",
+   "text": "ملابس صبايا نمره s",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
