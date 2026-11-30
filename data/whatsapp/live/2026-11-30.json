@@ -955,6 +955,843 @@
    "phoneHashes": [
     "0fedf86bda6fc5d8"
    ]
+  },
+  {
+   "id": "3A560D9FB9E5ED6326A4",
+   "group": 3,
+   "time": "15:14:17",
+   "sec": 54857,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "fdcbc316e6fba756a4765de7fb738ff4c3c6427d0c2c44b5667481bea90d28cb",
+     "md5": "c57eb7d2b347b87ed672bca6c2f38556",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA553095CC628D85785",
+   "group": 3,
+   "time": "15:14:17",
+   "sec": 54857,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "195a61e1d645e5c9e7106d93340c389d7bf56b4921160e391e3eea6d09de418b",
+     "md5": "be84ac21b22af05c02fa721f9f55fd20",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD5FB46715B462E5F00",
+   "group": 3,
+   "time": "15:14:18",
+   "sec": 54858,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "333f32768772e324b6f158eb2ae306662f6914e06706d50dc08a5d421a15656d",
+     "md5": "bfa7c0550cb072ac6f820f6c3968b998",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A63B55725FC8B55FF51",
+   "group": 3,
+   "time": "15:14:19",
+   "sec": 54859,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1a14afdf9f83fa81511bbc6b6f45e5d54d75cd3c124fb2928bf8e18dec7eadda",
+     "md5": "9fc8b5e02e742083bc1b75973fde29a1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA7F846D4B366D29DFA",
+   "group": 3,
+   "time": "15:14:20",
+   "sec": 54860,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "b77e52d8c724ebb20fa29c12f68541a4d71e67e6bffda64ec1e467c6bfb9da87",
+     "md5": "81b7028545257ad836ffaa07be422b24",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ADED5067CC4AC0D120B",
+   "group": 3,
+   "time": "15:14:20",
+   "sec": 54860,
+   "sender": "m:808d1308f9",
+   "text": "لبس سيدات فساتين وعبايات وطقوم 40 تقريبًا جداد \nالاستلام غدًا خلال الدوام في مدرسة الاسراء التكنولوجيه عرعره\nللتواصل\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "af0ff02ab74a265a"
+   ]
+  },
+  {
+   "id": "3A08895359DFB7572E8E",
+   "group": 6,
+   "time": "15:15:15",
+   "sec": 54915,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "fdcbc316e6fba756a4765de7fb738ff4c3c6427d0c2c44b5667481bea90d28cb",
+     "md5": "c57eb7d2b347b87ed672bca6c2f38556",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACAB7C7C4057D79C126",
+   "group": 6,
+   "time": "15:15:16",
+   "sec": 54916,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "195a61e1d645e5c9e7106d93340c389d7bf56b4921160e391e3eea6d09de418b",
+     "md5": "be84ac21b22af05c02fa721f9f55fd20",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8721088A1E206A77D6",
+   "group": 6,
+   "time": "15:15:16",
+   "sec": 54916,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "333f32768772e324b6f158eb2ae306662f6914e06706d50dc08a5d421a15656d",
+     "md5": "bfa7c0550cb072ac6f820f6c3968b998",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A95C8F407995CB98504",
+   "group": 6,
+   "time": "15:15:17",
+   "sec": 54917,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1a14afdf9f83fa81511bbc6b6f45e5d54d75cd3c124fb2928bf8e18dec7eadda",
+     "md5": "9fc8b5e02e742083bc1b75973fde29a1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A9E6FC9792B6A2C1E46",
+   "group": 6,
+   "time": "15:15:18",
+   "sec": 54918,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "b77e52d8c724ebb20fa29c12f68541a4d71e67e6bffda64ec1e467c6bfb9da87",
+     "md5": "81b7028545257ad836ffaa07be422b24",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD110BD1E805C4C469D",
+   "group": 6,
+   "time": "15:15:18",
+   "sec": 54918,
+   "sender": "m:808d1308f9",
+   "text": "لبس سيدات فساتين وعبايات وطقوم نمره 40يعني لارج تقريبًا جداد وبعضهن جداد \nالاستلام غدًا خلال الدوام في مدرسة الاسراء التكنولوجيه عرعره\nللتواصل\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "af0ff02ab74a265a"
+   ]
+  },
+  {
+   "id": "3AE378EA7868FE1464CF",
+   "group": 4,
+   "time": "15:15:29",
+   "sec": 54929,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "fdcbc316e6fba756a4765de7fb738ff4c3c6427d0c2c44b5667481bea90d28cb",
+     "md5": "c57eb7d2b347b87ed672bca6c2f38556",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A92CEC4EC9C39B800BB",
+   "group": 4,
+   "time": "15:15:30",
+   "sec": 54930,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "195a61e1d645e5c9e7106d93340c389d7bf56b4921160e391e3eea6d09de418b",
+     "md5": "be84ac21b22af05c02fa721f9f55fd20",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A01DE2F57240F9B0524",
+   "group": 4,
+   "time": "15:15:32",
+   "sec": 54932,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "333f32768772e324b6f158eb2ae306662f6914e06706d50dc08a5d421a15656d",
+     "md5": "bfa7c0550cb072ac6f820f6c3968b998",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE3A5EFA0E31033D11D",
+   "group": 4,
+   "time": "15:15:33",
+   "sec": 54933,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1a14afdf9f83fa81511bbc6b6f45e5d54d75cd3c124fb2928bf8e18dec7eadda",
+     "md5": "9fc8b5e02e742083bc1b75973fde29a1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0DEF4139908030F912",
+   "group": 4,
+   "time": "15:15:33",
+   "sec": 54933,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "b77e52d8c724ebb20fa29c12f68541a4d71e67e6bffda64ec1e467c6bfb9da87",
+     "md5": "81b7028545257ad836ffaa07be422b24",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A286F6CF278DF7FD38A",
+   "group": 4,
+   "time": "15:15:34",
+   "sec": 54934,
+   "sender": "m:808d1308f9",
+   "text": "لبس سيدات فساتين وعبايات وطقوم نمره 40يعني لارج تقريبًا جداد وبعضهن جداد \nالاستلام غدًا خلال الدوام في مدرسة الاسراء التكنولوجيه عرعره\nللتواصل\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "af0ff02ab74a265a"
+   ]
+  },
+  {
+   "id": "3A53949C9FE390D2B716",
+   "group": 2,
+   "time": "15:15:44",
+   "sec": 54944,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "fdcbc316e6fba756a4765de7fb738ff4c3c6427d0c2c44b5667481bea90d28cb",
+     "md5": "c57eb7d2b347b87ed672bca6c2f38556",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A632424A4752724F4BE",
+   "group": 2,
+   "time": "15:15:45",
+   "sec": 54945,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "195a61e1d645e5c9e7106d93340c389d7bf56b4921160e391e3eea6d09de418b",
+     "md5": "be84ac21b22af05c02fa721f9f55fd20",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A2A967304F40688F967",
+   "group": 2,
+   "time": "15:15:45",
+   "sec": 54945,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "333f32768772e324b6f158eb2ae306662f6914e06706d50dc08a5d421a15656d",
+     "md5": "bfa7c0550cb072ac6f820f6c3968b998",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A971373418A241BC8A4",
+   "group": 2,
+   "time": "15:15:46",
+   "sec": 54946,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1a14afdf9f83fa81511bbc6b6f45e5d54d75cd3c124fb2928bf8e18dec7eadda",
+     "md5": "9fc8b5e02e742083bc1b75973fde29a1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A13069CCD24691C3C3A",
+   "group": 2,
+   "time": "15:15:47",
+   "sec": 54947,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "b77e52d8c724ebb20fa29c12f68541a4d71e67e6bffda64ec1e467c6bfb9da87",
+     "md5": "81b7028545257ad836ffaa07be422b24",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ABA1C08F369A33AA938",
+   "group": 2,
+   "time": "15:15:47",
+   "sec": 54947,
+   "sender": "m:808d1308f9",
+   "text": "لبس سيدات فساتين وعبايات وطقوم نمره 40يعني لارج تقريبًا جداد وبعضهن جداد \nالاستلام غدًا خلال الدوام في مدرسة الاسراء التكنولوجيه عرعره\nللتواصل\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "af0ff02ab74a265a"
+   ]
+  },
+  {
+   "id": "3AAE02FF4DBBAA359B55",
+   "group": 1,
+   "time": "15:15:56",
+   "sec": 54956,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "fdcbc316e6fba756a4765de7fb738ff4c3c6427d0c2c44b5667481bea90d28cb",
+     "md5": "c57eb7d2b347b87ed672bca6c2f38556",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A049A2D2C24CFD02E20",
+   "group": 1,
+   "time": "15:15:57",
+   "sec": 54957,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "195a61e1d645e5c9e7106d93340c389d7bf56b4921160e391e3eea6d09de418b",
+     "md5": "be84ac21b22af05c02fa721f9f55fd20",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A5A7623DE259A1D1468",
+   "group": 1,
+   "time": "15:15:58",
+   "sec": 54958,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "333f32768772e324b6f158eb2ae306662f6914e06706d50dc08a5d421a15656d",
+     "md5": "bfa7c0550cb072ac6f820f6c3968b998",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3A83E27F6A93CF9CA9",
+   "group": 1,
+   "time": "15:16:00",
+   "sec": 54960,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1a14afdf9f83fa81511bbc6b6f45e5d54d75cd3c124fb2928bf8e18dec7eadda",
+     "md5": "9fc8b5e02e742083bc1b75973fde29a1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A71EB524D24E50F2868",
+   "group": 1,
+   "time": "15:16:01",
+   "sec": 54961,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "b77e52d8c724ebb20fa29c12f68541a4d71e67e6bffda64ec1e467c6bfb9da87",
+     "md5": "81b7028545257ad836ffaa07be422b24",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A4A55157AF14B6F2A28",
+   "group": 1,
+   "time": "15:16:01",
+   "sec": 54961,
+   "sender": "m:808d1308f9",
+   "text": "لبس سيدات فساتين وعبايات وطقوم نمره 40يعني لارج تقريبًا جداد وبعضهن جداد \nالاستلام غدًا خلال الدوام في مدرسة الاسراء التكنولوجيه عرعره\nللتواصل\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "af0ff02ab74a265a"
+   ]
+  },
+  {
+   "id": "3A8936CFF5098F1F6755",
+   "group": 5,
+   "time": "15:16:09",
+   "sec": 54969,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "fdcbc316e6fba756a4765de7fb738ff4c3c6427d0c2c44b5667481bea90d28cb",
+     "md5": "c57eb7d2b347b87ed672bca6c2f38556",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A1EFD6F07B5F69F52AC",
+   "group": 5,
+   "time": "15:16:10",
+   "sec": 54970,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "195a61e1d645e5c9e7106d93340c389d7bf56b4921160e391e3eea6d09de418b",
+     "md5": "be84ac21b22af05c02fa721f9f55fd20",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A1B75CBE46CD13CD2BA",
+   "group": 5,
+   "time": "15:16:11",
+   "sec": 54971,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "333f32768772e324b6f158eb2ae306662f6914e06706d50dc08a5d421a15656d",
+     "md5": "bfa7c0550cb072ac6f820f6c3968b998",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A9092808EBB4E779B08",
+   "group": 5,
+   "time": "15:16:11",
+   "sec": 54971,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1a14afdf9f83fa81511bbc6b6f45e5d54d75cd3c124fb2928bf8e18dec7eadda",
+     "md5": "9fc8b5e02e742083bc1b75973fde29a1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6A532CB3A1D695013C",
+   "group": 5,
+   "time": "15:16:13",
+   "sec": 54973,
+   "sender": "m:808d1308f9",
+   "text": "",
+   "media": [
+    {
+     "sha256": "b77e52d8c724ebb20fa29c12f68541a4d71e67e6bffda64ec1e467c6bfb9da87",
+     "md5": "81b7028545257ad836ffaa07be422b24",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3D936A082E8250651D",
+   "group": 5,
+   "time": "15:16:14",
+   "sec": 54974,
+   "sender": "m:808d1308f9",
+   "text": "لبس سيدات فساتين وعبايات وطقوم نمره 40يعني لارج تقريبًا جداد وبعضهن جداد \nالاستلام غدًا خلال الدوام في مدرسة الاسراء التكنولوجيه عرعره\nللتواصل\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "af0ff02ab74a265a"
+   ]
+  },
+  {
+   "id": "3AFD8C55155DB5552E5B",
+   "group": 3,
+   "time": "15:49:26",
+   "sec": 56966,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e78ff5ceb8537eb2c1d47c0823bfd3a55d80d5d990877e1286eb781e71678f31",
+     "md5": "d03270e6c94f3db9c8cf7490a50bf5d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AB3E83235531DE70ACF",
+   "group": 4,
+   "time": "15:49:26",
+   "sec": 56966,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e78ff5ceb8537eb2c1d47c0823bfd3a55d80d5d990877e1286eb781e71678f31",
+     "md5": "d03270e6c94f3db9c8cf7490a50bf5d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A4CEAA508D3386E1DF9",
+   "group": 4,
+   "time": "15:49:27",
+   "sec": 56967,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "74709a0d17d1ce7c"
+   ]
+  },
+  {
+   "id": "3AB57A01E105355DB124",
+   "group": 6,
+   "time": "15:49:27",
+   "sec": 56967,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e78ff5ceb8537eb2c1d47c0823bfd3a55d80d5d990877e1286eb781e71678f31",
+     "md5": "d03270e6c94f3db9c8cf7490a50bf5d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7606DBBEE2F878879C",
+   "group": 3,
+   "time": "15:49:28",
+   "sec": 56968,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "74709a0d17d1ce7c"
+   ]
+  },
+  {
+   "id": "3A05CD3A6F6228485415",
+   "group": 6,
+   "time": "15:49:28",
+   "sec": 56968,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "74709a0d17d1ce7c"
+   ]
+  },
+  {
+   "id": "3ACD5305B7C7B55BD5A6",
+   "group": 4,
+   "time": "15:49:29",
+   "sec": 56969,
+   "sender": "m:89ecf743f6",
+   "text": "حوره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A876E7AE0AA95D64F50",
+   "group": 2,
+   "time": "15:49:31",
+   "sec": 56971,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e78ff5ceb8537eb2c1d47c0823bfd3a55d80d5d990877e1286eb781e71678f31",
+     "md5": "d03270e6c94f3db9c8cf7490a50bf5d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA71CA45D7A9A4C845C",
+   "group": 3,
+   "time": "15:49:31",
+   "sec": 56971,
+   "sender": "m:89ecf743f6",
+   "text": "حوره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD8906E41FE03486F4C",
+   "group": 1,
+   "time": "15:49:34",
+   "sec": 56974,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e78ff5ceb8537eb2c1d47c0823bfd3a55d80d5d990877e1286eb781e71678f31",
+     "md5": "d03270e6c94f3db9c8cf7490a50bf5d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8FBA659C4965D8843B",
+   "group": 2,
+   "time": "15:49:34",
+   "sec": 56974,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "74709a0d17d1ce7c"
+   ]
+  },
+  {
+   "id": "3A40005457AE5F79C235",
+   "group": 1,
+   "time": "15:49:35",
+   "sec": 56975,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "74709a0d17d1ce7c"
+   ]
+  },
+  {
+   "id": "3A07C84773D465578D91",
+   "group": 1,
+   "time": "15:49:36",
+   "sec": 56976,
+   "sender": "m:89ecf743f6",
+   "text": "حوره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE1FC6B3802EF64820B",
+   "group": 2,
+   "time": "15:49:36",
+   "sec": 56976,
+   "sender": "m:89ecf743f6",
+   "text": "حوره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A2D05531B02DB3C1E0D",
+   "group": 6,
+   "time": "15:49:39",
+   "sec": 56979,
+   "sender": "m:89ecf743f6",
+   "text": "حوره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AEC7B7BBBFC03D781B6",
+   "group": 1,
+   "time": "15:50:36",
+   "sec": 57036,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACCFA3B6D046CB5D602",
+   "group": 6,
+   "time": "15:50:46",
+   "sec": 57046,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AB3B6C69F14A4B677AB",
+   "group": 2,
+   "time": "15:51:00",
+   "sec": 57060,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD60045E5B401F3AC3B",
+   "group": 4,
+   "time": "15:51:11",
+   "sec": 57071,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1130,6 +1967,16 @@
    "count": 1,
    "whoHashes": [
     "1a206b1633ee9aab"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-11-30T13:41:35.802Z",
+   "time": "15:41:35",
+   "count": 1,
+   "whoHashes": [
+    "b9b2c7f7328bc63e"
    ]
   }
  ]
