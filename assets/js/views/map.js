@@ -159,8 +159,12 @@ const MapView = (() => {
 
       // animated dash always moves physically from→to
       const anim = L.polyline(outbound ? latlngs : latlngs.slice().reverse(), {
+        // The dash pattern lives in CSS, on .flow-anim, together with the
+        // keyframe that slides it: the loop is only seamless while the travel
+        // equals one dash+gap period, and keeping the two numbers in one place
+        // is what stops them drifting apart.
         color: '#fff', weight: Math.max(2, getWeight(fl.count) / 3), opacity: 0.7,
-        dashArray: '8, 60', className: 'flow-anim',
+        className: 'flow-anim',
       }).addTo(map);
       fl.layers.push(anim);
     });

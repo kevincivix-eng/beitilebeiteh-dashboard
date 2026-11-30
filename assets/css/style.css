@@ -223,9 +223,29 @@ html, body {
   color: var(--pink-text); font-size: 12px; text-decoration: underline;
 }
 
-/* animated flow dash */
-@keyframes dash-anim { to { stroke-dashoffset: -100; } }
-.flow-anim { animation: dash-anim 1.5s linear infinite; pointer-events: none; }
+/* Animated flow dash.
+ *
+ * The dashes move by sliding the pattern along the line, so the loop is
+ * seamless only when one cycle shifts it by exactly one whole period —
+ * dash + gap. It used to travel -100 against a period of 68 (8 + 60, set in
+ * map.js), which is 1.47 periods: every cycle ended 32 units out of phase and
+ * snapped back, and that snap is what made the map unpleasant to watch.
+ *
+ * The pattern and the travel now come from the same two numbers, so they
+ * cannot drift apart again. The duration keeps the old speed: the dashes
+ * moved 100 units in 1.5s, which is 66.7 units/sec, and one 68-unit period at
+ * that speed takes 1.02s. Change --flow-dash or --flow-gap and the loop stays
+ * seamless on its own; only the speed needs the duration adjusted to match. */
+.flow-anim {
+  --flow-dash: 8;
+  --flow-gap: 60;
+  stroke-dasharray: var(--flow-dash) var(--flow-gap);
+  animation: dash-anim 1.02s linear infinite;
+  pointer-events: none;
+}
+@keyframes dash-anim {
+  to { stroke-dashoffset: calc(-1 * (var(--flow-dash) + var(--flow-gap))); }
+}
 .popup-stat { font-size: 13px; color: var(--ink); margin-top: 2px; }
 .custom-tooltip { direction: rtl; text-align: right; }
 
