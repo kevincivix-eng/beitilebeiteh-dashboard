@@ -775,6 +775,186 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "AC172569B3CA0B85FB3D9BAE63610A83",
+   "group": 6,
+   "time": "11:06:45",
+   "sec": 40005,
+   "sender": "m:458935bf01",
+   "text": "يصبحكي\nعندي فساتين يوم يوم قمصان طوال بجامات ميديوم لارج\nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC71104FEF92203CE3CCB76A7085B5F8",
+   "group": 3,
+   "time": "11:06:46",
+   "sec": 40006,
+   "sender": "m:458935bf01",
+   "text": "يصبحكي\nعندي فساتين يوم يوم قمصان طوال بجامات ميديوم لارج\nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC60F0B4BE805AFBF820476BCF4A9218",
+   "group": 5,
+   "time": "11:06:46",
+   "sec": 40006,
+   "sender": "m:458935bf01",
+   "text": "يصبحكي\nعندي فساتين يوم يوم قمصان طوال بجامات ميديوم لارج\nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC819C291261F9090F0F24E4B84F1DBE",
+   "group": 3,
+   "time": "11:06:47",
+   "sec": 40007,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [
+    {
+     "sha256": "c3942783f9dd3c97a23368a18559c04ccaf991fe106af54248a5e918232b7ff4",
+     "md5": "7de2a4b199e502d97f3d2c7e64dfe163",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0fedf86bda6fc5d8"
+   ]
+  },
+  {
+   "id": "ACA18C8BE1264CECB9DBCA7F84142A7F",
+   "group": 5,
+   "time": "11:06:47",
+   "sec": 40007,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [
+    {
+     "sha256": "c3942783f9dd3c97a23368a18559c04ccaf991fe106af54248a5e918232b7ff4",
+     "md5": "7de2a4b199e502d97f3d2c7e64dfe163",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0fedf86bda6fc5d8"
+   ]
+  },
+  {
+   "id": "AC2A0F61F8AEE4C0703378E3DB75E5E7",
+   "group": 6,
+   "time": "11:06:47",
+   "sec": 40007,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [
+    {
+     "sha256": "c3942783f9dd3c97a23368a18559c04ccaf991fe106af54248a5e918232b7ff4",
+     "md5": "7de2a4b199e502d97f3d2c7e64dfe163",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0fedf86bda6fc5d8"
+   ]
+  },
+  {
+   "id": "AC88ED04894D566568D8696CD4C95043",
+   "group": 1,
+   "time": "11:06:48",
+   "sec": 40008,
+   "sender": "m:458935bf01",
+   "text": "يصبحكي\nعندي فساتين يوم يوم قمصان طوال بجامات ميديوم لارج\nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD9DEC50C104A7F50F6B8F3409A3D18",
+   "group": 2,
+   "time": "11:06:48",
+   "sec": 40008,
+   "sender": "m:458935bf01",
+   "text": "يصبحكي\nعندي فساتين يوم يوم قمصان طوال بجامات ميديوم لارج\nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7B6E07DCAA749C9039443C1319CF8A",
+   "group": 1,
+   "time": "11:06:49",
+   "sec": 40009,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [
+    {
+     "sha256": "c3942783f9dd3c97a23368a18559c04ccaf991fe106af54248a5e918232b7ff4",
+     "md5": "7de2a4b199e502d97f3d2c7e64dfe163",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0fedf86bda6fc5d8"
+   ]
+  },
+  {
+   "id": "AC01079A6BA57D9F138FD86E28865928",
+   "group": 2,
+   "time": "11:06:49",
+   "sec": 40009,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [
+    {
+     "sha256": "c3942783f9dd3c97a23368a18559c04ccaf991fe106af54248a5e918232b7ff4",
+     "md5": "7de2a4b199e502d97f3d2c7e64dfe163",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0fedf86bda6fc5d8"
+   ]
+  },
+  {
+   "id": "ACEE6BD078C49F4D7A3E07528C20AA1D",
+   "group": 4,
+   "time": "11:07:02",
+   "sec": 40022,
+   "sender": "m:458935bf01",
+   "text": "يصبحكي\nعندي فساتين يوم يوم قمصان طوال بجامات ميديوم لارج\nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAB641AB0A8F842912346D1A41288E1",
+   "group": 4,
+   "time": "11:07:03",
+   "sec": 40023,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [
+    {
+     "sha256": "c3942783f9dd3c97a23368a18559c04ccaf991fe106af54248a5e918232b7ff4",
+     "md5": "7de2a4b199e502d97f3d2c7e64dfe163",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0fedf86bda6fc5d8"
+   ]
   }
  ],
  "events": [
