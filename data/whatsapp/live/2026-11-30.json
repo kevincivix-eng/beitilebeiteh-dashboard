@@ -1,0 +1,188 @@
+{
+ "date": "2026-11-30",
+ "source": "wa-live",
+ "tz": "Asia/Jerusalem",
+ "messages": [
+  {
+   "id": "ACAC92A7812EA8A512E95FB4482A01AF",
+   "group": 5,
+   "time": "08:53:12",
+   "sec": 31992,
+   "sender": "m:458935bf01",
+   "text": "صباح الخير عندي هذول الهدوم \nفي فستان لجيل 8 سنين \nوعندي مناديل شرعي كل اللوان \nوهدوم لبنت عمرها 18 \nوساكات ولادي \nواكم شنته\nللي معنيه تجي تأخذهن الحين \nمن رهط بدون اتصال !",
+   "media": [
+    {
+     "sha256": "ce95c8d7e61e86f546aedecb4cb9c2ac1a92efedfc9900bcc54549aa422975c1",
+     "md5": "5e6847f28af1bf71a5046a3ce482ec1a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDC090F50E7942260FD9FBB5DB454A3",
+   "group": 3,
+   "time": "08:53:40",
+   "sec": 32020,
+   "sender": "m:458935bf01",
+   "text": "صباح الخير عندي هذول الهدوم \nفي فستان لجيل 8 سنين \nوعندي مناديل شرعي كل اللوان \nوهدوم لبنت عمرها 18 \nوساكات ولادي \nواكم شنته\nللي معنيه تجي تأخذهن الحين \nمن رهط بدون اتصال !",
+   "media": [
+    {
+     "sha256": "ce95c8d7e61e86f546aedecb4cb9c2ac1a92efedfc9900bcc54549aa422975c1",
+     "md5": "5e6847f28af1bf71a5046a3ce482ec1a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC197B2F08D089B8D4983A47555A48AA",
+   "group": 3,
+   "time": "08:53:42",
+   "sec": 32022,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fc9b10e3dfd88d93"
+   ]
+  },
+  {
+   "id": "AC882B2781415A62111B28410FC8596E",
+   "group": 5,
+   "time": "08:53:42",
+   "sec": 32022,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fc9b10e3dfd88d93"
+   ]
+  },
+  {
+   "id": "AC598BF998BA9F14636B15FB41D61740",
+   "group": 1,
+   "time": "08:53:43",
+   "sec": 32023,
+   "sender": "m:458935bf01",
+   "text": "صباح الخير عندي هذول الهدوم \nفي فستان لجيل 8 سنين \nوعندي مناديل شرعي كل اللوان \nوهدوم لبنت عمرها 18 \nوساكات ولادي \nواكم شنته\nللي معنيه تجي تأخذهن الحين \nمن رهط بدون اتصال !",
+   "media": [
+    {
+     "sha256": "ce95c8d7e61e86f546aedecb4cb9c2ac1a92efedfc9900bcc54549aa422975c1",
+     "md5": "5e6847f28af1bf71a5046a3ce482ec1a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7598F2752ED074B32C4E682805C46E",
+   "group": 2,
+   "time": "08:53:44",
+   "sec": 32024,
+   "sender": "m:458935bf01",
+   "text": "صباح الخير عندي هذول الهدوم \nفي فستان لجيل 8 سنين \nوعندي مناديل شرعي كل اللوان \nوهدوم لبنت عمرها 18 \nوساكات ولادي \nواكم شنته\nللي معنيه تجي تأخذهن الحين \nمن رهط بدون اتصال !",
+   "media": [
+    {
+     "sha256": "ce95c8d7e61e86f546aedecb4cb9c2ac1a92efedfc9900bcc54549aa422975c1",
+     "md5": "5e6847f28af1bf71a5046a3ce482ec1a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC88FAE6DDC5420A7C0BF6D40737E160",
+   "group": 1,
+   "time": "08:53:45",
+   "sec": 32025,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fc9b10e3dfd88d93"
+   ]
+  },
+  {
+   "id": "AC1F4756B0F3DC252F22744359365B50",
+   "group": 6,
+   "time": "08:53:45",
+   "sec": 32025,
+   "sender": "m:458935bf01",
+   "text": "صباح الخير عندي هذول الهدوم \nفي فستان لجيل 8 سنين \nوعندي مناديل شرعي كل اللوان \nوهدوم لبنت عمرها 18 \nوساكات ولادي \nواكم شنته\nللي معنيه تجي تأخذهن الحين \nمن رهط بدون اتصال !",
+   "media": [
+    {
+     "sha256": "ce95c8d7e61e86f546aedecb4cb9c2ac1a92efedfc9900bcc54549aa422975c1",
+     "md5": "5e6847f28af1bf71a5046a3ce482ec1a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5817E7FDE5D69134D2D6D3760B465F",
+   "group": 2,
+   "time": "08:53:46",
+   "sec": 32026,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fc9b10e3dfd88d93"
+   ]
+  },
+  {
+   "id": "AC7672B1C1082710A980C14826445866",
+   "group": 4,
+   "time": "08:53:46",
+   "sec": 32026,
+   "sender": "m:458935bf01",
+   "text": "صباح الخير عندي هذول الهدوم \nفي فستان لجيل 8 سنين \nوعندي مناديل شرعي كل اللوان \nوهدوم لبنت عمرها 18 \nوساكات ولادي \nواكم شنته\nللي معنيه تجي تأخذهن الحين \nمن رهط بدون اتصال !",
+   "media": [
+    {
+     "sha256": "ce95c8d7e61e86f546aedecb4cb9c2ac1a92efedfc9900bcc54549aa422975c1",
+     "md5": "5e6847f28af1bf71a5046a3ce482ec1a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA39B3296ECD8055E50FEC01669FBE1",
+   "group": 4,
+   "time": "08:53:47",
+   "sec": 32027,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fc9b10e3dfd88d93"
+   ]
+  },
+  {
+   "id": "AC966B965CF56A65223DAF3EF654CD85",
+   "group": 6,
+   "time": "08:53:47",
+   "sec": 32027,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fc9b10e3dfd88d93"
+   ]
+  }
+ ],
+ "events": []
+}
