@@ -1091,6 +1091,36 @@
    "whoHashes": [
     "445aeb5c536df8a3"
    ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-11-30T10:03:46.593Z",
+   "time": "12:03:46",
+   "count": 1,
+   "whoHashes": [
+    "e50f91d9c82c7054"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-11-30T10:32:14.180Z",
+   "time": "12:32:14",
+   "count": 1,
+   "whoHashes": [
+    "75766e6528bdeba3"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-11-30T10:32:19.653Z",
+   "time": "12:32:19",
+   "count": 1,
+   "whoHashes": [
+    "4826c9588f19c058"
+   ]
   }
  ]
 }
