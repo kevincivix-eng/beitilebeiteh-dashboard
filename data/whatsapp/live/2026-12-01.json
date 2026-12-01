@@ -1648,6 +1648,66 @@
    "whoHashes": [
     "3433e212118aeb35"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 7,
+   "at": "2026-12-01T17:31:42.779Z",
+   "time": "19:31:42",
+   "count": 1,
+   "whoHashes": [
+    "3c6e0fcf467337e3"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 7,
+   "at": "2026-12-01T17:31:57.891Z",
+   "time": "19:31:57",
+   "count": 1,
+   "whoHashes": [
+    "96bfd4c05573997a"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-01T17:49:52.277Z",
+   "time": "19:49:52",
+   "count": 1,
+   "whoHashes": [
+    "a440e81dcb3b3317"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 2,
+   "at": "2026-12-01T17:57:06.662Z",
+   "time": "19:57:06",
+   "count": 1,
+   "whoHashes": [
+    "fe06c4c67086be47"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 2,
+   "at": "2026-12-01T17:57:11.369Z",
+   "time": "19:57:11",
+   "count": 1,
+   "whoHashes": [
+    "39778846dac7ccce"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 3,
+   "at": "2026-12-01T17:57:22.757Z",
+   "time": "19:57:22",
+   "count": 1,
+   "whoHashes": [
+    "d64a6499f376ab23"
+   ]
   }
  ]
 }
