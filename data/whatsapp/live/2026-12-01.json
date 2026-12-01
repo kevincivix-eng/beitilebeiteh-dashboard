@@ -795,6 +795,201 @@
    "phoneHashes": [
     "1a33bcd8aee3e413"
    ]
+  },
+  {
+   "id": "3A0CBA9EFA4DCA27E4FA",
+   "group": 4,
+   "time": "15:31:55",
+   "sec": 55915,
+   "sender": "m:89ecf743f6",
+   "text": "‏٠٥٠٣٧٣٧٢٢",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7EF0D1630F4A3493C9",
+   "group": 6,
+   "time": "15:31:55",
+   "sec": 55915,
+   "sender": "m:89ecf743f6",
+   "text": "‏٠٥٠٣٧٣٧٢٢",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A1196739A28EBD762C9",
+   "group": 1,
+   "time": "15:31:56",
+   "sec": 55916,
+   "sender": "m:89ecf743f6",
+   "text": "‏٠٥٠٣٧٣٧٢٢",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A575B6DC2CE89B5F757",
+   "group": 3,
+   "time": "15:31:56",
+   "sec": 55916,
+   "sender": "m:89ecf743f6",
+   "text": "‏٠٥٠٣٧٣٧٢٢",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8194AE39585886A16D",
+   "group": 4,
+   "time": "15:31:56",
+   "sec": 55916,
+   "sender": "m:89ecf743f6",
+   "text": "موجود هذول حافات شتويه مفرد مع وجوه مخدات وسدين ثلاث طقوم \nوفي لحال مخده وسدين كلهن نفس الطقم شتىي ثقيل لتخت مفرد",
+   "media": [
+    {
+     "sha256": "2d60b8219f7fdb1c42b0e7e3da6f33cc2e076308388b39aeea98cceed3e4846c",
+     "md5": "6963e8dd2bd676aadba7937b4b925d72",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA822B75B43581552B1",
+   "group": 1,
+   "time": "15:31:57",
+   "sec": 55917,
+   "sender": "m:89ecf743f6",
+   "text": "موجود هذول حافات شتويه مفرد مع وجوه مخدات وسدين ثلاث طقوم \nوفي لحال مخده وسدين كلهن نفس الطقم شتىي ثقيل لتخت مفرد",
+   "media": [
+    {
+     "sha256": "2d60b8219f7fdb1c42b0e7e3da6f33cc2e076308388b39aeea98cceed3e4846c",
+     "md5": "6963e8dd2bd676aadba7937b4b925d72",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC2868999B1DAB42E72",
+   "group": 3,
+   "time": "15:31:57",
+   "sec": 55917,
+   "sender": "m:89ecf743f6",
+   "text": "موجود هذول حافات شتويه مفرد مع وجوه مخدات وسدين ثلاث طقوم \nوفي لحال مخده وسدين كلهن نفس الطقم شتىي ثقيل لتخت مفرد",
+   "media": [
+    {
+     "sha256": "2d60b8219f7fdb1c42b0e7e3da6f33cc2e076308388b39aeea98cceed3e4846c",
+     "md5": "6963e8dd2bd676aadba7937b4b925d72",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA06D9F1A2D1C4F3DB0",
+   "group": 6,
+   "time": "15:31:57",
+   "sec": 55917,
+   "sender": "m:89ecf743f6",
+   "text": "موجود هذول حافات شتويه مفرد مع وجوه مخدات وسدين ثلاث طقوم \nوفي لحال مخده وسدين كلهن نفس الطقم شتىي ثقيل لتخت مفرد",
+   "media": [
+    {
+     "sha256": "2d60b8219f7fdb1c42b0e7e3da6f33cc2e076308388b39aeea98cceed3e4846c",
+     "md5": "6963e8dd2bd676aadba7937b4b925d72",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3A40A9A3A00ABFE5B5",
+   "group": 4,
+   "time": "15:31:58",
+   "sec": 55918,
+   "sender": "m:89ecf743f6",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8C9CB1CBD576494FC9",
+   "group": 6,
+   "time": "15:31:58",
+   "sec": 55918,
+   "sender": "m:89ecf743f6",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A09EF798150578E53F1",
+   "group": 1,
+   "time": "15:31:59",
+   "sec": 55919,
+   "sender": "m:89ecf743f6",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A24BA7FD35EC48A78A3",
+   "group": 3,
+   "time": "15:31:59",
+   "sec": 55919,
+   "sender": "m:89ecf743f6",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A2987739F8EF068F3AE",
+   "group": 2,
+   "time": "15:32:01",
+   "sec": 55921,
+   "sender": "m:89ecf743f6",
+   "text": "‏٠٥٠٣٧٣٧٢٢",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A49E8352BDED609B299",
+   "group": 2,
+   "time": "15:32:02",
+   "sec": 55922,
+   "sender": "m:89ecf743f6",
+   "text": "موجود هذول حافات شتويه مفرد مع وجوه مخدات وسدين ثلاث طقوم \nوفي لحال مخده وسدين كلهن نفس الطقم شتىي ثقيل لتخت مفرد",
+   "media": [
+    {
+     "sha256": "2d60b8219f7fdb1c42b0e7e3da6f33cc2e076308388b39aeea98cceed3e4846c",
+     "md5": "6963e8dd2bd676aadba7937b4b925d72",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7D764211CB03362AAE",
+   "group": 2,
+   "time": "15:32:03",
+   "sec": 55923,
+   "sender": "m:89ecf743f6",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -999,6 +1194,16 @@
    "count": 1,
    "whoHashes": [
     "b2eea6a970876d82"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-01T13:52:52.311Z",
+   "time": "15:52:52",
+   "count": 1,
+   "whoHashes": [
+    "460be14bbabee408"
    ]
   }
  ]
