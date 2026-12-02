@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-02",
+ "source": "wa-live",
+ "tz": "Asia/Jerusalem",
+ "messages": [
+  {
+   "id": "4AE92AC5BEF73115D45D",
+   "group": 6,
+   "time": "08:44:53",
+   "sec": 31493,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "844cb8cf6057f5a8e3bdff757993afa2b4550a9cb40a24515d1bab3d2588544b",
+     "md5": "a947322cb9dd1b3a8867b03377aa2346",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "4A274B921DFDE915B0E2",
+   "group": 3,
+   "time": "08:44:54",
+   "sec": 31494,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "844cb8cf6057f5a8e3bdff757993afa2b4550a9cb40a24515d1bab3d2588544b",
+     "md5": "a947322cb9dd1b3a8867b03377aa2346",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "4AAD82191F442410E683",
+   "group": 4,
+   "time": "08:44:58",
+   "sec": 31498,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "844cb8cf6057f5a8e3bdff757993afa2b4550a9cb40a24515d1bab3d2588544b",
+     "md5": "a947322cb9dd1b3a8867b03377aa2346",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "4AC1DE400F18F1AF3C88",
+   "group": 1,
+   "time": "08:45:02",
+   "sec": 31502,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "844cb8cf6057f5a8e3bdff757993afa2b4550a9cb40a24515d1bab3d2588544b",
+     "md5": "a947322cb9dd1b3a8867b03377aa2346",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD3AB31400BCC1E0C92",
+   "group": 4,
+   "time": "09:05:29",
+   "sec": 32729,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AEFE6CA2F8A82C2F0AD",
+   "group": 6,
+   "time": "09:05:39",
+   "sec": 32739,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFBB30B02EC376A66E1",
+   "group": 3,
+   "time": "09:05:55",
+   "sec": 32755,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  }
+ ],
+ "events": [
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-02T06:57:40.588Z",
+   "time": "08:57:40",
+   "count": 1,
+   "whoHashes": [
+    "2fad5699a42121cc"
+   ]
+  }
+ ]
+}
