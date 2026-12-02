@@ -463,6 +463,16 @@
    "whoHashes": [
     "2fad5699a42121cc"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-02T09:42:28.631Z",
+   "time": "11:42:28",
+   "count": 1,
+   "whoHashes": [
+    "8109df856d8a93c8"
+   ]
   }
  ]
 }
