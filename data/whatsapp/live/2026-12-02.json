@@ -741,6 +741,285 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A729784E23AE045BE13",
+   "group": 4,
+   "time": "17:05:14",
+   "sec": 61514,
+   "sender": "m:89ecf743f6",
+   "text": "بدي أتبرع فيهم من رهط",
+   "media": [
+    {
+     "sha256": "dbeabca4370528bcbdd20e9643e799b1c8bbed697886488657e4bed8afff66db",
+     "md5": "b27d3f588802983d5dcb4abe82b2f8f0",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A222E26242C9EB40DB6",
+   "group": 3,
+   "time": "17:05:15",
+   "sec": 61515,
+   "sender": "m:89ecf743f6",
+   "text": "بدي أتبرع فيهم من رهط",
+   "media": [
+    {
+     "sha256": "dbeabca4370528bcbdd20e9643e799b1c8bbed697886488657e4bed8afff66db",
+     "md5": "b27d3f588802983d5dcb4abe82b2f8f0",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A9C8D07123960C215CF",
+   "group": 3,
+   "time": "17:05:16",
+   "sec": 61516,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "3A0BBF33778AD234CFA8",
+   "group": 4,
+   "time": "17:05:16",
+   "sec": 61516,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "3A12DA5D49887DE9C45B",
+   "group": 6,
+   "time": "17:05:19",
+   "sec": 61519,
+   "sender": "m:89ecf743f6",
+   "text": "بدي أتبرع فيهم من رهط",
+   "media": [
+    {
+     "sha256": "dbeabca4370528bcbdd20e9643e799b1c8bbed697886488657e4bed8afff66db",
+     "md5": "b27d3f588802983d5dcb4abe82b2f8f0",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A250CE962989C82B4E9",
+   "group": 1,
+   "time": "17:05:22",
+   "sec": 61522,
+   "sender": "m:89ecf743f6",
+   "text": "بدي أتبرع فيهم من رهط",
+   "media": [
+    {
+     "sha256": "dbeabca4370528bcbdd20e9643e799b1c8bbed697886488657e4bed8afff66db",
+     "md5": "b27d3f588802983d5dcb4abe82b2f8f0",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF4788CBB71E054DB3D",
+   "group": 6,
+   "time": "17:05:23",
+   "sec": 61523,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "3A7FA0372459D5EEEE43",
+   "group": 1,
+   "time": "17:05:25",
+   "sec": 61525,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "3A1709A4F014A6350E8B",
+   "group": 1,
+   "time": "17:09:39",
+   "sec": 61779,
+   "sender": "m:89ecf743f6",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACF25A94FC07FF63A5E",
+   "group": 3,
+   "time": "17:09:49",
+   "sec": 61789,
+   "sender": "m:89ecf743f6",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A43D62857FE3C5FB936",
+   "group": 6,
+   "time": "17:10:01",
+   "sec": 61801,
+   "sender": "m:89ecf743f6",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A68FF917A5CF6C0EF07",
+   "group": 1,
+   "time": "17:13:17",
+   "sec": 61997,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a3a4d0d248aad4d2b5ff9cc0cded2ca6a788fcb43c830de47318f931abc19436",
+     "md5": "cdb7d4a4cd7cceee1a7be855f303e807",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A82EE1243F1C5FFE84D",
+   "group": 1,
+   "time": "17:13:18",
+   "sec": 61998,
+   "sender": "m:89ecf743f6",
+   "text": "هدوم صبايا عندي",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A9D4C19A4F93D30D8C2",
+   "group": 1,
+   "time": "17:13:18",
+   "sec": 61998,
+   "sender": "m:89ecf743f6",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A33FF0FA57D8C502936",
+   "group": 1,
+   "time": "17:13:19",
+   "sec": 61999,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "415b8de6966aaed1"
+   ]
+  },
+  {
+   "id": "3AD8CD91B992CB91742E",
+   "group": 4,
+   "time": "17:13:41",
+   "sec": 62021,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a3a4d0d248aad4d2b5ff9cc0cded2ca6a788fcb43c830de47318f931abc19436",
+     "md5": "cdb7d4a4cd7cceee1a7be855f303e807",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A94501A456E0A121FEE",
+   "group": 4,
+   "time": "17:13:42",
+   "sec": 62022,
+   "sender": "m:89ecf743f6",
+   "text": "هدوم صبايا عندي",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC307ABA6CB647A9E2C",
+   "group": 4,
+   "time": "17:13:43",
+   "sec": 62023,
+   "sender": "m:89ecf743f6",
+   "text": "انشري لو سمحتي",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A48AAB9EE27ACCAB01C",
+   "group": 4,
+   "time": "17:13:43",
+   "sec": 62023,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "415b8de6966aaed1"
+   ]
+  },
+  {
+   "id": "3ADC17F85F5CC9CA5025",
+   "group": 4,
+   "time": "17:28:10",
+   "sec": 62890,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ADC0096635ABA08A210",
+   "group": 1,
+   "time": "17:28:17",
+   "sec": 62897,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -807,6 +1086,16 @@
    "count": 1,
    "whoHashes": [
     "907d1349bcb58302"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-02T15:20:41.003Z",
+   "time": "17:20:41",
+   "count": 1,
+   "whoHashes": [
+    "ea565beac953466e"
    ]
   }
  ]
