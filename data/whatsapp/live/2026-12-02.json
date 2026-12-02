@@ -1020,6 +1020,407 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A728085CDC52704B643",
+   "group": 4,
+   "time": "18:13:21",
+   "sec": 65601,
+   "sender": "m:70cf9abd83",
+   "text": "عندي بناطيل جنس وهدوم نمره 38\nمن بئر السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8D2EAF638363FAA5C2",
+   "group": 6,
+   "time": "18:13:22",
+   "sec": 65602,
+   "sender": "m:70cf9abd83",
+   "text": "عندي بناطيل جنس وهدوم نمره 38\nمن بئر السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A02EBCCCB8BD243BA54",
+   "group": 3,
+   "time": "18:13:24",
+   "sec": 65604,
+   "sender": "m:70cf9abd83",
+   "text": "عندي بناطيل جنس وهدوم نمره 38\nمن بئر السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A547EB244E48B329C9C",
+   "group": 6,
+   "time": "18:13:27",
+   "sec": 65607,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cd7e2ae1fd67586736c82fb74fd2425ea0cbc305a93ba792575e21296dec4354",
+     "md5": "614ea1bbf0648b38c3ce278efb3d1aca",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0FDB99ACC8BBF1BAC8",
+   "group": 1,
+   "time": "18:13:29",
+   "sec": 65609,
+   "sender": "m:70cf9abd83",
+   "text": "عندي بناطيل جنس وهدوم نمره 38\nمن بئر السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ABBECFF5597271BCC0F",
+   "group": 6,
+   "time": "18:13:30",
+   "sec": 65610,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "b2ef1dcd8a388d1b2b484a80cf5815e1cfa757462509a6da90f8c3f2cd7dec41",
+     "md5": "9f88c03b428ba4adb468a3ed42076683",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AAB0479504710918E21",
+   "group": 6,
+   "time": "18:13:32",
+   "sec": 65612,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "68593ba147de799f043432077a74373c92e723618d57d94a0457b5da9480d875",
+     "md5": "f1e57133c6cf46cdd85c3c419f0e5be9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACD7F36EFDF70159C61",
+   "group": 6,
+   "time": "18:13:33",
+   "sec": 65613,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "8322cb17134bf9ccd02e5d08eaccf22485e8df635f3f505c22e36f6e55649619",
+     "md5": "93d448e1400d3fa879d505db979554ce",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A964AF09C49958AC53E",
+   "group": 6,
+   "time": "18:13:34",
+   "sec": 65614,
+   "sender": "m:70cf9abd83",
+   "text": "[טלפון]\nالسبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "47b08f1e013d9643"
+   ]
+  },
+  {
+   "id": "3AB27AF25D5D1B9B1A93",
+   "group": 6,
+   "time": "18:13:35",
+   "sec": 65615,
+   "sender": "m:70cf9abd83",
+   "text": "في كمية ملابس بكراتين",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6FCC042A464FB632E0",
+   "group": 4,
+   "time": "18:13:44",
+   "sec": 65624,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cd7e2ae1fd67586736c82fb74fd2425ea0cbc305a93ba792575e21296dec4354",
+     "md5": "614ea1bbf0648b38c3ce278efb3d1aca",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A41FF2E6E1A331F59A9",
+   "group": 4,
+   "time": "18:13:46",
+   "sec": 65626,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "b2ef1dcd8a388d1b2b484a80cf5815e1cfa757462509a6da90f8c3f2cd7dec41",
+     "md5": "9f88c03b428ba4adb468a3ed42076683",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A603BB317962A1D80CF",
+   "group": 3,
+   "time": "18:13:48",
+   "sec": 65628,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cd7e2ae1fd67586736c82fb74fd2425ea0cbc305a93ba792575e21296dec4354",
+     "md5": "614ea1bbf0648b38c3ce278efb3d1aca",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFAEBC9391AA26E29DD",
+   "group": 4,
+   "time": "18:13:49",
+   "sec": 65629,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "68593ba147de799f043432077a74373c92e723618d57d94a0457b5da9480d875",
+     "md5": "f1e57133c6cf46cdd85c3c419f0e5be9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A92B6B8999716FA0E42",
+   "group": 3,
+   "time": "18:13:50",
+   "sec": 65630,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "b2ef1dcd8a388d1b2b484a80cf5815e1cfa757462509a6da90f8c3f2cd7dec41",
+     "md5": "9f88c03b428ba4adb468a3ed42076683",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF891E6CBE995D0FEB0",
+   "group": 4,
+   "time": "18:13:50",
+   "sec": 65630,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "8322cb17134bf9ccd02e5d08eaccf22485e8df635f3f505c22e36f6e55649619",
+     "md5": "93d448e1400d3fa879d505db979554ce",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFA5D34FCCC46CDC7A3",
+   "group": 3,
+   "time": "18:13:51",
+   "sec": 65631,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "68593ba147de799f043432077a74373c92e723618d57d94a0457b5da9480d875",
+     "md5": "f1e57133c6cf46cdd85c3c419f0e5be9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A10BEBE6FBEA83F8B37",
+   "group": 4,
+   "time": "18:13:51",
+   "sec": 65631,
+   "sender": "m:70cf9abd83",
+   "text": "[טלפון]\nالسبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "47b08f1e013d9643"
+   ]
+  },
+  {
+   "id": "3A97C0FD759D74BE74FC",
+   "group": 3,
+   "time": "18:13:54",
+   "sec": 65634,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "8322cb17134bf9ccd02e5d08eaccf22485e8df635f3f505c22e36f6e55649619",
+     "md5": "93d448e1400d3fa879d505db979554ce",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A18FFCAB6BBEE0F16D2",
+   "group": 3,
+   "time": "18:13:56",
+   "sec": 65636,
+   "sender": "m:70cf9abd83",
+   "text": "[טלפון]\nالسبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "47b08f1e013d9643"
+   ]
+  },
+  {
+   "id": "3AD1F1FDF87C4C66ED7C",
+   "group": 1,
+   "time": "18:13:58",
+   "sec": 65638,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cd7e2ae1fd67586736c82fb74fd2425ea0cbc305a93ba792575e21296dec4354",
+     "md5": "614ea1bbf0648b38c3ce278efb3d1aca",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC2CDFD64F83D150036",
+   "group": 1,
+   "time": "18:14:01",
+   "sec": 65641,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "b2ef1dcd8a388d1b2b484a80cf5815e1cfa757462509a6da90f8c3f2cd7dec41",
+     "md5": "9f88c03b428ba4adb468a3ed42076683",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0B59EE857A7C2C9747",
+   "group": 1,
+   "time": "18:14:02",
+   "sec": 65642,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "68593ba147de799f043432077a74373c92e723618d57d94a0457b5da9480d875",
+     "md5": "f1e57133c6cf46cdd85c3c419f0e5be9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ADA11E5DF80ACBA6695",
+   "group": 4,
+   "time": "18:14:02",
+   "sec": 65642,
+   "sender": "m:70cf9abd83",
+   "text": "في كمية ملابس بكراتين",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE70DEAA3BCA97A0074",
+   "group": 1,
+   "time": "18:14:05",
+   "sec": 65645,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "8322cb17134bf9ccd02e5d08eaccf22485e8df635f3f505c22e36f6e55649619",
+     "md5": "93d448e1400d3fa879d505db979554ce",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A1E571F6C1702F4D4DD",
+   "group": 1,
+   "time": "18:14:06",
+   "sec": 65646,
+   "sender": "m:70cf9abd83",
+   "text": "[טלפון]\nالسبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "47b08f1e013d9643"
+   ]
+  },
+  {
+   "id": "3AB0FC3BA5BDE8BE6A5D",
+   "group": 1,
+   "time": "18:14:08",
+   "sec": 65648,
+   "sender": "m:70cf9abd83",
+   "text": "في كمية ملابس بكراتين",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1096,6 +1497,16 @@
    "count": 1,
    "whoHashes": [
     "ea565beac953466e"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-02T16:05:49.251Z",
+   "time": "18:05:49",
+   "count": 1,
+   "whoHashes": [
+    "1c7ade2c890c5e8a"
    ]
   }
  ]
