@@ -1508,6 +1508,26 @@
    "whoHashes": [
     "1c7ade2c890c5e8a"
    ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-02T19:51:23.030Z",
+   "time": "21:51:23",
+   "count": 1,
+   "whoHashes": [
+    "88ba743da3134ac2"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-02T20:04:50.361Z",
+   "time": "22:04:50",
+   "count": 1,
+   "whoHashes": [
+    "b2163db7d11e874b"
+   ]
   }
  ]
 }
