@@ -103,6 +103,354 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "AC2A430AB628B7A02D59C32C1985B16A",
+   "group": 2,
+   "time": "11:26:09",
+   "sec": 41169,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "038743d85fd9d423"
+   ]
+  },
+  {
+   "id": "AC8B4C55E9D6A4477B23BBA4A5086391",
+   "group": 4,
+   "time": "11:26:09",
+   "sec": 41169,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "038743d85fd9d423"
+   ]
+  },
+  {
+   "id": "ACFD43881D90FE724A59C8C33543254A",
+   "group": 3,
+   "time": "11:26:10",
+   "sec": 41170,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "038743d85fd9d423"
+   ]
+  },
+  {
+   "id": "ACC31B8D58BD9D4FF7BE858ECCFAA6CA",
+   "group": 1,
+   "time": "11:26:11",
+   "sec": 41171,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "038743d85fd9d423"
+   ]
+  },
+  {
+   "id": "ACE2C409B794F71E83A857D52ADC1612",
+   "group": 6,
+   "time": "11:26:11",
+   "sec": 41171,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "038743d85fd9d423"
+   ]
+  },
+  {
+   "id": "AC3CE0B74DEAB5433C0B000A0EDB024E",
+   "group": 2,
+   "time": "11:26:13",
+   "sec": 41173,
+   "sender": "m:458935bf01",
+   "text": "تل السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7D077D8D8C0E2DE3A967438C3C45F1",
+   "group": 3,
+   "time": "11:26:13",
+   "sec": 41173,
+   "sender": "m:458935bf01",
+   "text": "تل السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA8406D3CF29056AF22F6DFCEAFDC32",
+   "group": 4,
+   "time": "11:26:13",
+   "sec": 41173,
+   "sender": "m:458935bf01",
+   "text": "تل السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC97F4CA1E14A8D9C07B4DA79E0FBDAA",
+   "group": 1,
+   "time": "11:26:14",
+   "sec": 41174,
+   "sender": "m:458935bf01",
+   "text": "تل السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC05117A69A513ACF316D0858829BEBF",
+   "group": 4,
+   "time": "11:26:14",
+   "sec": 41174,
+   "sender": "m:458935bf01",
+   "text": "تنانير فساتين وجاكيتات بلبسن 38 40 \nوشالات",
+   "media": [
+    {
+     "sha256": "381d7694ed0cae578e633c73e34ba92f07b12245a5af156e9003830f3a9314d7",
+     "md5": "ee4d68be39395580f23e3edf4fa7a031",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC927E282A0014F29574966DE5674BEF",
+   "group": 6,
+   "time": "11:26:14",
+   "sec": 41174,
+   "sender": "m:458935bf01",
+   "text": "تل السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8D7B8334955AC29DF1F2E73E2F8E8B",
+   "group": 2,
+   "time": "11:26:15",
+   "sec": 41175,
+   "sender": "m:458935bf01",
+   "text": "تنانير فساتين وجاكيتات بلبسن 38 40 \nوشالات",
+   "media": [
+    {
+     "sha256": "381d7694ed0cae578e633c73e34ba92f07b12245a5af156e9003830f3a9314d7",
+     "md5": "ee4d68be39395580f23e3edf4fa7a031",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7B8F17E4D7427D399DC991A7986431",
+   "group": 3,
+   "time": "11:26:15",
+   "sec": 41175,
+   "sender": "m:458935bf01",
+   "text": "تنانير فساتين وجاكيتات بلبسن 38 40 \nوشالات",
+   "media": [
+    {
+     "sha256": "381d7694ed0cae578e633c73e34ba92f07b12245a5af156e9003830f3a9314d7",
+     "md5": "ee4d68be39395580f23e3edf4fa7a031",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC254F4F20DF85C2971BC00A3C266257",
+   "group": 6,
+   "time": "11:26:15",
+   "sec": 41175,
+   "sender": "m:458935bf01",
+   "text": "تنانير فساتين وجاكيتات بلبسن 38 40 \nوشالات",
+   "media": [
+    {
+     "sha256": "381d7694ed0cae578e633c73e34ba92f07b12245a5af156e9003830f3a9314d7",
+     "md5": "ee4d68be39395580f23e3edf4fa7a031",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5E3D0ABC0FD184CC4EABD1C2B928E5",
+   "group": 1,
+   "time": "11:26:16",
+   "sec": 41176,
+   "sender": "m:458935bf01",
+   "text": "تنانير فساتين وجاكيتات بلبسن 38 40 \nوشالات",
+   "media": [
+    {
+     "sha256": "381d7694ed0cae578e633c73e34ba92f07b12245a5af156e9003830f3a9314d7",
+     "md5": "ee4d68be39395580f23e3edf4fa7a031",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF0D53A1C6A3B1AAD77232B342DD5B2",
+   "group": 2,
+   "time": "11:26:16",
+   "sec": 41176,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a74fe306effe6e2b7e8a2774d032ddda0996d32e9ebe815a6d4dc3146be7ec97",
+     "md5": "087b7155cfcfddd3b1188264ca2ed9d6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF0A4E5B9D9424C81E773272B06EC8A",
+   "group": 4,
+   "time": "11:26:16",
+   "sec": 41176,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a74fe306effe6e2b7e8a2774d032ddda0996d32e9ebe815a6d4dc3146be7ec97",
+     "md5": "087b7155cfcfddd3b1188264ca2ed9d6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8D4EB25569EE561D2E1DBA748FC6F5",
+   "group": 1,
+   "time": "11:26:17",
+   "sec": 41177,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a74fe306effe6e2b7e8a2774d032ddda0996d32e9ebe815a6d4dc3146be7ec97",
+     "md5": "087b7155cfcfddd3b1188264ca2ed9d6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD5301E59BA68315CB425879B635DB5",
+   "group": 3,
+   "time": "11:26:17",
+   "sec": 41177,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a74fe306effe6e2b7e8a2774d032ddda0996d32e9ebe815a6d4dc3146be7ec97",
+     "md5": "087b7155cfcfddd3b1188264ca2ed9d6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC396D1FC19F1B6B555AE214DEA2B199",
+   "group": 6,
+   "time": "11:26:17",
+   "sec": 41177,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a74fe306effe6e2b7e8a2774d032ddda0996d32e9ebe815a6d4dc3146be7ec97",
+     "md5": "087b7155cfcfddd3b1188264ca2ed9d6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB74A548A41DBC55E1A885A7ABB713F",
+   "group": 5,
+   "time": "11:27:09",
+   "sec": 41229,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "038743d85fd9d423"
+   ]
+  },
+  {
+   "id": "ACFB47FE32613667F4B6918CA5C2BE17",
+   "group": 5,
+   "time": "11:27:11",
+   "sec": 41231,
+   "sender": "m:458935bf01",
+   "text": "تل السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC536CCE4A84121A2852BEC4DF30BED0",
+   "group": 5,
+   "time": "11:27:11",
+   "sec": 41231,
+   "sender": "m:458935bf01",
+   "text": "تنانير فساتين وجاكيتات بلبسن 38 40 \nوشالات",
+   "media": [
+    {
+     "sha256": "381d7694ed0cae578e633c73e34ba92f07b12245a5af156e9003830f3a9314d7",
+     "md5": "ee4d68be39395580f23e3edf4fa7a031",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2C6A7B0EDEA3F273C18B9B917E695A",
+   "group": 5,
+   "time": "11:27:12",
+   "sec": 41232,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a74fe306effe6e2b7e8a2774d032ddda0996d32e9ebe815a6d4dc3146be7ec97",
+     "md5": "087b7155cfcfddd3b1188264ca2ed9d6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
