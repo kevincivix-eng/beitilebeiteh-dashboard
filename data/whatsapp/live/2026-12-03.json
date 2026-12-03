@@ -1014,6 +1014,56 @@
    "whoHashes": [
     "9689e4f2ab85294b"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 2,
+   "at": "2026-12-03T15:45:39.881Z",
+   "time": "17:45:39",
+   "count": 1,
+   "whoHashes": [
+    "d2b1b2f9cc61cf6d"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 3,
+   "at": "2026-12-03T15:48:12.457Z",
+   "time": "17:48:12",
+   "count": 1,
+   "whoHashes": [
+    "dd7913ee32787912"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 2,
+   "at": "2026-12-03T15:48:39.902Z",
+   "time": "17:48:39",
+   "count": 1,
+   "whoHashes": [
+    "1a2aa64ec2506848"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 3,
+   "at": "2026-12-03T15:49:00.890Z",
+   "time": "17:49:00",
+   "count": 1,
+   "whoHashes": [
+    "e9962d8724ef19aa"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 3,
+   "at": "2026-12-03T15:49:19.963Z",
+   "time": "17:49:19",
+   "count": 1,
+   "whoHashes": [
+    "0992d344c65c85ae"
+   ]
   }
  ]
 }
