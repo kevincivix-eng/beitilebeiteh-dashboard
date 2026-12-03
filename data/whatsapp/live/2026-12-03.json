@@ -994,6 +994,16 @@
    "whoHashes": [
     "010524c92a089c3f"
    ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-03T13:00:00.879Z",
+   "time": "15:00:00",
+   "count": 1,
+   "whoHashes": [
+    "c9f2c2fee738530f"
+   ]
   }
  ]
 }
