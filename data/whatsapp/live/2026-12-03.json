@@ -13,6 +13,26 @@
    "whoHashes": [
     "ca4c3b249d475fc5"
    ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-03T05:43:30.229Z",
+   "time": "07:43:30",
+   "count": 1,
+   "whoHashes": [
+    "6cd5ea494710949d"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-03T05:59:39.380Z",
+   "time": "07:59:39",
+   "count": 1,
+   "whoHashes": [
+    "4d506a0795852db3"
+   ]
   }
  ]
 }
