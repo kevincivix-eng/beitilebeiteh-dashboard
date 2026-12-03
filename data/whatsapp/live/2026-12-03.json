@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-03",
+ "source": "wa-live",
+ "tz": "Asia/Jerusalem",
+ "messages": [],
+ "events": [
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-03T01:53:09.617Z",
+   "time": "03:53:09",
+   "count": 1,
+   "whoHashes": [
+    "ca4c3b249d475fc5"
+   ]
+  }
+ ]
+}
