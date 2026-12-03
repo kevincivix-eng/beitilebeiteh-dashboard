@@ -1004,6 +1004,16 @@
    "whoHashes": [
     "c9f2c2fee738530f"
    ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-03T13:45:38.338Z",
+   "time": "15:45:38",
+   "count": 1,
+   "whoHashes": [
+    "9689e4f2ab85294b"
+   ]
   }
  ]
 }
