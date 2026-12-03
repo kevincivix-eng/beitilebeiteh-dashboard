@@ -758,6 +758,170 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A1E29C8A6534FD5FA54",
+   "group": 4,
+   "time": "13:36:55",
+   "sec": 49015,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "5325ed46230d39681eafa23f565d95fb1c4dfa705b1fded5f15067ad0c4f806f",
+     "md5": "f1639d10b1d5bd5a2e14169c8b0bf094",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6038614BFFD2537498",
+   "group": 3,
+   "time": "13:36:56",
+   "sec": 49016,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "5325ed46230d39681eafa23f565d95fb1c4dfa705b1fded5f15067ad0c4f806f",
+     "md5": "f1639d10b1d5bd5a2e14169c8b0bf094",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF8C100A25CCC63BCF8",
+   "group": 6,
+   "time": "13:36:56",
+   "sec": 49016,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "5325ed46230d39681eafa23f565d95fb1c4dfa705b1fded5f15067ad0c4f806f",
+     "md5": "f1639d10b1d5bd5a2e14169c8b0bf094",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF89F8DE802E5628696",
+   "group": 1,
+   "time": "13:36:57",
+   "sec": 49017,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "5325ed46230d39681eafa23f565d95fb1c4dfa705b1fded5f15067ad0c4f806f",
+     "md5": "f1639d10b1d5bd5a2e14169c8b0bf094",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A631A8E7CDFABF6D9F0",
+   "group": 4,
+   "time": "13:36:57",
+   "sec": 49017,
+   "sender": "m:89ecf743f6",
+   "text": "عندي قفص بسه دتبرع فيه وضعه جيد من رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA7FA3E02BA90EAFF19",
+   "group": 3,
+   "time": "13:36:58",
+   "sec": 49018,
+   "sender": "m:89ecf743f6",
+   "text": "عندي قفص بسه دتبرع فيه وضعه جيد من رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC2CA39C232C4AAC544",
+   "group": 1,
+   "time": "13:36:59",
+   "sec": 49019,
+   "sender": "m:89ecf743f6",
+   "text": "عندي قفص بسه دتبرع فيه وضعه جيد من رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AB999A24F98CFE8C245",
+   "group": 4,
+   "time": "13:36:59",
+   "sec": 49019,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "3A2948D09A36CCA0EA91",
+   "group": 6,
+   "time": "13:36:59",
+   "sec": 49019,
+   "sender": "m:89ecf743f6",
+   "text": "عندي قفص بسه دتبرع فيه وضعه جيد من رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF59B026E795095C365",
+   "group": 3,
+   "time": "13:37:00",
+   "sec": 49020,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "3AF392204010D3B6D003",
+   "group": 6,
+   "time": "13:37:00",
+   "sec": 49020,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "3A62FCACFC4415826789",
+   "group": 1,
+   "time": "13:37:01",
+   "sec": 49021,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
   }
  ],
  "events": [
