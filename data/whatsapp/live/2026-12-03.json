@@ -1094,6 +1094,16 @@
    "whoHashes": [
     "bbfef9cd6f46f389"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-03T20:50:02.529Z",
+   "time": "22:50:02",
+   "count": 1,
+   "whoHashes": [
+    "891cca509ed8a054"
+   ]
   }
  ]
 }
