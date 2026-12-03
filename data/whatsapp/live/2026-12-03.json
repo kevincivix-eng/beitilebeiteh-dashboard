@@ -33,6 +33,16 @@
    "whoHashes": [
     "4d506a0795852db3"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-03T08:40:58.735Z",
+   "time": "10:40:58",
+   "count": 1,
+   "whoHashes": [
+    "951f299f73a40add"
+   ]
   }
  ]
 }
