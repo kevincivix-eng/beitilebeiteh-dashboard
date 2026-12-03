@@ -1074,6 +1074,26 @@
    "whoHashes": [
     "7aad0b640d86718d"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 3,
+   "at": "2026-12-03T20:09:52.022Z",
+   "time": "22:09:52",
+   "count": 1,
+   "whoHashes": [
+    "a6cb3db8f16f7c50"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-03T20:25:30.824Z",
+   "time": "22:25:30",
+   "count": 1,
+   "whoHashes": [
+    "bbfef9cd6f46f389"
+   ]
   }
  ]
 }
