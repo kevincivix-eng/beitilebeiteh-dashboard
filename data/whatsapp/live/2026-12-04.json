@@ -1817,6 +1817,252 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "AC2F5BEB24903245B81FDFD1E5A3BFB6",
+   "group": 2,
+   "time": "19:16:47",
+   "sec": 69407,
+   "sender": "m:458935bf01",
+   "text": "عندي هذول لبس شتوي وصيفي ولادي بيلبس من نمره 2 لحد ثمان سنوات  الاولويه للي بتاخذهن باسرع وقت …. بدون اتصالات رجاااءاً…. تل السبع",
+   "media": [
+    {
+     "sha256": "d640d22b68d56568d957fea40157825a3b42da775c9fc25ed0d98ccc19bed89e",
+     "md5": "894b4fa314119ab58ff488c56f92fe98",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA1D41BA14269716B9F3E52BBC30576",
+   "group": 4,
+   "time": "19:17:02",
+   "sec": 69422,
+   "sender": "m:458935bf01",
+   "text": "عندي هذول لبس شتوي وصيفي ولادي بيلبس من نمره 2 لحد ثمان سنوات  الاولويه للي بتاخذهن باسرع وقت …. بدون اتصالات رجاااءاً…. تل السبع",
+   "media": [
+    {
+     "sha256": "d640d22b68d56568d957fea40157825a3b42da775c9fc25ed0d98ccc19bed89e",
+     "md5": "894b4fa314119ab58ff488c56f92fe98",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB86E51DAE21AA5D93C5100B369E854",
+   "group": 2,
+   "time": "19:17:30",
+   "sec": 69450,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "be62a11fa1e7e013"
+   ]
+  },
+  {
+   "id": "AC28FAE95204E9B221C9D89A11C35BB2",
+   "group": 4,
+   "time": "19:17:30",
+   "sec": 69450,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "be62a11fa1e7e013"
+   ]
+  },
+  {
+   "id": "ACE79F4E39DE596E3537F44F0486ADB5",
+   "group": 3,
+   "time": "19:17:45",
+   "sec": 69465,
+   "sender": "m:458935bf01",
+   "text": "عندي هذول لبس شتوي وصيفي ولادي بيلبس من نمره 2 لحد ثمان سنوات  الاولويه للي بتاخذهن باسرع وقت …. بدون اتصالات رجاااءاً…. تل السبع",
+   "media": [
+    {
+     "sha256": "d640d22b68d56568d957fea40157825a3b42da775c9fc25ed0d98ccc19bed89e",
+     "md5": "894b4fa314119ab58ff488c56f92fe98",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC99A326F01C4826F5938AD08F76EECB",
+   "group": 6,
+   "time": "19:17:56",
+   "sec": 69476,
+   "sender": "m:458935bf01",
+   "text": "عندي هذول لبس شتوي وصيفي ولادي بيلبس من نمره 2 لحد ثمان سنوات  الاولويه للي بتاخذهن باسرع وقت …. بدون اتصالات رجاااءاً…. تل السبع",
+   "media": [
+    {
+     "sha256": "d640d22b68d56568d957fea40157825a3b42da775c9fc25ed0d98ccc19bed89e",
+     "md5": "894b4fa314119ab58ff488c56f92fe98",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC458FCF1D7F25B1D07CB77CD6A5A969",
+   "group": 1,
+   "time": "19:18:11",
+   "sec": 69491,
+   "sender": "m:458935bf01",
+   "text": "عندي هذول لبس شتوي وصيفي ولادي بيلبس من نمره 2 لحد ثمان سنوات  الاولويه للي بتاخذهن باسرع وقت …. بدون اتصالات رجاااءاً…. تل السبع",
+   "media": [
+    {
+     "sha256": "d640d22b68d56568d957fea40157825a3b42da775c9fc25ed0d98ccc19bed89e",
+     "md5": "894b4fa314119ab58ff488c56f92fe98",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6E0C6796778AA2F4F018E947A95CAC",
+   "group": 1,
+   "time": "19:18:21",
+   "sec": 69501,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "be62a11fa1e7e013"
+   ]
+  },
+  {
+   "id": "AC7723A89791C0EEEE78EA9DABCD682A",
+   "group": 3,
+   "time": "19:18:21",
+   "sec": 69501,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "be62a11fa1e7e013"
+   ]
+  },
+  {
+   "id": "AC40AD2F88E08675C545AF1A6FC4ECB1",
+   "group": 6,
+   "time": "19:18:21",
+   "sec": 69501,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "be62a11fa1e7e013"
+   ]
+  },
+  {
+   "id": "ACA8B3C034D511F2B900FF8848319E1E",
+   "group": 5,
+   "time": "19:18:33",
+   "sec": 69513,
+   "sender": "m:458935bf01",
+   "text": "عندي هذول لبس شتوي وصيفي ولادي بيلبس من نمره 2 لحد ثمان سنوات  الاولويه للي بتاخذهن باسرع وقت …. بدون اتصالات رجاااءاً…. تل السبع",
+   "media": [
+    {
+     "sha256": "d640d22b68d56568d957fea40157825a3b42da775c9fc25ed0d98ccc19bed89e",
+     "md5": "894b4fa314119ab58ff488c56f92fe98",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC64F095192A581B42962BFA6A97942A",
+   "group": 5,
+   "time": "19:18:43",
+   "sec": 69523,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "be62a11fa1e7e013"
+   ]
+  },
+  {
+   "id": "ACD1F8C72A0CF7BF6AA53385DECDA0F4",
+   "group": 5,
+   "time": "19:24:16",
+   "sec": 69856,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF4789239693EF5384D2571AD71F74B",
+   "group": 1,
+   "time": "19:24:26",
+   "sec": 69866,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC50FED79CF67C71FB80FDDE3E0578B1",
+   "group": 2,
+   "time": "19:24:41",
+   "sec": 69881,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF2FC4B46B55AD51DF153CE26E3AFA4",
+   "group": 3,
+   "time": "19:24:51",
+   "sec": 69891,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC243C0B32B3E98A3FD6B429DF593027",
+   "group": 4,
+   "time": "19:24:58",
+   "sec": 69898,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC21C969FF7A676C1BF1B9B8F816070C",
+   "group": 6,
+   "time": "19:25:07",
+   "sec": 69907,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -2100,6 +2346,68 @@
    "whoHashes": [
     "edefbf32b7e01021"
    ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-04T17:30:02.302Z",
+   "time": "19:30:02",
+   "count": 1,
+   "whoHashes": [
+    "065fd53d7d067ac2"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-04T17:30:02.312Z",
+   "time": "19:30:02",
+   "count": 1,
+   "whoHashes": [
+    "065fd53d7d067ac2"
+   ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 5,
+   "at": "2026-12-04T17:24:11.000Z",
+   "time": "19:24:11",
+   "targetId": "AC64F095192A581B42962BFA6A97942A"
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-04T17:24:23.000Z",
+   "time": "19:24:23",
+   "targetId": "AC6E0C6796778AA2F4F018E947A95CAC"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-04T17:24:35.000Z",
+   "time": "19:24:35",
+   "targetId": "ACB86E51DAE21AA5D93C5100B369E854"
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-04T17:24:47.000Z",
+   "time": "19:24:47",
+   "targetId": "AC7723A89791C0EEEE78EA9DABCD682A"
+  },
+  {
+   "type": "message-deleted",
+   "group": 4,
+   "at": "2026-12-04T17:24:54.000Z",
+   "time": "19:24:54",
+   "targetId": "AC28FAE95204E9B221C9D89A11C35BB2"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-04T17:25:04.000Z",
+   "time": "19:25:04",
+   "targetId": "AC40AD2F88E08675C545AF1A6FC4ECB1"
   }
  ]
 }
