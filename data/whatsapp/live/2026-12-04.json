@@ -13,6 +13,26 @@
    "whoHashes": [
     "30e6a361bf420e2f"
    ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-04T03:53:29.311Z",
+   "time": "05:53:29",
+   "count": 1,
+   "whoHashes": [
+    "338a7061edcb4002"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-04T03:53:29.400Z",
+   "time": "05:53:29",
+   "count": 1,
+   "whoHashes": [
+    "338a7061edcb4002"
+   ]
   }
  ]
 }
