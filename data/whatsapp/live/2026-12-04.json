@@ -2408,6 +2408,26 @@
    "at": "2026-12-04T17:25:04.000Z",
    "time": "19:25:04",
    "targetId": "AC40AD2F88E08675C545AF1A6FC4ECB1"
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-04T18:54:37.060Z",
+   "time": "20:54:37",
+   "count": 1,
+   "whoHashes": [
+    "692be1ccc503faf8"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-04T19:01:30.593Z",
+   "time": "21:01:30",
+   "count": 1,
+   "whoHashes": [
+    "ed6a50dbe9c34c65"
+   ]
   }
  ]
 }
