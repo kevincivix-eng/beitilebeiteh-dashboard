@@ -2458,6 +2458,16 @@
    "whoHashes": [
     "db4cbcf912bde7a3"
    ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-04T21:24:36.174Z",
+   "time": "23:24:36",
+   "count": 1,
+   "whoHashes": [
+    "de6678f76a3ba35b"
+   ]
   }
  ]
 }
