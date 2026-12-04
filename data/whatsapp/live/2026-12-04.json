@@ -2090,6 +2090,16 @@
    "whoHashes": [
     "bab4717138061eaf"
    ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-04T16:44:48.509Z",
+   "time": "18:44:48",
+   "count": 1,
+   "whoHashes": [
+    "edefbf32b7e01021"
+   ]
   }
  ]
 }
