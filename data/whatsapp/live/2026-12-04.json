@@ -666,6 +666,36 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A793E21FC26E3082B41",
+   "group": 7,
+   "time": "14:02:13",
+   "sec": 50533,
+   "sender": "m:61077419e0",
+   "text": "",
+   "media": [
+    {
+     "sha256": "8bf7d47c14c0bade67f99de45533f24faab57169256a6e16d4490bac8988e924",
+     "md5": "00ddda5fb9648c45521c704ca68f9514",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A4035986B3989608B71",
+   "group": 7,
+   "time": "14:02:14",
+   "sec": 50534,
+   "sender": "m:61077419e0",
+   "text": "[טלפון]‬ \nمن الطيبة \nتخت بحالة ممتازة \nمحلحل ومحطوط بكراتين وجاهز للاخذ \nفقط الجديات يتواصلن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "22a298e3c194e853"
+   ]
   }
  ],
  "events": [
