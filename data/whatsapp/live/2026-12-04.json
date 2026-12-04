@@ -502,6 +502,170 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3AF5A93B97B15F4A1B7E",
+   "group": 4,
+   "time": "11:13:40",
+   "sec": 40420,
+   "sender": "m:89ecf743f6",
+   "text": "سلام عليكم \nمعنيه اعطي كعوب نمر 40 وفي 38 الي حابة تأخذهن \nمتحام خمسه \nما في توصيل",
+   "media": [
+    {
+     "sha256": "3a0fec1707b03af668413985c27f1926735fcff672b427558e38ef2b314a03c9",
+     "md5": "234696c821554848ac5c104e2a5e80d3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A675513B45B105623FE",
+   "group": 6,
+   "time": "11:13:41",
+   "sec": 40421,
+   "sender": "m:89ecf743f6",
+   "text": "سلام عليكم \nمعنيه اعطي كعوب نمر 40 وفي 38 الي حابة تأخذهن \nمتحام خمسه \nما في توصيل",
+   "media": [
+    {
+     "sha256": "3a0fec1707b03af668413985c27f1926735fcff672b427558e38ef2b314a03c9",
+     "md5": "234696c821554848ac5c104e2a5e80d3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A914435A048BDD126B4",
+   "group": 1,
+   "time": "11:13:42",
+   "sec": 40422,
+   "sender": "m:89ecf743f6",
+   "text": "سلام عليكم \nمعنيه اعطي كعوب نمر 40 وفي 38 الي حابة تأخذهن \nمتحام خمسه \nما في توصيل",
+   "media": [
+    {
+     "sha256": "3a0fec1707b03af668413985c27f1926735fcff672b427558e38ef2b314a03c9",
+     "md5": "234696c821554848ac5c104e2a5e80d3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A111FD56625F62F00D5",
+   "group": 4,
+   "time": "11:13:42",
+   "sec": 40422,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2780f8460eebbf39"
+   ]
+  },
+  {
+   "id": "3A18F895030077D6E24D",
+   "group": 1,
+   "time": "11:13:43",
+   "sec": 40423,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2780f8460eebbf39"
+   ]
+  },
+  {
+   "id": "3AE3A40B594D072CBA50",
+   "group": 4,
+   "time": "11:13:43",
+   "sec": 40423,
+   "sender": "m:89ecf743f6",
+   "text": "رهط 📍",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A77919500466586D744",
+   "group": 6,
+   "time": "11:13:43",
+   "sec": 40423,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2780f8460eebbf39"
+   ]
+  },
+  {
+   "id": "3A56373EFEAE7C991DE8",
+   "group": 1,
+   "time": "11:13:44",
+   "sec": 40424,
+   "sender": "m:89ecf743f6",
+   "text": "رهط 📍",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A022219DD1A1C33AB4E",
+   "group": 3,
+   "time": "11:13:44",
+   "sec": 40424,
+   "sender": "m:89ecf743f6",
+   "text": "سلام عليكم \nمعنيه اعطي كعوب نمر 40 وفي 38 الي حابة تأخذهن \nمتحام خمسه \nما في توصيل",
+   "media": [
+    {
+     "sha256": "3a0fec1707b03af668413985c27f1926735fcff672b427558e38ef2b314a03c9",
+     "md5": "234696c821554848ac5c104e2a5e80d3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFC8132AFAB0588833E",
+   "group": 6,
+   "time": "11:13:44",
+   "sec": 40424,
+   "sender": "m:89ecf743f6",
+   "text": "رهط 📍",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD2AC170EA2CC1A12C8",
+   "group": 3,
+   "time": "11:13:45",
+   "sec": 40425,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2780f8460eebbf39"
+   ]
+  },
+  {
+   "id": "3A39692B05C260809F15",
+   "group": 3,
+   "time": "11:13:45",
+   "sec": 40425,
+   "sender": "m:89ecf743f6",
+   "text": "رهط 📍",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -630,6 +794,26 @@
    "count": 1,
    "whoHashes": [
     "97460a7762feba13"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-04T09:17:23.207Z",
+   "time": "11:17:23",
+   "count": 1,
+   "whoHashes": [
+    "2155b231295730e6"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-04T09:24:43.300Z",
+   "time": "11:24:43",
+   "count": 1,
+   "whoHashes": [
+    "3dc602a8568b4330"
    ]
   }
  ]
