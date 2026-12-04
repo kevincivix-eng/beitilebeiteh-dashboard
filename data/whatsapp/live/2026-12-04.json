@@ -2428,6 +2428,36 @@
    "whoHashes": [
     "ed6a50dbe9c34c65"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 3,
+   "at": "2026-12-04T19:13:20.437Z",
+   "time": "21:13:20",
+   "count": 1,
+   "whoHashes": [
+    "8e14df7b98eb9b4e"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 4,
+   "at": "2026-12-04T19:13:29.086Z",
+   "time": "21:13:29",
+   "count": 1,
+   "whoHashes": [
+    "3aa5a24b91be1084"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 4,
+   "at": "2026-12-04T19:13:32.228Z",
+   "time": "21:13:32",
+   "count": 1,
+   "whoHashes": [
+    "db4cbcf912bde7a3"
+   ]
   }
  ]
 }
