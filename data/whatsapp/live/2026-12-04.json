@@ -696,6 +696,318 @@
    "phoneHashes": [
     "22a298e3c194e853"
    ]
+  },
+  {
+   "id": "AC8DD818B2E1263D1668BADF32DD661E",
+   "group": 4,
+   "time": "14:18:07",
+   "sec": 51487,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "9dd73e24ee58a397eaabce3060077b212173ea4f40ff18c634c80cb11f8b0f8c",
+     "md5": "d02b03388de3ede09186797bcdc30294",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD331845AC5D264C09DB8BE06065EB7",
+   "group": 2,
+   "time": "14:18:10",
+   "sec": 51490,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "9dd73e24ee58a397eaabce3060077b212173ea4f40ff18c634c80cb11f8b0f8c",
+     "md5": "d02b03388de3ede09186797bcdc30294",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF7821FBFD3C9466F848D9CE88EFEEA",
+   "group": 3,
+   "time": "14:18:14",
+   "sec": 51494,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "9dd73e24ee58a397eaabce3060077b212173ea4f40ff18c634c80cb11f8b0f8c",
+     "md5": "d02b03388de3ede09186797bcdc30294",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6C184E29D7195D2322FBFC0B0F4ABD",
+   "group": 6,
+   "time": "14:18:18",
+   "sec": 51498,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "9dd73e24ee58a397eaabce3060077b212173ea4f40ff18c634c80cb11f8b0f8c",
+     "md5": "d02b03388de3ede09186797bcdc30294",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8B9DBD5AD330DB0B8A0231AC8F669E",
+   "group": 1,
+   "time": "14:18:23",
+   "sec": 51503,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "9dd73e24ee58a397eaabce3060077b212173ea4f40ff18c634c80cb11f8b0f8c",
+     "md5": "d02b03388de3ede09186797bcdc30294",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5E7126992C2B8C4BB5607D123EA227",
+   "group": 4,
+   "time": "14:18:23",
+   "sec": 51503,
+   "sender": "m:458935bf01",
+   "text": "موجود هليخون بيبي ولبس اولاد صيفي وشتوي نمره ٤-٥ ولبس ستاتي صيفي وشتوي 38-40\nالاستلام بعراد عند البريد .",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC11035B6AD5F046A8ECE9F3B8490110",
+   "group": 2,
+   "time": "14:18:24",
+   "sec": 51504,
+   "sender": "m:458935bf01",
+   "text": "موجود هليخون بيبي ولبس اولاد صيفي وشتوي نمره ٤-٥ ولبس ستاتي صيفي وشتوي 38-40\nالاستلام بعراد عند البريد .",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB649D7CAA989245459A0B0DF7C863C",
+   "group": 3,
+   "time": "14:18:24",
+   "sec": 51504,
+   "sender": "m:458935bf01",
+   "text": "موجود هليخون بيبي ولبس اولاد صيفي وشتوي نمره ٤-٥ ولبس ستاتي صيفي وشتوي 38-40\nالاستلام بعراد عند البريد .",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCC44F6FB18E9AA79941334BF220061",
+   "group": 6,
+   "time": "14:18:24",
+   "sec": 51504,
+   "sender": "m:458935bf01",
+   "text": "موجود هليخون بيبي ولبس اولاد صيفي وشتوي نمره ٤-٥ ولبس ستاتي صيفي وشتوي 38-40\nالاستلام بعراد عند البريد .",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF0D4CA838CE16857F712AD989A4605",
+   "group": 1,
+   "time": "14:18:25",
+   "sec": 51505,
+   "sender": "m:458935bf01",
+   "text": "موجود هليخون بيبي ولبس اولاد صيفي وشتوي نمره ٤-٥ ولبس ستاتي صيفي وشتوي 38-40\nالاستلام بعراد عند البريد .",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDC8335E6361DE28A31D7AC25B8310E",
+   "group": 2,
+   "time": "14:18:26",
+   "sec": 51506,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1f4a9dc1352c39da"
+   ]
+  },
+  {
+   "id": "AC1B381733D91257AA5EB8F928235D0D",
+   "group": 4,
+   "time": "14:18:26",
+   "sec": 51506,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1f4a9dc1352c39da"
+   ]
+  },
+  {
+   "id": "AC08FE99FE71629CF6B8E885A50ED2E8",
+   "group": 3,
+   "time": "14:18:27",
+   "sec": 51507,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1f4a9dc1352c39da"
+   ]
+  },
+  {
+   "id": "ACF1BF4D5A1A4776F6B85CF65432DBFC",
+   "group": 6,
+   "time": "14:18:27",
+   "sec": 51507,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1f4a9dc1352c39da"
+   ]
+  },
+  {
+   "id": "AC74802CEB90E92EC27DA847051B83B6",
+   "group": 1,
+   "time": "14:18:28",
+   "sec": 51508,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1f4a9dc1352c39da"
+   ]
+  },
+  {
+   "id": "ACCE8904A553FAF0D7D659B5495F79E2",
+   "group": 5,
+   "time": "14:18:34",
+   "sec": 51514,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "9dd73e24ee58a397eaabce3060077b212173ea4f40ff18c634c80cb11f8b0f8c",
+     "md5": "d02b03388de3ede09186797bcdc30294",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB6EE259424FD6A98EC17CDE01969BB",
+   "group": 5,
+   "time": "14:18:37",
+   "sec": 51517,
+   "sender": "m:458935bf01",
+   "text": "موجود هليخون بيبي ولبس اولاد صيفي وشتوي نمره ٤-٥ ولبس ستاتي صيفي وشتوي 38-40\nالاستلام بعراد عند البريد .",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8E7E6260573F521581C02C66292A58",
+   "group": 5,
+   "time": "14:18:38",
+   "sec": 51518,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1f4a9dc1352c39da"
+   ]
+  },
+  {
+   "id": "3AA080E343AFDCF698E5",
+   "group": 7,
+   "time": "14:56:18",
+   "sec": 53778,
+   "sender": "m:61077419e0",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC169AEF7DBF921A5CD09CBB8CA72B5B",
+   "group": 5,
+   "time": "15:08:17",
+   "sec": 54497,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC62CE354D11C45FEAA17CA281CC796",
+   "group": 1,
+   "time": "15:08:21",
+   "sec": 54501,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDE2CDD3507502DCE47E729FC976BC1",
+   "group": 6,
+   "time": "15:08:30",
+   "sec": 54510,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5BEB2E506E1919E90961E44BE24C4C",
+   "group": 2,
+   "time": "15:08:38",
+   "sec": 54518,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3BAEEB8CDEDBC67DE76C17E2CE03AF",
+   "group": 3,
+   "time": "15:08:47",
+   "sec": 54527,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -844,6 +1156,16 @@
    "count": 1,
    "whoHashes": [
     "3dc602a8568b4330"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-04T12:19:01.862Z",
+   "time": "14:19:01",
+   "count": 1,
+   "whoHashes": [
+    "ba436ebc0ea1eaa1"
    ]
   }
  ]
