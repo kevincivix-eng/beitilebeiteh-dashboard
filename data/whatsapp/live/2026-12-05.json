@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-05",
+ "source": "wa-live",
+ "tz": "Asia/Jerusalem",
+ "messages": [
+  {
+   "id": "3A2102E47E4F42517CC9",
+   "group": 1,
+   "time": "08:14:20",
+   "sec": 29660,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "afd4303085e5726fa6c224a464d298d5b5e634742f292ecbfc970866b75a3516",
+     "md5": "27018424eb220484a88a389624e00b53",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A14B895A235F8E6CD29",
+   "group": 4,
+   "time": "08:14:20",
+   "sec": 29660,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "afd4303085e5726fa6c224a464d298d5b5e634742f292ecbfc970866b75a3516",
+     "md5": "27018424eb220484a88a389624e00b53",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A94C909129FC8606618",
+   "group": 1,
+   "time": "08:14:21",
+   "sec": 29661,
+   "sender": "m:89ecf743f6",
+   "text": "فساطين مع تواب عجنه حنه نمر 48وفي نمرهS",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AAAA27F1B3A5F11E868",
+   "group": 6,
+   "time": "08:14:21",
+   "sec": 29661,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "afd4303085e5726fa6c224a464d298d5b5e634742f292ecbfc970866b75a3516",
+     "md5": "27018424eb220484a88a389624e00b53",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A619ADBABA074526174",
+   "group": 3,
+   "time": "08:14:22",
+   "sec": 29662,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "afd4303085e5726fa6c224a464d298d5b5e634742f292ecbfc970866b75a3516",
+     "md5": "27018424eb220484a88a389624e00b53",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE37F3D3704C22C14EE",
+   "group": 4,
+   "time": "08:14:22",
+   "sec": 29662,
+   "sender": "m:89ecf743f6",
+   "text": "فساطين مع تواب عجنه حنه نمر 48وفي نمرهS",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ADC42CBFB4970E5A3C3",
+   "group": 6,
+   "time": "08:14:22",
+   "sec": 29662,
+   "sender": "m:89ecf743f6",
+   "text": "فساطين مع تواب عجنه حنه نمر 48وفي نمرهS",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A47817A7C29386EA701",
+   "group": 1,
+   "time": "08:14:23",
+   "sec": 29663,
+   "sender": "m:89ecf743f6",
+   "text": "وفي بنمرتهن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFF4D9683182934DEAE",
+   "group": 3,
+   "time": "08:14:23",
+   "sec": 29663,
+   "sender": "m:89ecf743f6",
+   "text": "فساطين مع تواب عجنه حنه نمر 48وفي نمرهS",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE0E92C24B57A40B644",
+   "group": 4,
+   "time": "08:14:23",
+   "sec": 29663,
+   "sender": "m:89ecf743f6",
+   "text": "وفي بنمرتهن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A05A2EEF2279CCE47DB",
+   "group": 3,
+   "time": "08:14:24",
+   "sec": 29664,
+   "sender": "m:89ecf743f6",
+   "text": "وفي بنمرتهن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0EF069C9501E09EF01",
+   "group": 6,
+   "time": "08:14:24",
+   "sec": 29664,
+   "sender": "m:89ecf743f6",
+   "text": "وفي بنمرتهن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  }
+ ],
+ "events": []
+}
