@@ -613,6 +613,328 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "AC17CED1904C51B5A1D9B0A98A1B05F2",
+   "group": 1,
+   "time": "10:16:06",
+   "sec": 36966,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم ورحمة الله وبركاته \nعندي سيميلاك رقم 1 \nعلبه مسكرة جديده ما فتحتها \nاستلام من اللقية \n[טלפון]",
+   "media": [
+    {
+     "sha256": "7b2b15e48a7a761a4af83dae8a137cb51991849766e73592003890ad37cf059a",
+     "md5": "a25f45220a750d1e01d47047b369db94",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fa0fe5602d820dc9"
+   ]
+  },
+  {
+   "id": "AC16EE8397BE9965C943124957A8BD07",
+   "group": 4,
+   "time": "10:16:07",
+   "sec": 36967,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم ورحمة الله وبركاته \nعندي سيميلاك رقم 1 \nعلبه مسكرة جديده ما فتحتها \nاستلام من اللقية \n[טלפון]",
+   "media": [
+    {
+     "sha256": "7b2b15e48a7a761a4af83dae8a137cb51991849766e73592003890ad37cf059a",
+     "md5": "a25f45220a750d1e01d47047b369db94",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fa0fe5602d820dc9"
+   ]
+  },
+  {
+   "id": "ACC8C35100C6F9CC9080E66FC5D7D714",
+   "group": 6,
+   "time": "10:16:10",
+   "sec": 36970,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم ورحمة الله وبركاته \nعندي سيميلاك رقم 1 \nعلبه مسكرة جديده ما فتحتها \nاستلام من اللقية \n[טלפון]",
+   "media": [
+    {
+     "sha256": "7b2b15e48a7a761a4af83dae8a137cb51991849766e73592003890ad37cf059a",
+     "md5": "a25f45220a750d1e01d47047b369db94",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fa0fe5602d820dc9"
+   ]
+  },
+  {
+   "id": "ACCCBF9E7DC9BF2842FF6958EDB95DEF",
+   "group": 3,
+   "time": "10:16:14",
+   "sec": 36974,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم ورحمة الله وبركاته \nعندي سيميلاك رقم 1 \nعلبه مسكرة جديده ما فتحتها \nاستلام من اللقية \n[טלפון]",
+   "media": [
+    {
+     "sha256": "7b2b15e48a7a761a4af83dae8a137cb51991849766e73592003890ad37cf059a",
+     "md5": "a25f45220a750d1e01d47047b369db94",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fa0fe5602d820dc9"
+   ]
+  },
+  {
+   "id": "ACD59A81E7747BB9B5124AC7A7B5A926",
+   "group": 3,
+   "time": "10:29:46",
+   "sec": 37786,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم عندي العرباية هذي اذا في حد بحاجتها كويسة وكم غيار شتوي لجيل سنة ونص",
+   "media": [
+    {
+     "sha256": "a479b13f35e07c9827a5b9ff64a1fa584d2270e85255a2ca610c6f4d64d8ad8a",
+     "md5": "16c4bd97c240a483322ef027af5f93ef",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC4D8F74DB470E45F00E75571FD10C48",
+   "group": 4,
+   "time": "10:29:46",
+   "sec": 37786,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم عندي العرباية هذي اذا في حد بحاجتها كويسة وكم غيار شتوي لجيل سنة ونص",
+   "media": [
+    {
+     "sha256": "a479b13f35e07c9827a5b9ff64a1fa584d2270e85255a2ca610c6f4d64d8ad8a",
+     "md5": "16c4bd97c240a483322ef027af5f93ef",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC103C3FE7D6C3DE641898C26015A31C",
+   "group": 6,
+   "time": "10:29:46",
+   "sec": 37786,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم عندي العرباية هذي اذا في حد بحاجتها كويسة وكم غيار شتوي لجيل سنة ونص",
+   "media": [
+    {
+     "sha256": "a479b13f35e07c9827a5b9ff64a1fa584d2270e85255a2ca610c6f4d64d8ad8a",
+     "md5": "16c4bd97c240a483322ef027af5f93ef",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC06466163BBDBC1B7E716EB6C5DD916",
+   "group": 1,
+   "time": "10:29:53",
+   "sec": 37793,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم عندي العرباية هذي اذا في حد بحاجتها كويسة وكم غيار شتوي لجيل سنة ونص",
+   "media": [
+    {
+     "sha256": "a479b13f35e07c9827a5b9ff64a1fa584d2270e85255a2ca610c6f4d64d8ad8a",
+     "md5": "16c4bd97c240a483322ef027af5f93ef",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1AE6331026C6D8C15736F647F07171",
+   "group": 6,
+   "time": "10:29:53",
+   "sec": 37793,
+   "sender": "m:458935bf01",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC69DCCFB4A347D094FA6C69463CCE0F",
+   "group": 1,
+   "time": "10:29:54",
+   "sec": 37794,
+   "sender": "m:458935bf01",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA771C50CF5F94CDF7F95C71A96AA85",
+   "group": 3,
+   "time": "10:29:54",
+   "sec": 37794,
+   "sender": "m:458935bf01",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC929D711C75B4E1799F2C1A856EC77B",
+   "group": 4,
+   "time": "10:29:54",
+   "sec": 37794,
+   "sender": "m:458935bf01",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC0A1DF023012D44CD6A12F77A102F37",
+   "group": 1,
+   "time": "10:29:55",
+   "sec": 37795,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a7802c35708e3b80"
+   ]
+  },
+  {
+   "id": "ACD72F1C674BC3C3EBF8A1E6A2CB17B9",
+   "group": 3,
+   "time": "10:29:55",
+   "sec": 37795,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a7802c35708e3b80"
+   ]
+  },
+  {
+   "id": "AC662992AB0A1CE1F6148499D9099F5C",
+   "group": 4,
+   "time": "10:29:55",
+   "sec": 37795,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a7802c35708e3b80"
+   ]
+  },
+  {
+   "id": "ACABB84820A88357FEA2209E31B5F126",
+   "group": 6,
+   "time": "10:29:55",
+   "sec": 37795,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a7802c35708e3b80"
+   ]
+  },
+  {
+   "id": "AC194A06D2C86E922963F6955202D9DD",
+   "group": 5,
+   "time": "10:30:54",
+   "sec": 37854,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم عندي العرباية هذي اذا في حد بحاجتها كويسة وكم غيار شتوي لجيل سنة ونص",
+   "media": [
+    {
+     "sha256": "a479b13f35e07c9827a5b9ff64a1fa584d2270e85255a2ca610c6f4d64d8ad8a",
+     "md5": "16c4bd97c240a483322ef027af5f93ef",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD78A44A6D6629340642E763C7DA881",
+   "group": 2,
+   "time": "10:30:58",
+   "sec": 37858,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم عندي العرباية هذي اذا في حد بحاجتها كويسة وكم غيار شتوي لجيل سنة ونص",
+   "media": [
+    {
+     "sha256": "a479b13f35e07c9827a5b9ff64a1fa584d2270e85255a2ca610c6f4d64d8ad8a",
+     "md5": "16c4bd97c240a483322ef027af5f93ef",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7AC0E2D0916727C175558440F7FBC4",
+   "group": 5,
+   "time": "10:30:58",
+   "sec": 37858,
+   "sender": "m:458935bf01",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2229491B6A81966785F75D249DD770",
+   "group": 2,
+   "time": "10:30:59",
+   "sec": 37859,
+   "sender": "m:458935bf01",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCC1B05E289A4B6C924D4D9A1A7AABA",
+   "group": 2,
+   "time": "10:30:59",
+   "sec": 37859,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a7802c35708e3b80"
+   ]
+  },
+  {
+   "id": "AC043D4E0902A25689C4E4FC34B6643D",
+   "group": 5,
+   "time": "10:30:59",
+   "sec": 37859,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a7802c35708e3b80"
+   ]
   }
  ],
  "events": [
@@ -624,6 +946,26 @@
    "count": 1,
    "whoHashes": [
     "7bc8443b022d6f0f"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-05T08:30:16.727Z",
+   "time": "10:30:16",
+   "count": 1,
+   "whoHashes": [
+    "e14a5423ea42da80"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-05T08:31:23.341Z",
+   "time": "10:31:23",
+   "count": 1,
+   "whoHashes": [
+    "79c6776fe5b71b2f"
    ]
   }
  ]
