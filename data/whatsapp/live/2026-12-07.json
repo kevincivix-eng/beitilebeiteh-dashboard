@@ -2,7 +2,98 @@
  "date": "2026-12-07",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "3A3BB5C1EE54872AF0BA",
+   "group": 5,
+   "time": "10:07:19",
+   "sec": 36439,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "7106e1f650910ff792e1098593df91fd90d22f8987addebbf736730d4f616032",
+     "md5": "d791648225701a99d1d0e2cac3b097f6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7BCFE859673ACE4E27",
+   "group": 2,
+   "time": "10:07:20",
+   "sec": 36440,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "7106e1f650910ff792e1098593df91fd90d22f8987addebbf736730d4f616032",
+     "md5": "d791648225701a99d1d0e2cac3b097f6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA491647C34035C12D1",
+   "group": 1,
+   "time": "10:07:21",
+   "sec": 36441,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "7106e1f650910ff792e1098593df91fd90d22f8987addebbf736730d4f616032",
+     "md5": "d791648225701a99d1d0e2cac3b097f6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A4309D91DACC43F63E8",
+   "group": 5,
+   "time": "10:07:22",
+   "sec": 36442,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nموجود عندي اواعي نسوان شتويه بتلبس 38_40 من بناطيل وبلايز \nوفي كمان فساتين \nوضعها ممتاز جدا ونظيفة \nالموقع رهط\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "bf7df2b1675bf8fd"
+   ]
+  },
+  {
+   "id": "3AF161508E378B888F65",
+   "group": 1,
+   "time": "10:07:23",
+   "sec": 36443,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nموجود عندي اواعي نسوان شتويه بتلبس 38_40 من بناطيل وبلايز \nوفي كمان فساتين \nوضعها ممتاز جدا ونظيفة \nالموقع رهط\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "bf7df2b1675bf8fd"
+   ]
+  },
+  {
+   "id": "3AD3A80EB8DDD5433AA8",
+   "group": 2,
+   "time": "10:07:23",
+   "sec": 36443,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nموجود عندي اواعي نسوان شتويه بتلبس 38_40 من بناطيل وبلايز \nوفي كمان فساتين \nوضعها ممتاز جدا ونظيفة \nالموقع رهط\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "bf7df2b1675bf8fd"
+   ]
+  }
+ ],
  "events": [
   {
    "type": "left",
@@ -22,6 +113,16 @@
    "count": 1,
    "whoHashes": [
     "7eb7f9759ac51614"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-07T08:22:04.691Z",
+   "time": "10:22:04",
+   "count": 1,
+   "whoHashes": [
+    "57b4c0c870d403a6"
    ]
   }
  ]
