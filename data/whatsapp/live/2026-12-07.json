@@ -2722,6 +2722,26 @@
    "whoHashes": [
     "1eba63a09462c447"
    ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-07T20:15:46.961Z",
+   "time": "22:15:46",
+   "count": 1,
+   "whoHashes": [
+    "b7d022ee4d0537ee"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-07T20:15:57.166Z",
+   "time": "22:15:57",
+   "count": 1,
+   "whoHashes": [
+    "b7d022ee4d0537ee"
+   ]
   }
  ]
 }
