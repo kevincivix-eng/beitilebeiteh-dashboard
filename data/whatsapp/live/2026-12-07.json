@@ -722,6 +722,366 @@
    ],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A1A28A7507C8D790957",
+   "group": 1,
+   "time": "13:17:40",
+   "sec": 47860,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "09c555aeae7306e7a273f0d1505cd8cd76e7ae3ea9beb423ceb9c1719bc25c56",
+     "md5": "402e1550d373828d93b76d6ef700dd1f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A037F9C003C42237CCD",
+   "group": 1,
+   "time": "13:17:41",
+   "sec": 47861,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "f3247acaaef7662d662cec04fcaceebb4c8edd04f21d2ab4bb5e985f9ca5d49f",
+     "md5": "fa1902320deeb0d9a1d4ff8ecc35ba62",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACC3DDFACE2E83BD797",
+   "group": 1,
+   "time": "13:17:41",
+   "sec": 47861,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1362b64ec392feb6b74b49c8d3bcda0df28e88ddceb34b1cd5f99d36894f1be0",
+     "md5": "22089236ecc04db01f3dec6ee45ff4ab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A36CAFC4059BB7E731D",
+   "group": 1,
+   "time": "13:17:43",
+   "sec": 47863,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "21cfea5e8ca1b2398c5f13d317404ed404e0a6a9f1fc034f4bece9edb9c58d87",
+     "md5": "aa0f2b792c106c264353de006fdeccb6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A9AADA941305BE90106",
+   "group": 1,
+   "time": "13:17:43",
+   "sec": 47863,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c2f4c861a42fa09a6f606bc1eef193ca91d9f4d9895b0297f3f0f0871de50c43",
+     "md5": "a9db3216771f9461fa4222443a0f92f8",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF101D57BCEBBC2E57C",
+   "group": 1,
+   "time": "13:17:44",
+   "sec": 47864,
+   "sender": "m:89ecf743f6",
+   "text": "حفات وفرشات",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0A511FDE8271ECD982",
+   "group": 1,
+   "time": "13:17:44",
+   "sec": 47864,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "46f3a4b3ecff082d"
+   ]
+  },
+  {
+   "id": "3AA7EC944F578EA5055D",
+   "group": 1,
+   "time": "13:17:45",
+   "sec": 47865,
+   "sender": "m:89ecf743f6",
+   "text": "كسيفه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AAFAD51ABF90E9173EA",
+   "group": 3,
+   "time": "13:17:55",
+   "sec": 47875,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "09c555aeae7306e7a273f0d1505cd8cd76e7ae3ea9beb423ceb9c1719bc25c56",
+     "md5": "402e1550d373828d93b76d6ef700dd1f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC9A48EB85FEB5FB403",
+   "group": 3,
+   "time": "13:17:56",
+   "sec": 47876,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "f3247acaaef7662d662cec04fcaceebb4c8edd04f21d2ab4bb5e985f9ca5d49f",
+     "md5": "fa1902320deeb0d9a1d4ff8ecc35ba62",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACF6CAA830D80E4B4A4",
+   "group": 3,
+   "time": "13:17:59",
+   "sec": 47879,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1362b64ec392feb6b74b49c8d3bcda0df28e88ddceb34b1cd5f99d36894f1be0",
+     "md5": "22089236ecc04db01f3dec6ee45ff4ab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8303F0243EA66DE89E",
+   "group": 3,
+   "time": "13:17:59",
+   "sec": 47879,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "21cfea5e8ca1b2398c5f13d317404ed404e0a6a9f1fc034f4bece9edb9c58d87",
+     "md5": "aa0f2b792c106c264353de006fdeccb6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE3182997B4430658EF",
+   "group": 3,
+   "time": "13:18:00",
+   "sec": 47880,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c2f4c861a42fa09a6f606bc1eef193ca91d9f4d9895b0297f3f0f0871de50c43",
+     "md5": "a9db3216771f9461fa4222443a0f92f8",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3529155764A5CD6000",
+   "group": 3,
+   "time": "13:18:00",
+   "sec": 47880,
+   "sender": "m:89ecf743f6",
+   "text": "حفات وفرشات",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE3F456DDFA1450DB70",
+   "group": 3,
+   "time": "13:18:01",
+   "sec": 47881,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "46f3a4b3ecff082d"
+   ]
+  },
+  {
+   "id": "3AE1D3AD919125C9573A",
+   "group": 3,
+   "time": "13:18:01",
+   "sec": 47881,
+   "sender": "m:89ecf743f6",
+   "text": "كسيفه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFE92C3EFF039C33D21",
+   "group": 6,
+   "time": "13:18:19",
+   "sec": 47899,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "09c555aeae7306e7a273f0d1505cd8cd76e7ae3ea9beb423ceb9c1719bc25c56",
+     "md5": "402e1550d373828d93b76d6ef700dd1f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0FCA970FF5E048BF85",
+   "group": 6,
+   "time": "13:18:20",
+   "sec": 47900,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "f3247acaaef7662d662cec04fcaceebb4c8edd04f21d2ab4bb5e985f9ca5d49f",
+     "md5": "fa1902320deeb0d9a1d4ff8ecc35ba62",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE5B6F68E28AAE7023E",
+   "group": 6,
+   "time": "13:18:20",
+   "sec": 47900,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1362b64ec392feb6b74b49c8d3bcda0df28e88ddceb34b1cd5f99d36894f1be0",
+     "md5": "22089236ecc04db01f3dec6ee45ff4ab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ADCD503119FE21DA3BA",
+   "group": 6,
+   "time": "13:18:21",
+   "sec": 47901,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "21cfea5e8ca1b2398c5f13d317404ed404e0a6a9f1fc034f4bece9edb9c58d87",
+     "md5": "aa0f2b792c106c264353de006fdeccb6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A2B73C762E1DEA603BF",
+   "group": 6,
+   "time": "13:18:22",
+   "sec": 47902,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c2f4c861a42fa09a6f606bc1eef193ca91d9f4d9895b0297f3f0f0871de50c43",
+     "md5": "a9db3216771f9461fa4222443a0f92f8",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6C8A2ABE5F42786886",
+   "group": 6,
+   "time": "13:18:23",
+   "sec": 47903,
+   "sender": "m:89ecf743f6",
+   "text": "حفات وفرشات",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A45088A818BD25FEF5A",
+   "group": 6,
+   "time": "13:18:24",
+   "sec": 47904,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "46f3a4b3ecff082d"
+   ]
+  },
+  {
+   "id": "3AA857388A199CB25C9D",
+   "group": 6,
+   "time": "13:18:24",
+   "sec": 47904,
+   "sender": "m:89ecf743f6",
+   "text": "كسيفه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -865,6 +1225,16 @@
    "count": 1,
    "whoHashes": [
     "b78b12f1e3695363"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-07T11:18:47.897Z",
+   "time": "13:18:47",
+   "count": 1,
+   "whoHashes": [
+    "376b66247b69feed"
    ]
   }
  ]
