@@ -1236,6 +1236,16 @@
    "whoHashes": [
     "376b66247b69feed"
    ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-07T13:01:46.546Z",
+   "time": "15:01:46",
+   "count": 1,
+   "whoHashes": [
+    "2e0efa24fa655f43"
+   ]
   }
  ]
 }
