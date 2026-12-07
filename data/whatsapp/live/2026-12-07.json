@@ -1082,6 +1082,252 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "AC6CADECBB9360405F3246FEDFD9D18A",
+   "group": 1,
+   "time": "15:44:07",
+   "sec": 56647,
+   "sender": "m:458935bf01",
+   "text": "عندي هذا التلفزيون شغال بدون نت بدون شالات",
+   "media": [
+    {
+     "sha256": "94a9242e918eb9fdc2a9f41ce92424bbf74842827a2327273a4969b7561fdcbf",
+     "md5": "17303d8a24c3d64592647958bd40aa15",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2668806778A7B40B90D6651B1A0C08",
+   "group": 6,
+   "time": "15:44:07",
+   "sec": 56647,
+   "sender": "m:458935bf01",
+   "text": "عندي هذا التلفزيون شغال بدون نت بدون شالات",
+   "media": [
+    {
+     "sha256": "94a9242e918eb9fdc2a9f41ce92424bbf74842827a2327273a4969b7561fdcbf",
+     "md5": "17303d8a24c3d64592647958bd40aa15",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB3E1172BE95AAFC7EDBCB14FCB425D",
+   "group": 2,
+   "time": "15:44:11",
+   "sec": 56651,
+   "sender": "m:458935bf01",
+   "text": "عندي هذا التلفزيون شغال بدون نت بدون شالات",
+   "media": [
+    {
+     "sha256": "94a9242e918eb9fdc2a9f41ce92424bbf74842827a2327273a4969b7561fdcbf",
+     "md5": "17303d8a24c3d64592647958bd40aa15",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC69AB4F17FE23911AA40B54AEFEF317",
+   "group": 4,
+   "time": "15:44:14",
+   "sec": 56654,
+   "sender": "m:458935bf01",
+   "text": "عندي هذا التلفزيون شغال بدون نت بدون شالات",
+   "media": [
+    {
+     "sha256": "94a9242e918eb9fdc2a9f41ce92424bbf74842827a2327273a4969b7561fdcbf",
+     "md5": "17303d8a24c3d64592647958bd40aa15",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC231331DF1F39953DEB70EDF113BE65",
+   "group": 3,
+   "time": "15:44:21",
+   "sec": 56661,
+   "sender": "m:458935bf01",
+   "text": "عندي هذا التلفزيون شغال بدون نت بدون شالات",
+   "media": [
+    {
+     "sha256": "94a9242e918eb9fdc2a9f41ce92424bbf74842827a2327273a4969b7561fdcbf",
+     "md5": "17303d8a24c3d64592647958bd40aa15",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCAC7C96EB958B38926EF2CB9C21B60",
+   "group": 1,
+   "time": "15:44:22",
+   "sec": 56662,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] تل سبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "3e63a9e35e9cec76"
+   ]
+  },
+  {
+   "id": "AC86C3FD4637D0AE79191BBE98DFCB2F",
+   "group": 6,
+   "time": "15:44:22",
+   "sec": 56662,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] تل سبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "3e63a9e35e9cec76"
+   ]
+  },
+  {
+   "id": "ACCE012D8A2870B9C07E8B7A7F8ECBD4",
+   "group": 2,
+   "time": "15:44:23",
+   "sec": 56663,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] تل سبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "3e63a9e35e9cec76"
+   ]
+  },
+  {
+   "id": "AC2C819ECA264783F7354485F8D1501F",
+   "group": 3,
+   "time": "15:44:23",
+   "sec": 56663,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] تل سبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "3e63a9e35e9cec76"
+   ]
+  },
+  {
+   "id": "ACF1B76DFB4B1280B75AA97B26AFFA63",
+   "group": 4,
+   "time": "15:44:23",
+   "sec": 56663,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] تل سبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "3e63a9e35e9cec76"
+   ]
+  },
+  {
+   "id": "AC6B350CFBDAE50629A4F0159F0CD164",
+   "group": 5,
+   "time": "15:44:30",
+   "sec": 56670,
+   "sender": "m:458935bf01",
+   "text": "عندي هذا التلفزيون شغال بدون نت بدون شالات",
+   "media": [
+    {
+     "sha256": "94a9242e918eb9fdc2a9f41ce92424bbf74842827a2327273a4969b7561fdcbf",
+     "md5": "17303d8a24c3d64592647958bd40aa15",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3F0DA95BADBA930418816EA71E2031",
+   "group": 5,
+   "time": "15:44:31",
+   "sec": 56671,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] تل سبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "3e63a9e35e9cec76"
+   ]
+  },
+  {
+   "id": "ACFADFBFA8F0589B733D3F03DC2DCD61",
+   "group": 5,
+   "time": "16:03:58",
+   "sec": 57838,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE1C1B330051517B6B80AFE003DA57F",
+   "group": 1,
+   "time": "16:04:00",
+   "sec": 57840,
+   "sender": "m:458935bf01",
+   "text": "انججز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3AF9CFE4C4A748E935CF5EF8979B1C",
+   "group": 6,
+   "time": "16:04:17",
+   "sec": 57857,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAFE9F0ED28E92EEE4871F100DFAD6C",
+   "group": 2,
+   "time": "16:04:19",
+   "sec": 57859,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC47B460DC1FAB44C39AEA12A9853873",
+   "group": 3,
+   "time": "16:04:47",
+   "sec": 57887,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2BC074D4DBE1B26A0D94AA3BACF349",
+   "group": 4,
+   "time": "16:04:47",
+   "sec": 57887,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1246,6 +1492,48 @@
    "whoHashes": [
     "2e0efa24fa655f43"
    ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-07T14:03:59.000Z",
+   "time": "16:03:59",
+   "targetId": "ACCAC7C96EB958B38926EF2CB9C21B60"
+  },
+  {
+   "type": "message-deleted",
+   "group": 5,
+   "at": "2026-12-07T14:03:59.000Z",
+   "time": "16:03:59",
+   "targetId": "AC3F0DA95BADBA930418816EA71E2031"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-07T14:04:16.000Z",
+   "time": "16:04:16",
+   "targetId": "AC86C3FD4637D0AE79191BBE98DFCB2F"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-07T14:04:16.000Z",
+   "time": "16:04:16",
+   "targetId": "ACCE012D8A2870B9C07E8B7A7F8ECBD4"
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-07T14:04:43.000Z",
+   "time": "16:04:43",
+   "targetId": "AC2C819ECA264783F7354485F8D1501F"
+  },
+  {
+   "type": "message-deleted",
+   "group": 4,
+   "at": "2026-12-07T14:04:44.000Z",
+   "time": "16:04:44",
+   "targetId": "ACF1B76DFB4B1280B75AA97B26AFFA63"
   }
  ]
 }
