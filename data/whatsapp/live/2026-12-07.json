@@ -1328,6 +1328,430 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "AC1A9428045F2B2ABAB6DD153D8B5205",
+   "group": 1,
+   "time": "16:50:11",
+   "sec": 60611,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1c8d567ae2a0fdf8f88c1242f0348402aed981a104d6f1deeb480b11cffb8131",
+     "md5": "78fc8dd981bddafb794f92ad44cf8076",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDA337C8B89E1600A4AE480BA533F9A",
+   "group": 3,
+   "time": "16:50:12",
+   "sec": 60612,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1c8d567ae2a0fdf8f88c1242f0348402aed981a104d6f1deeb480b11cffb8131",
+     "md5": "78fc8dd981bddafb794f92ad44cf8076",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA35C0E52D77D036DBF285907ADEE76",
+   "group": 4,
+   "time": "16:50:12",
+   "sec": 60612,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1c8d567ae2a0fdf8f88c1242f0348402aed981a104d6f1deeb480b11cffb8131",
+     "md5": "78fc8dd981bddafb794f92ad44cf8076",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC813F855D205BCC6F1FAEAA18C6F743",
+   "group": 1,
+   "time": "16:50:29",
+   "sec": 60629,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم \nموجود عندي لبس بنات نمرة 5/6/8 \nتل السبع \n[טלפון] \nبدون اتصالات بس رسايل واتساب",
+   "media": [
+    {
+     "sha256": "86306ae2d28231ebc983982eb8d44f6a57d7a1461e03e83dbc9c38e76fd0b37b",
+     "md5": "66f121ae5a1e1d8c3cf01652bbf4d496",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b9853de2f2386248"
+   ]
+  },
+  {
+   "id": "AC0AEDAB85BFE27EEC1FD825BD824CED",
+   "group": 6,
+   "time": "16:50:29",
+   "sec": 60629,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1c8d567ae2a0fdf8f88c1242f0348402aed981a104d6f1deeb480b11cffb8131",
+     "md5": "78fc8dd981bddafb794f92ad44cf8076",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1E08F1C7EE0098574BAD9E12B5F04C",
+   "group": 2,
+   "time": "16:50:32",
+   "sec": 60632,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1c8d567ae2a0fdf8f88c1242f0348402aed981a104d6f1deeb480b11cffb8131",
+     "md5": "78fc8dd981bddafb794f92ad44cf8076",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC253A42D1C52E243400E9EC7BEB8DE4",
+   "group": 3,
+   "time": "16:50:32",
+   "sec": 60632,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم \nموجود عندي لبس بنات نمرة 5/6/8 \nتل السبع \n[טלפון] \nبدون اتصالات بس رسايل واتساب",
+   "media": [
+    {
+     "sha256": "86306ae2d28231ebc983982eb8d44f6a57d7a1461e03e83dbc9c38e76fd0b37b",
+     "md5": "66f121ae5a1e1d8c3cf01652bbf4d496",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b9853de2f2386248"
+   ]
+  },
+  {
+   "id": "AC5BD6278D48FA5493D0D11A74BAAD16",
+   "group": 4,
+   "time": "16:50:32",
+   "sec": 60632,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم \nموجود عندي لبس بنات نمرة 5/6/8 \nتل السبع \n[טלפון] \nبدون اتصالات بس رسايل واتساب",
+   "media": [
+    {
+     "sha256": "86306ae2d28231ebc983982eb8d44f6a57d7a1461e03e83dbc9c38e76fd0b37b",
+     "md5": "66f121ae5a1e1d8c3cf01652bbf4d496",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b9853de2f2386248"
+   ]
+  },
+  {
+   "id": "AC1E2A197FD8873FA14F6A6FD7B8E20C",
+   "group": 6,
+   "time": "16:50:33",
+   "sec": 60633,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم \nموجود عندي لبس بنات نمرة 5/6/8 \nتل السبع \n[טלפון] \nبدون اتصالات بس رسايل واتساب",
+   "media": [
+    {
+     "sha256": "86306ae2d28231ebc983982eb8d44f6a57d7a1461e03e83dbc9c38e76fd0b37b",
+     "md5": "66f121ae5a1e1d8c3cf01652bbf4d496",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b9853de2f2386248"
+   ]
+  },
+  {
+   "id": "AC32B7A4A2D1D8615457FD0C5FE19D63",
+   "group": 2,
+   "time": "16:50:34",
+   "sec": 60634,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم \nموجود عندي لبس بنات نمرة 5/6/8 \nتل السبع \n[טלפון] \nبدون اتصالات بس رسايل واتساب",
+   "media": [
+    {
+     "sha256": "86306ae2d28231ebc983982eb8d44f6a57d7a1461e03e83dbc9c38e76fd0b37b",
+     "md5": "66f121ae5a1e1d8c3cf01652bbf4d496",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b9853de2f2386248"
+   ]
+  },
+  {
+   "id": "AC4AABAAC1EC1BCAA9E31A9490DCE19D",
+   "group": 5,
+   "time": "16:50:50",
+   "sec": 60650,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1c8d567ae2a0fdf8f88c1242f0348402aed981a104d6f1deeb480b11cffb8131",
+     "md5": "78fc8dd981bddafb794f92ad44cf8076",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE1E0C5536D06B1201973CB3DE202CF",
+   "group": 5,
+   "time": "16:50:51",
+   "sec": 60651,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم \nموجود عندي لبس بنات نمرة 5/6/8 \nتل السبع \n[טלפון] \nبدون اتصالات بس رسايل واتساب",
+   "media": [
+    {
+     "sha256": "86306ae2d28231ebc983982eb8d44f6a57d7a1461e03e83dbc9c38e76fd0b37b",
+     "md5": "66f121ae5a1e1d8c3cf01652bbf4d496",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b9853de2f2386248"
+   ]
+  },
+  {
+   "id": "3A7C64A1521099AFBA68",
+   "group": 6,
+   "time": "17:05:40",
+   "sec": 61540,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1a33bcd8aee3e413"
+   ]
+  },
+  {
+   "id": "3A895768513F26D81F32",
+   "group": 4,
+   "time": "17:05:41",
+   "sec": 61541,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1a33bcd8aee3e413"
+   ]
+  },
+  {
+   "id": "3AA9A1D3EB2EF5D177EE",
+   "group": 3,
+   "time": "17:05:44",
+   "sec": 61544,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1a33bcd8aee3e413"
+   ]
+  },
+  {
+   "id": "3A8FD4C3DDC713D5B747",
+   "group": 6,
+   "time": "17:05:44",
+   "sec": 61544,
+   "sender": "m:89ecf743f6",
+   "text": "موجود فاللقيه \nاللي معنيه تجي تأخذ بدون حجز لأنهن بيحجزون وما بيجن يأخذن و رام بيكون في حد ثاني محتاجه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE758EF9717A65CA808",
+   "group": 3,
+   "time": "17:05:45",
+   "sec": 61545,
+   "sender": "m:89ecf743f6",
+   "text": "موجود فاللقيه \nاللي معنيه تجي تأخذ بدون حجز لأنهن بيحجزون وما بيجن يأخذن و رام بيكون في حد ثاني محتاجه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8D29E7C6366C23E28C",
+   "group": 4,
+   "time": "17:05:45",
+   "sec": 61545,
+   "sender": "m:89ecf743f6",
+   "text": "موجود فاللقيه \nاللي معنيه تجي تأخذ بدون حجز لأنهن بيحجزون وما بيجن يأخذن و رام بيكون في حد ثاني محتاجه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ADDA8F6CAA116751FDD",
+   "group": 6,
+   "time": "17:05:45",
+   "sec": 61545,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "daef298be5146f55655117631c5974abaa62f0ed2b1babc1af11c0a94c37fca6",
+     "md5": "0f0e1d48dbf970980c46bdbd9dcd6e76",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3280E5B20EDA1D6580",
+   "group": 1,
+   "time": "17:05:46",
+   "sec": 61546,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1a33bcd8aee3e413"
+   ]
+  },
+  {
+   "id": "3A7589DD595D94D663EA",
+   "group": 3,
+   "time": "17:05:47",
+   "sec": 61547,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "daef298be5146f55655117631c5974abaa62f0ed2b1babc1af11c0a94c37fca6",
+     "md5": "0f0e1d48dbf970980c46bdbd9dcd6e76",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0D75DEEBFDD1499627",
+   "group": 4,
+   "time": "17:05:47",
+   "sec": 61547,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "daef298be5146f55655117631c5974abaa62f0ed2b1babc1af11c0a94c37fca6",
+     "md5": "0f0e1d48dbf970980c46bdbd9dcd6e76",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3DD2F3E4F5493473FB",
+   "group": 1,
+   "time": "17:05:48",
+   "sec": 61548,
+   "sender": "m:89ecf743f6",
+   "text": "موجود فاللقيه \nاللي معنيه تجي تأخذ بدون حجز لأنهن بيحجزون وما بيجن يأخذن و رام بيكون في حد ثاني محتاجه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A1BECC7E3F60FD61D76",
+   "group": 4,
+   "time": "17:05:48",
+   "sec": 61548,
+   "sender": "m:89ecf743f6",
+   "text": "في لبس بنت نص سنه \nوفي لبس فساتين صبايا ميديوم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7E5EF47C26271F40A5",
+   "group": 6,
+   "time": "17:05:48",
+   "sec": 61548,
+   "sender": "m:89ecf743f6",
+   "text": "في لبس بنت نص سنه \nوفي لبس فساتين صبايا ميديوم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A5736EDDA9E4F10E11A",
+   "group": 1,
+   "time": "17:05:49",
+   "sec": 61549,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "daef298be5146f55655117631c5974abaa62f0ed2b1babc1af11c0a94c37fca6",
+     "md5": "0f0e1d48dbf970980c46bdbd9dcd6e76",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF71418F8FB00CF7671",
+   "group": 3,
+   "time": "17:05:49",
+   "sec": 61549,
+   "sender": "m:89ecf743f6",
+   "text": "في لبس بنت نص سنه \nوفي لبس فساتين صبايا ميديوم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A1005ACB39CADC3A809",
+   "group": 1,
+   "time": "17:05:50",
+   "sec": 61550,
+   "sender": "m:89ecf743f6",
+   "text": "في لبس بنت نص سنه \nوفي لبس فساتين صبايا ميديوم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1534,6 +1958,16 @@
    "at": "2026-12-07T14:04:44.000Z",
    "time": "16:04:44",
    "targetId": "ACF1B76DFB4B1280B75AA97B26AFFA63"
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-07T14:09:46.804Z",
+   "time": "16:09:46",
+   "count": 1,
+   "whoHashes": [
+    "9771b119af363c83"
+   ]
   }
  ]
 }
