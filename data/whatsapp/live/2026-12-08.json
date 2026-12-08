@@ -67,6 +67,26 @@
    "whoHashes": [
     "4e125ca551676c27"
    ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-08T18:04:56.769Z",
+   "time": "20:04:56",
+   "count": 1,
+   "whoHashes": [
+    "6c65b9a290e8961e"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-08T18:04:56.780Z",
+   "time": "20:04:56",
+   "count": 1,
+   "whoHashes": [
+    "6c65b9a290e8961e"
+   ]
   }
  ]
 }
