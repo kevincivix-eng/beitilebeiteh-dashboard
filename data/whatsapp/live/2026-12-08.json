@@ -2,7 +2,41 @@
  "date": "2026-12-08",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "3AAD8C6214400C69346E",
+   "group": 2,
+   "time": "09:50:48",
+   "sec": 35448,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7F6C51FF3464EC0F26",
+   "group": 1,
+   "time": "09:50:58",
+   "sec": 35458,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AAF46F234A77580FF58",
+   "group": 5,
+   "time": "09:51:20",
+   "sec": 35480,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  }
+ ],
  "events": [
   {
    "type": "left",
