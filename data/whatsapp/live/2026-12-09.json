@@ -1712,6 +1712,36 @@
    "whoHashes": [
     "b05ae70e7c60009c"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-09T19:00:37.616Z",
+   "time": "21:00:37",
+   "count": 1,
+   "whoHashes": [
+    "0a249c6240fa2938"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 4,
+   "at": "2026-12-09T19:00:54.923Z",
+   "time": "21:00:54",
+   "count": 1,
+   "whoHashes": [
+    "de83581e888aaa1a"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 4,
+   "at": "2026-12-09T19:01:01.271Z",
+   "time": "21:01:01",
+   "count": 1,
+   "whoHashes": [
+    "1d6b7426ca7a4c39"
+   ]
   }
  ]
 }
