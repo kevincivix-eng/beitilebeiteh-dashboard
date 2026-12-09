@@ -1742,6 +1742,26 @@
    "whoHashes": [
     "1d6b7426ca7a4c39"
    ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-09T19:33:43.272Z",
+   "time": "21:33:43",
+   "count": 1,
+   "whoHashes": [
+    "68cb84f0d2ca0412"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-09T19:53:52.518Z",
+   "time": "21:53:52",
+   "count": 1,
+   "whoHashes": [
+    "f11e4363b68315f1"
+   ]
   }
  ]
 }
