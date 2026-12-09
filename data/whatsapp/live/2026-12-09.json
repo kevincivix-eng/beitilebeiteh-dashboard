@@ -1396,6 +1396,252 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "ACA8503330705A73FFC20DE10810DB98",
+   "group": 3,
+   "time": "19:45:01",
+   "sec": 71101,
+   "sender": "m:458935bf01",
+   "text": "كسيفه النقب",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC54F3185CF3B4CF4AE055C00D80E401",
+   "group": 3,
+   "time": "19:45:01",
+   "sec": 71101,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "243d1a3ad88b5fbc"
+   ]
+  },
+  {
+   "id": "ACC6C1DF2780E2DABBB6B3FAA3DA3700",
+   "group": 2,
+   "time": "19:45:02",
+   "sec": 71102,
+   "sender": "m:458935bf01",
+   "text": "كسيفه النقب",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC250689611E4058233661C3B5A0608B",
+   "group": 4,
+   "time": "19:45:03",
+   "sec": 71103,
+   "sender": "m:458935bf01",
+   "text": "كسيفه النقب",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC19C99A42A4B15BCCCBE1D9561AE272",
+   "group": 6,
+   "time": "19:45:03",
+   "sec": 71103,
+   "sender": "m:458935bf01",
+   "text": "كسيفه النقب",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC15126C41D0746B2A1F53DB97ED79DF",
+   "group": 1,
+   "time": "19:45:04",
+   "sec": 71104,
+   "sender": "m:458935bf01",
+   "text": "كسيفه النقب",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACFC2D73C99C41744FF31E93E6EFB794",
+   "group": 3,
+   "time": "19:45:04",
+   "sec": 71104,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "97a9d49934b85ba6adeed946e74d311aa0f9a552e8e4247234f24b2f8229e418",
+     "md5": "0f27514757e014d8848c21e49f8d0def",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACED8BF761A5BA337FC9AC1EA81829D2",
+   "group": 2,
+   "time": "19:45:05",
+   "sec": 71105,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "243d1a3ad88b5fbc"
+   ]
+  },
+  {
+   "id": "AC3DEACF39CE1A3B92E6C871DAA960DD",
+   "group": 4,
+   "time": "19:45:05",
+   "sec": 71105,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "243d1a3ad88b5fbc"
+   ]
+  },
+  {
+   "id": "ACE54325AB763AF6A8FC81D11E7D61A0",
+   "group": 1,
+   "time": "19:45:06",
+   "sec": 71106,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "243d1a3ad88b5fbc"
+   ]
+  },
+  {
+   "id": "AC871FE363A8F9B8CE341144C23D74FE",
+   "group": 6,
+   "time": "19:45:06",
+   "sec": 71106,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "243d1a3ad88b5fbc"
+   ]
+  },
+  {
+   "id": "AC2BCA27673189C1DEF77A46D0D4E53C",
+   "group": 2,
+   "time": "19:45:07",
+   "sec": 71107,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "97a9d49934b85ba6adeed946e74d311aa0f9a552e8e4247234f24b2f8229e418",
+     "md5": "0f27514757e014d8848c21e49f8d0def",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF3C7A9729DAEBE98A786365984A097",
+   "group": 4,
+   "time": "19:45:07",
+   "sec": 71107,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "97a9d49934b85ba6adeed946e74d311aa0f9a552e8e4247234f24b2f8229e418",
+     "md5": "0f27514757e014d8848c21e49f8d0def",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC29E2E7D595BA34871E50DBBDA1036A",
+   "group": 1,
+   "time": "19:45:08",
+   "sec": 71108,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "97a9d49934b85ba6adeed946e74d311aa0f9a552e8e4247234f24b2f8229e418",
+     "md5": "0f27514757e014d8848c21e49f8d0def",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCF49F7FAC4900D63F73A7240663998",
+   "group": 6,
+   "time": "19:45:08",
+   "sec": 71108,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "97a9d49934b85ba6adeed946e74d311aa0f9a552e8e4247234f24b2f8229e418",
+     "md5": "0f27514757e014d8848c21e49f8d0def",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC27D98722AF7DCFC41FF85395D752CE",
+   "group": 5,
+   "time": "19:45:10",
+   "sec": 71110,
+   "sender": "m:458935bf01",
+   "text": "كسيفه النقب",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8A58D417D44DAD2B1B938F3DC8870A",
+   "group": 5,
+   "time": "19:45:10",
+   "sec": 71110,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "243d1a3ad88b5fbc"
+   ]
+  },
+  {
+   "id": "AC005B899AEBEEA621F99324B3570493",
+   "group": 5,
+   "time": "19:45:11",
+   "sec": 71111,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "97a9d49934b85ba6adeed946e74d311aa0f9a552e8e4247234f24b2f8229e418",
+     "md5": "0f27514757e014d8848c21e49f8d0def",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1455,6 +1701,16 @@
    "count": 1,
    "whoHashes": [
     "13c7d6abc6cf4e0d"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-09T17:45:37.931Z",
+   "time": "19:45:37",
+   "count": 1,
+   "whoHashes": [
+    "b05ae70e7c60009c"
    ]
   }
  ]
