@@ -263,6 +263,214 @@
    "phoneHashes": [
     "50a9df546e1583a0"
    ]
+  },
+  {
+   "id": "3A07C9E908619E5702CA",
+   "group": 3,
+   "time": "11:37:35",
+   "sec": 41855,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e1a40bcf8785dd01b0443b76ae5d1b58a884a136252fbdd73f92e80e664a0889",
+     "md5": "e44e4148f81316cb78766ab6c0b0b10a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8E1DB6EA4859DA332B",
+   "group": 4,
+   "time": "11:37:36",
+   "sec": 41856,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e1a40bcf8785dd01b0443b76ae5d1b58a884a136252fbdd73f92e80e664a0889",
+     "md5": "e44e4148f81316cb78766ab6c0b0b10a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A79FB68D60458996D60",
+   "group": 6,
+   "time": "11:37:36",
+   "sec": 41856,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e1a40bcf8785dd01b0443b76ae5d1b58a884a136252fbdd73f92e80e664a0889",
+     "md5": "e44e4148f81316cb78766ab6c0b0b10a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A948FEF3AAC707AA964",
+   "group": 3,
+   "time": "11:37:37",
+   "sec": 41857,
+   "sender": "m:89ecf743f6",
+   "text": "المعنيه بعطيها القياس \n[טלפון] \nفقط رسائل",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f51fbc56bd623fb9"
+   ]
+  },
+  {
+   "id": "3ADFD2FE872B264F90A6",
+   "group": 4,
+   "time": "11:37:37",
+   "sec": 41857,
+   "sender": "m:89ecf743f6",
+   "text": "المعنيه بعطيها القياس \n[טלפון] \nفقط رسائل",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f51fbc56bd623fb9"
+   ]
+  },
+  {
+   "id": "3AFCEAFA4612B252FC76",
+   "group": 6,
+   "time": "11:37:37",
+   "sec": 41857,
+   "sender": "m:89ecf743f6",
+   "text": "المعنيه بعطيها القياس \n[טלפון] \nفقط رسائل",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f51fbc56bd623fb9"
+   ]
+  },
+  {
+   "id": "3A3CA62188F0B4115CDB",
+   "group": 3,
+   "time": "11:37:38",
+   "sec": 41858,
+   "sender": "m:89ecf743f6",
+   "text": "سعوة",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A047080C93E8681651E",
+   "group": 6,
+   "time": "11:37:38",
+   "sec": 41858,
+   "sender": "m:89ecf743f6",
+   "text": "سعوة",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0A3989AB295DC62656",
+   "group": 1,
+   "time": "11:37:39",
+   "sec": 41859,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e1a40bcf8785dd01b0443b76ae5d1b58a884a136252fbdd73f92e80e664a0889",
+     "md5": "e44e4148f81316cb78766ab6c0b0b10a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE78B48DE7D493CEC59",
+   "group": 4,
+   "time": "11:37:39",
+   "sec": 41859,
+   "sender": "m:89ecf743f6",
+   "text": "سعوة",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A15D3FC985E9636F158",
+   "group": 1,
+   "time": "11:37:40",
+   "sec": 41860,
+   "sender": "m:89ecf743f6",
+   "text": "المعنيه بعطيها القياس \n[טלפון] \nفقط رسائل",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f51fbc56bd623fb9"
+   ]
+  },
+  {
+   "id": "3A156581F2B610E478F4",
+   "group": 1,
+   "time": "11:37:40",
+   "sec": 41860,
+   "sender": "m:89ecf743f6",
+   "text": "سعوة",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA1822ACEDE4F660DEB",
+   "group": 1,
+   "time": "11:39:28",
+   "sec": 41968,
+   "sender": "m:89ecf743f6",
+   "text": "النحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA759C281E615693DAD",
+   "group": 6,
+   "time": "11:39:39",
+   "sec": 41979,
+   "sender": "m:89ecf743f6",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A801CF60643DA461725",
+   "group": 3,
+   "time": "11:39:56",
+   "sec": 41996,
+   "sender": "m:89ecf743f6",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0689294F26C58D7A70",
+   "group": 4,
+   "time": "11:40:04",
+   "sec": 42004,
+   "sender": "m:89ecf743f6",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -285,6 +493,27 @@
    "whoHashes": [
     "c73d2a06685e1c9d"
    ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-09T09:42:31.000Z",
+   "time": "11:42:31",
+   "targetId": "3AA759C281E615693DAD"
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-09T09:42:39.000Z",
+   "time": "11:42:39",
+   "targetId": "3A801CF60643DA461725"
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-09T09:42:47.000Z",
+   "time": "11:42:47",
+   "targetId": "3A0A3989AB295DC62656"
   }
  ]
 }
