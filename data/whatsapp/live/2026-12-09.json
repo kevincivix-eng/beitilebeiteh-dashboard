@@ -143,6 +143,126 @@
    "phoneHashes": [
     "d5135a4afd9502f6"
    ]
+  },
+  {
+   "id": "3AEAE1BC8DA5B33EAB9E",
+   "group": 4,
+   "time": "10:27:44",
+   "sec": 37664,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e0c6c2865fa26fa4841695af0a5345de102a18ace5df28c8f9f674b9fa403df0",
+     "md5": "ceebcb5617de5ffb57cb8c30c5120d8c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A940B950CFA63AC7183",
+   "group": 6,
+   "time": "10:27:44",
+   "sec": 37664,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e0c6c2865fa26fa4841695af0a5345de102a18ace5df28c8f9f674b9fa403df0",
+     "md5": "ceebcb5617de5ffb57cb8c30c5120d8c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A22043599844E29D82E",
+   "group": 3,
+   "time": "10:27:45",
+   "sec": 37665,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e0c6c2865fa26fa4841695af0a5345de102a18ace5df28c8f9f674b9fa403df0",
+     "md5": "ceebcb5617de5ffb57cb8c30c5120d8c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A84A05CE45C96CC3EBB",
+   "group": 1,
+   "time": "10:27:46",
+   "sec": 37666,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e0c6c2865fa26fa4841695af0a5345de102a18ace5df28c8f9f674b9fa403df0",
+     "md5": "ceebcb5617de5ffb57cb8c30c5120d8c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A79B1EBF011E84E7163",
+   "group": 4,
+   "time": "10:27:47",
+   "sec": 37667,
+   "sender": "m:89ecf743f6",
+   "text": "حطيهن عمجموعه شوفي من ودها حرام جداد وبطلن لازمات عندي \nاللقية \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "50a9df546e1583a0"
+   ]
+  },
+  {
+   "id": "3AB7714AF0F0C464CE0F",
+   "group": 6,
+   "time": "10:27:47",
+   "sec": 37667,
+   "sender": "m:89ecf743f6",
+   "text": "حطيهن عمجموعه شوفي من ودها حرام جداد وبطلن لازمات عندي \nاللقية \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "50a9df546e1583a0"
+   ]
+  },
+  {
+   "id": "3AC892E7887D21D8908E",
+   "group": 1,
+   "time": "10:27:48",
+   "sec": 37668,
+   "sender": "m:89ecf743f6",
+   "text": "حطيهن عمجموعه شوفي من ودها حرام جداد وبطلن لازمات عندي \nاللقية \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "50a9df546e1583a0"
+   ]
+  },
+  {
+   "id": "3A0617372D20CC5D2F8F",
+   "group": 3,
+   "time": "10:27:48",
+   "sec": 37668,
+   "sender": "m:89ecf743f6",
+   "text": "حطيهن عمجموعه شوفي من ودها حرام جداد وبطلن لازمات عندي \nاللقية \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "50a9df546e1583a0"
+   ]
   }
  ],
  "events": [
@@ -154,6 +274,16 @@
    "count": 1,
    "whoHashes": [
     "3f4b72a893e0ec42"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-09T09:01:15.929Z",
+   "time": "11:01:15",
+   "count": 1,
+   "whoHashes": [
+    "c73d2a06685e1c9d"
    ]
   }
  ]
