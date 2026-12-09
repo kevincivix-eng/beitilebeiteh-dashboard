@@ -651,6 +651,72 @@
    "phoneHashes": [
     "be62a11fa1e7e013"
    ]
+  },
+  {
+   "id": "AC027C72E4E21489FC6205AF25E47F55",
+   "group": 5,
+   "time": "13:22:04",
+   "sec": 48124,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF0C06BD19A31DBCCA9C4F20FF5BD31",
+   "group": 1,
+   "time": "13:22:12",
+   "sec": 48132,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE2622EECD26FC3449CDBFB037FC192",
+   "group": 6,
+   "time": "13:22:20",
+   "sec": 48140,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD7C2444E02CA70E845E1C16BAD5F8B",
+   "group": 2,
+   "time": "13:22:33",
+   "sec": 48153,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC0983229C24DF698B53D043A5EA6982",
+   "group": 3,
+   "time": "13:22:40",
+   "sec": 48160,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA11A9D495915BE0F25DED3EBDA4EE6",
+   "group": 4,
+   "time": "13:22:51",
+   "sec": 48171,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -694,6 +760,13 @@
    "at": "2026-12-09T09:42:47.000Z",
    "time": "11:42:47",
    "targetId": "3A0A3989AB295DC62656"
+  },
+  {
+   "type": "message-deleted",
+   "group": 5,
+   "at": "2026-12-09T11:22:00.000Z",
+   "time": "13:22:00",
+   "targetId": "AC461B627F59E8C5FF01510DDFC32BE9"
   }
  ]
 }
