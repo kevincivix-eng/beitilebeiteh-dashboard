@@ -2,7 +2,149 @@
  "date": "2026-12-09",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "3ABE16AABE839D4C89A0",
+   "group": 2,
+   "time": "09:58:45",
+   "sec": 35925,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "f9977968527c3aeeb3405e3c7932040fcb559efece6cc60e87923eec6c605055",
+     "md5": "ebb505a3c62f1034e5fa98f8c274acc2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD4549E03322B9960BB",
+   "group": 5,
+   "time": "09:58:45",
+   "sec": 35925,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "f9977968527c3aeeb3405e3c7932040fcb559efece6cc60e87923eec6c605055",
+     "md5": "ebb505a3c62f1034e5fa98f8c274acc2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC76AE9560F706C5154",
+   "group": 1,
+   "time": "09:58:46",
+   "sec": 35926,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "f9977968527c3aeeb3405e3c7932040fcb559efece6cc60e87923eec6c605055",
+     "md5": "ebb505a3c62f1034e5fa98f8c274acc2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD5DAE5FAA710F8EE65",
+   "group": 1,
+   "time": "09:58:47",
+   "sec": 35927,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "be296f6ef8d3f03b321519124e47d7eaa12f68ca46a46651b77e361eab0fcdd6",
+     "md5": "c3e065a2e853dae78b0214fdf78fd00c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF187B69B9C1B77AC26",
+   "group": 2,
+   "time": "09:58:47",
+   "sec": 35927,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "be296f6ef8d3f03b321519124e47d7eaa12f68ca46a46651b77e361eab0fcdd6",
+     "md5": "c3e065a2e853dae78b0214fdf78fd00c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6875A073EA1B01BBC0",
+   "group": 5,
+   "time": "09:58:47",
+   "sec": 35927,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "be296f6ef8d3f03b321519124e47d7eaa12f68ca46a46651b77e361eab0fcdd6",
+     "md5": "c3e065a2e853dae78b0214fdf78fd00c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AB05C79C5066B72CD8B",
+   "group": 1,
+   "time": "09:58:48",
+   "sec": 35928,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nفي ملابس نمره ٣٨جلابيب فساتين عبايات وضعها ممتاز ونظيفه الاستلام من رهط\nالمعنبه تبعت عهادا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d5135a4afd9502f6"
+   ]
+  },
+  {
+   "id": "3AB72E89A582598F599C",
+   "group": 5,
+   "time": "09:58:49",
+   "sec": 35929,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nفي ملابس نمره ٣٨جلابيب فساتين عبايات وضعها ممتاز ونظيفه الاستلام من رهط\nالمعنبه تبعت عهادا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d5135a4afd9502f6"
+   ]
+  },
+  {
+   "id": "3A456920C0A7F9907B66",
+   "group": 2,
+   "time": "09:58:51",
+   "sec": 35931,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nفي ملابس نمره ٣٨جلابيب فساتين عبايات وضعها ممتاز ونظيفه الاستلام من رهط\nالمعنبه تبعت عهادا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d5135a4afd9502f6"
+   ]
+  }
+ ],
  "events": [
   {
    "type": "left",
