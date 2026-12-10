@@ -570,6 +570,63 @@
    "phoneHashes": [
     "fa0fe5602d820dc9"
    ]
+  },
+  {
+   "id": "3AD0843FBA90C9AB739C",
+   "group": 2,
+   "time": "14:25:06",
+   "sec": 51906,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم ورحمة الله وبركاته \nعندي سيميلاك رقم 1 \nعلبه مسكرة جديده ما فتحتها \nاستلام من اللقية \n[טלפון]",
+   "media": [
+    {
+     "sha256": "7b2b15e48a7a761a4af83dae8a137cb51991849766e73592003890ad37cf059a",
+     "md5": "a25f45220a750d1e01d47047b369db94",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fa0fe5602d820dc9"
+   ]
+  },
+  {
+   "id": "3A55DA379047C252E4D0",
+   "group": 1,
+   "time": "14:25:19",
+   "sec": 51919,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم ورحمة الله وبركاته \nعندي سيميلاك رقم 1 \nعلبه مسكرة جديده ما فتحتها \nاستلام من اللقية \n[טלפון]",
+   "media": [
+    {
+     "sha256": "7b2b15e48a7a761a4af83dae8a137cb51991849766e73592003890ad37cf059a",
+     "md5": "a25f45220a750d1e01d47047b369db94",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fa0fe5602d820dc9"
+   ]
+  },
+  {
+   "id": "3A272FC29EB03E8F246A",
+   "group": 5,
+   "time": "14:26:55",
+   "sec": 52015,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم ورحمة الله وبركاته \nعندي سيميلاك رقم 1 \nعلبه مسكرة جديده ما فتحتها \nاستلام من اللقية \n[טלפון]",
+   "media": [
+    {
+     "sha256": "7b2b15e48a7a761a4af83dae8a137cb51991849766e73592003890ad37cf059a",
+     "md5": "a25f45220a750d1e01d47047b369db94",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fa0fe5602d820dc9"
+   ]
   }
  ],
  "events": [
