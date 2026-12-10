@@ -551,6 +551,25 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A272FC29EB03E8F246A",
+   "group": 5,
+   "time": "14:16:57",
+   "sec": 51417,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم ورحمة الله وبركاته \nعندي سيميلاك رقم 1 \nعلبه مسكرة جديده ما فتحتها \nاستلام من اللقية \n[טלפון]",
+   "media": [
+    {
+     "sha256": "7b2b15e48a7a761a4af83dae8a137cb51991849766e73592003890ad37cf059a",
+     "md5": "a25f45220a750d1e01d47047b369db94",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "fa0fe5602d820dc9"
+   ]
   }
  ],
  "events": [
