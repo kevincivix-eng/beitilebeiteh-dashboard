@@ -3026,6 +3026,16 @@
    "whoHashes": [
     "d40c5863f608eceb"
    ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-11T14:09:32.106Z",
+   "time": "16:09:32",
+   "count": 1,
+   "whoHashes": [
+    "fb28a35fabdf33c5"
+   ]
   }
  ]
 }
