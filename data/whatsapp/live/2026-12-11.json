@@ -2,7 +2,213 @@
  "date": "2026-12-11",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "AC870EF52FF39E286803F55486DA5DA9",
+   "group": 2,
+   "time": "08:23:13",
+   "sec": 30193,
+   "sender": "m:458935bf01",
+   "text": "عندي لبسات بنات شتوية وجديدة ما انلبست عمر 7/8 \nولبسات اولادي تقريبًا حديدة نمرة 9/10/11",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2327179C7842427AD7D1DC1F387A86",
+   "group": 2,
+   "time": "08:23:14",
+   "sec": 30194,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "bc1f67432696c399"
+   ]
+  },
+  {
+   "id": "AC635644E06A991004CF596E16E5010F",
+   "group": 4,
+   "time": "08:23:15",
+   "sec": 30195,
+   "sender": "m:458935bf01",
+   "text": "عندي لبسات بنات شتوية وجديدة ما انلبست عمر 7/8 \nولبسات اولادي تقريبًا حديدة نمرة 9/10/11",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC71323C27D8F82CD86255D4B0B5A1D3",
+   "group": 1,
+   "time": "08:23:16",
+   "sec": 30196,
+   "sender": "m:458935bf01",
+   "text": "عندي لبسات بنات شتوية وجديدة ما انلبست عمر 7/8 \nولبسات اولادي تقريبًا حديدة نمرة 9/10/11",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC9AC7378EE1FD1DBE8CE8C48C9CEBF5",
+   "group": 3,
+   "time": "08:23:17",
+   "sec": 30197,
+   "sender": "m:458935bf01",
+   "text": "عندي لبسات بنات شتوية وجديدة ما انلبست عمر 7/8 \nولبسات اولادي تقريبًا حديدة نمرة 9/10/11",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA4BB5F4954A3244426E7C1BF80FC24",
+   "group": 6,
+   "time": "08:23:17",
+   "sec": 30197,
+   "sender": "m:458935bf01",
+   "text": "عندي لبسات بنات شتوية وجديدة ما انلبست عمر 7/8 \nولبسات اولادي تقريبًا حديدة نمرة 9/10/11",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDED173A677211EC957A249A723BF4A",
+   "group": 1,
+   "time": "08:23:18",
+   "sec": 30198,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "bc1f67432696c399"
+   ]
+  },
+  {
+   "id": "ACE5C514DB614D7EED08ED5E8F133F4F",
+   "group": 4,
+   "time": "08:23:18",
+   "sec": 30198,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "bc1f67432696c399"
+   ]
+  },
+  {
+   "id": "AC849DB77D22BB45AD9B873B8EFA64EC",
+   "group": 3,
+   "time": "08:23:19",
+   "sec": 30199,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "bc1f67432696c399"
+   ]
+  },
+  {
+   "id": "AC5444B30C14ABEE2FEB959A22D88F69",
+   "group": 6,
+   "time": "08:23:19",
+   "sec": 30199,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "bc1f67432696c399"
+   ]
+  },
+  {
+   "id": "AC5D6C4E0AFC72DBF8F4EC9D69D0529C",
+   "group": 2,
+   "time": "08:25:13",
+   "sec": 30313,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "8808555203abe0325d5c0823009b6f8de38561c02b5569dfe89e924b86f642aa",
+     "md5": "e1a6029d89e053df2586073453a2b312",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC20802EB3D493DEA866E87D11C45D1E",
+   "group": 3,
+   "time": "08:25:13",
+   "sec": 30313,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "8808555203abe0325d5c0823009b6f8de38561c02b5569dfe89e924b86f642aa",
+     "md5": "e1a6029d89e053df2586073453a2b312",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8B752C4602BD1DDAFAAA6E1240DDD6",
+   "group": 4,
+   "time": "08:25:13",
+   "sec": 30313,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "8808555203abe0325d5c0823009b6f8de38561c02b5569dfe89e924b86f642aa",
+     "md5": "e1a6029d89e053df2586073453a2b312",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD1BF3254D3CABC4ADAFC28BAA4533C",
+   "group": 6,
+   "time": "08:25:13",
+   "sec": 30313,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "8808555203abe0325d5c0823009b6f8de38561c02b5569dfe89e924b86f642aa",
+     "md5": "e1a6029d89e053df2586073453a2b312",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC753CCE380CD8EC976FEB12B46496FE",
+   "group": 1,
+   "time": "08:25:14",
+   "sec": 30314,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "8808555203abe0325d5c0823009b6f8de38561c02b5569dfe89e924b86f642aa",
+     "md5": "e1a6029d89e053df2586073453a2b312",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  }
+ ],
  "events": [
   {
    "type": "left",
@@ -22,6 +228,16 @@
    "count": 1,
    "whoHashes": [
     "c80eef47f325f5c0"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-11T06:23:52.935Z",
+   "time": "08:23:52",
+   "count": 1,
+   "whoHashes": [
+    "a31e4e2b8bcb708f"
    ]
   }
  ]
