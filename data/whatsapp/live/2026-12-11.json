@@ -2844,6 +2844,44 @@
    "phoneHashes": [
     "d93e07d74dcd2c15"
    ]
+  },
+  {
+   "id": "3AF35B33A094C2CAEEB3",
+   "group": 2,
+   "time": "14:32:53",
+   "sec": 52373,
+   "sender": "m:70cf9abd83",
+   "text": "بيجامات متنوع نساء نمره ميديوم ولارج\nبيجامات بنات نمره٦ وفي نمره ٨ \nبيجامات خفاف بيبي اشهر \nالمعنيه تحكي معي \n📍عرعرة\n[טלפון]",
+   "media": [
+    {
+     "sha256": "ca6f611fb0856dc3a400ed12f78112a9eb6ac1cb2596c0d22dd774a816df9209",
+     "md5": "51f0880e1587cc1246afd146135f93f7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3AB7956362BBC997C85D",
+   "group": 2,
+   "time": "14:36:39",
+   "sec": 52599,
+   "sender": "m:70cf9abd83",
+   "text": "ثلاجه بوضع مليح *بتثلج فوق وتحت* \nبتنفع تكون فريزا كلها \nالي معنية تحكي معي \nعرعرة 📍\n[טלפון]",
+   "media": [
+    {
+     "sha256": "b2a0fd319fe90cda1360390e98a36673cc7b119edd9778c575401d63b2d8d2f0",
+     "md5": "998d1d0056c9ef37ae2d804a49325c68",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
   }
  ],
  "events": [
