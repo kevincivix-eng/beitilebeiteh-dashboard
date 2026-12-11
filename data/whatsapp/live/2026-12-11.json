@@ -2356,6 +2356,494 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3AF5A187A9BCC1DAB0F6",
+   "group": 1,
+   "time": "14:07:22",
+   "sec": 50842,
+   "sender": "m:70cf9abd83",
+   "text": "طقم كنب بيج مفرد واحد وزوجي \nبس بدو شويه تنظيف \nالي معنية تتواصل معي \n📍عرعرة \n[טלפון]",
+   "media": [
+    {
+     "sha256": "3ee3ff58833eb1721cf1d94284470049c49c62434ab5aed4c2c2efc94f859182",
+     "md5": "40afe4e692f66cf11435cfc97500fbe3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3AEACF826CA9FA433786",
+   "group": 1,
+   "time": "14:07:23",
+   "sec": 50843,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e636a2e21ee5700acd66bac853b5cd3da559f45b41fbf558128cfc079702f6e8",
+     "md5": "aa8da3437651ccc3f7feaaceb91bd85f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD1BD0D6A5E459E56B0",
+   "group": 4,
+   "time": "14:08:37",
+   "sec": 50917,
+   "sender": "m:70cf9abd83",
+   "text": "طقم كنب بيج مفرد واحد وزوجي \nبس بدو شويه تنظيف \nالي معنية تتواصل معي \n📍عرعرة \n[טלפון]",
+   "media": [
+    {
+     "sha256": "3ee3ff58833eb1721cf1d94284470049c49c62434ab5aed4c2c2efc94f859182",
+     "md5": "40afe4e692f66cf11435cfc97500fbe3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3A820D8EA454FCCE19B3",
+   "group": 4,
+   "time": "14:08:38",
+   "sec": 50918,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e636a2e21ee5700acd66bac853b5cd3da559f45b41fbf558128cfc079702f6e8",
+     "md5": "aa8da3437651ccc3f7feaaceb91bd85f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A873B612A4FA3A1573F",
+   "group": 6,
+   "time": "14:08:38",
+   "sec": 50918,
+   "sender": "m:70cf9abd83",
+   "text": "طقم كنب بيج مفرد واحد وزوجي \nبس بدو شويه تنظيف \nالي معنية تتواصل معي \n📍عرعرة \n[טלפון]",
+   "media": [
+    {
+     "sha256": "3ee3ff58833eb1721cf1d94284470049c49c62434ab5aed4c2c2efc94f859182",
+     "md5": "40afe4e692f66cf11435cfc97500fbe3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3A8E259814C92F7F4EBD",
+   "group": 6,
+   "time": "14:08:39",
+   "sec": 50919,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e636a2e21ee5700acd66bac853b5cd3da559f45b41fbf558128cfc079702f6e8",
+     "md5": "aa8da3437651ccc3f7feaaceb91bd85f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A11D3ACD96809476231",
+   "group": 2,
+   "time": "14:08:44",
+   "sec": 50924,
+   "sender": "m:70cf9abd83",
+   "text": "طقم كنب بيج مفرد واحد وزوجي \nبس بدو شويه تنظيف \nالي معنية تتواصل معي \n📍عرعرة \n[טלפון]",
+   "media": [
+    {
+     "sha256": "3ee3ff58833eb1721cf1d94284470049c49c62434ab5aed4c2c2efc94f859182",
+     "md5": "40afe4e692f66cf11435cfc97500fbe3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3AB98AD0794B819A263F",
+   "group": 3,
+   "time": "14:08:45",
+   "sec": 50925,
+   "sender": "m:70cf9abd83",
+   "text": "طقم كنب بيج مفرد واحد وزوجي \nبس بدو شويه تنظيف \nالي معنية تتواصل معي \n📍عرعرة \n[טלפון]",
+   "media": [
+    {
+     "sha256": "3ee3ff58833eb1721cf1d94284470049c49c62434ab5aed4c2c2efc94f859182",
+     "md5": "40afe4e692f66cf11435cfc97500fbe3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3A0D3450E9CDD452C94D",
+   "group": 3,
+   "time": "14:08:47",
+   "sec": 50927,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e636a2e21ee5700acd66bac853b5cd3da559f45b41fbf558128cfc079702f6e8",
+     "md5": "aa8da3437651ccc3f7feaaceb91bd85f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA6F074506DCBE5F3C8",
+   "group": 5,
+   "time": "14:08:50",
+   "sec": 50930,
+   "sender": "m:70cf9abd83",
+   "text": "طقم كنب بيج مفرد واحد وزوجي \nبس بدو شويه تنظيف \nالي معنية تتواصل معي \n📍عرعرة \n[טלפון]",
+   "media": [
+    {
+     "sha256": "3ee3ff58833eb1721cf1d94284470049c49c62434ab5aed4c2c2efc94f859182",
+     "md5": "40afe4e692f66cf11435cfc97500fbe3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3A0A7806EF32CF90C43D",
+   "group": 5,
+   "time": "14:08:51",
+   "sec": 50931,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e636a2e21ee5700acd66bac853b5cd3da559f45b41fbf558128cfc079702f6e8",
+     "md5": "aa8da3437651ccc3f7feaaceb91bd85f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF5547102BB2542DBA1",
+   "group": 2,
+   "time": "14:08:59",
+   "sec": 50939,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e636a2e21ee5700acd66bac853b5cd3da559f45b41fbf558128cfc079702f6e8",
+     "md5": "aa8da3437651ccc3f7feaaceb91bd85f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC98CC2947F0AF7DC98",
+   "group": 3,
+   "time": "14:15:25",
+   "sec": 51325,
+   "sender": "m:89ecf743f6",
+   "text": "السلام عليكم \nسجاد موكيت ست قطع \nكل قطعه مترين ع متر و٨٠\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "dc3a0c2da99000b3"
+   ]
+  },
+  {
+   "id": "3A9873665C32B2985B4C",
+   "group": 3,
+   "time": "14:15:25",
+   "sec": 51325,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "09f019ef027f5ff8c3116006594fa76504bb0466f53e1dcfff77f87716454ee5",
+     "md5": "88b59732185e6d3fdcf91be6b0d36de8",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3E56EAB6351BABE963",
+   "group": 3,
+   "time": "14:15:26",
+   "sec": 51326,
+   "sender": "m:89ecf743f6",
+   "text": "حورة",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACD18330E484612989C",
+   "group": 4,
+   "time": "14:15:38",
+   "sec": 51338,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "09f019ef027f5ff8c3116006594fa76504bb0466f53e1dcfff77f87716454ee5",
+     "md5": "88b59732185e6d3fdcf91be6b0d36de8",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE033832534AE0F72B6",
+   "group": 4,
+   "time": "14:15:39",
+   "sec": 51339,
+   "sender": "m:89ecf743f6",
+   "text": "السلام عليكم \nسجاد موكيت ست قطع \nكل قطعه مترين ع متر و٨٠\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "dc3a0c2da99000b3"
+   ]
+  },
+  {
+   "id": "3A97E0093698F0454FC4",
+   "group": 4,
+   "time": "14:15:40",
+   "sec": 51340,
+   "sender": "m:89ecf743f6",
+   "text": "حورة",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A55044A6179A624D58F",
+   "group": 1,
+   "time": "14:15:46",
+   "sec": 51346,
+   "sender": "m:70cf9abd83",
+   "text": "بيجامات متنوع نساء نمره ميديوم ولارج\nبيجامات بنات نمره٦ وفي نمره ٨ \nبيجامات خفاف بيبي اشهر \nالمعنيه تحكي معي \n📍عرعرة\n[טלפון]",
+   "media": [
+    {
+     "sha256": "ca6f611fb0856dc3a400ed12f78112a9eb6ac1cb2596c0d22dd774a816df9209",
+     "md5": "51f0880e1587cc1246afd146135f93f7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3AD54C6D53493D05FDC1",
+   "group": 4,
+   "time": "14:15:59",
+   "sec": 51359,
+   "sender": "m:70cf9abd83",
+   "text": "بيجامات متنوع نساء نمره ميديوم ولارج\nبيجامات بنات نمره٦ وفي نمره ٨ \nبيجامات خفاف بيبي اشهر \nالمعنيه تحكي معي \n📍عرعرة\n[טלפון]",
+   "media": [
+    {
+     "sha256": "ca6f611fb0856dc3a400ed12f78112a9eb6ac1cb2596c0d22dd774a816df9209",
+     "md5": "51f0880e1587cc1246afd146135f93f7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3ABF9CEBEFC1BC1BFD2D",
+   "group": 3,
+   "time": "14:16:00",
+   "sec": 51360,
+   "sender": "m:70cf9abd83",
+   "text": "بيجامات متنوع نساء نمره ميديوم ولارج\nبيجامات بنات نمره٦ وفي نمره ٨ \nبيجامات خفاف بيبي اشهر \nالمعنيه تحكي معي \n📍عرعرة\n[טלפון]",
+   "media": [
+    {
+     "sha256": "ca6f611fb0856dc3a400ed12f78112a9eb6ac1cb2596c0d22dd774a816df9209",
+     "md5": "51f0880e1587cc1246afd146135f93f7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3A7BB0253A681932C288",
+   "group": 6,
+   "time": "14:16:00",
+   "sec": 51360,
+   "sender": "m:70cf9abd83",
+   "text": "بيجامات متنوع نساء نمره ميديوم ولارج\nبيجامات بنات نمره٦ وفي نمره ٨ \nبيجامات خفاف بيبي اشهر \nالمعنيه تحكي معي \n📍عرعرة\n[טלפון]",
+   "media": [
+    {
+     "sha256": "ca6f611fb0856dc3a400ed12f78112a9eb6ac1cb2596c0d22dd774a816df9209",
+     "md5": "51f0880e1587cc1246afd146135f93f7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3AC610C97EDC966DA740",
+   "group": 5,
+   "time": "14:16:01",
+   "sec": 51361,
+   "sender": "m:70cf9abd83",
+   "text": "بيجامات متنوع نساء نمره ميديوم ولارج\nبيجامات بنات نمره٦ وفي نمره ٨ \nبيجامات خفاف بيبي اشهر \nالمعنيه تحكي معي \n📍عرعرة\n[טלפון]",
+   "media": [
+    {
+     "sha256": "ca6f611fb0856dc3a400ed12f78112a9eb6ac1cb2596c0d22dd774a816df9209",
+     "md5": "51f0880e1587cc1246afd146135f93f7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3AE3F87663DC8571B175",
+   "group": 1,
+   "time": "14:19:36",
+   "sec": 51576,
+   "sender": "m:70cf9abd83",
+   "text": "ثلاجه بوضع مليح *بتثلج فوق وتحت* \nبتنفع تكون فريزا كلها \nالي معنية تحكي معي \nعرعرة 📍\n[טלפון]",
+   "media": [
+    {
+     "sha256": "b2a0fd319fe90cda1360390e98a36673cc7b119edd9778c575401d63b2d8d2f0",
+     "md5": "998d1d0056c9ef37ae2d804a49325c68",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3AF1FA4B049E50CE0E79",
+   "group": 3,
+   "time": "14:19:44",
+   "sec": 51584,
+   "sender": "m:70cf9abd83",
+   "text": "ثلاجه بوضع مليح *بتثلج فوق وتحت* \nبتنفع تكون فريزا كلها \nالي معنية تحكي معي \nعرعرة 📍\n[טלפון]",
+   "media": [
+    {
+     "sha256": "b2a0fd319fe90cda1360390e98a36673cc7b119edd9778c575401d63b2d8d2f0",
+     "md5": "998d1d0056c9ef37ae2d804a49325c68",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3A6E4179749A88C789BA",
+   "group": 4,
+   "time": "14:19:44",
+   "sec": 51584,
+   "sender": "m:70cf9abd83",
+   "text": "ثلاجه بوضع مليح *بتثلج فوق وتحت* \nبتنفع تكون فريزا كلها \nالي معنية تحكي معي \nعرعرة 📍\n[טלפון]",
+   "media": [
+    {
+     "sha256": "b2a0fd319fe90cda1360390e98a36673cc7b119edd9778c575401d63b2d8d2f0",
+     "md5": "998d1d0056c9ef37ae2d804a49325c68",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3AEE1C630C19BBE67199",
+   "group": 6,
+   "time": "14:19:44",
+   "sec": 51584,
+   "sender": "m:70cf9abd83",
+   "text": "ثلاجه بوضع مليح *بتثلج فوق وتحت* \nبتنفع تكون فريزا كلها \nالي معنية تحكي معي \nعرعرة 📍\n[טלפון]",
+   "media": [
+    {
+     "sha256": "b2a0fd319fe90cda1360390e98a36673cc7b119edd9778c575401d63b2d8d2f0",
+     "md5": "998d1d0056c9ef37ae2d804a49325c68",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3A1621D7397FF3D25443",
+   "group": 5,
+   "time": "14:23:53",
+   "sec": 51833,
+   "sender": "m:70cf9abd83",
+   "text": "ثلاجه بوضع مليح *بتثلج فوق وتحت* \nبتنفع تكون فريزا كلها \nالي معنية تحكي معي \nعرعرة 📍\n[טלפון]",
+   "media": [
+    {
+     "sha256": "b2a0fd319fe90cda1360390e98a36673cc7b119edd9778c575401d63b2d8d2f0",
+     "md5": "998d1d0056c9ef37ae2d804a49325c68",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
   }
  ],
  "events": [
@@ -2479,6 +2967,26 @@
    "count": 1,
    "whoHashes": [
     "2efb5c2c2e87a5fe"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-11T12:18:50.039Z",
+   "time": "14:18:50",
+   "count": 1,
+   "whoHashes": [
+    "7274b40f9793b9ba"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-11T12:21:53.589Z",
+   "time": "14:21:53",
+   "count": 1,
+   "whoHashes": [
+    "d40c5863f608eceb"
    ]
   }
  ]
