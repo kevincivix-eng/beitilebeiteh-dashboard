@@ -2044,6 +2044,318 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "AC0882EDCED2D9A815C092BB312CA774",
+   "group": 2,
+   "time": "13:06:03",
+   "sec": 47163,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "acbcf8d6cadc07d8e22b42558ea45945deb04cb2ea72e123c9d64edde036c0eb",
+     "md5": "ce143bbe9a4c96a9ec726e507ad68bbd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE2D7320281A3076DB4C0261FEF2238",
+   "group": 4,
+   "time": "13:06:03",
+   "sec": 47163,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "acbcf8d6cadc07d8e22b42558ea45945deb04cb2ea72e123c9d64edde036c0eb",
+     "md5": "ce143bbe9a4c96a9ec726e507ad68bbd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA882F3F4D5358451A4FF38D7025EDF",
+   "group": 2,
+   "time": "13:06:06",
+   "sec": 47166,
+   "sender": "m:458935bf01",
+   "text": "صباح الخير عندي اوعي بيبي 0ل9اشهر بنت متخام 5رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC10ECDA07C47B09EF416B32641480DA",
+   "group": 6,
+   "time": "13:06:06",
+   "sec": 47166,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "acbcf8d6cadc07d8e22b42558ea45945deb04cb2ea72e123c9d64edde036c0eb",
+     "md5": "ce143bbe9a4c96a9ec726e507ad68bbd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC596DF27B84A6F1E438F4D1594459A2",
+   "group": 4,
+   "time": "13:06:07",
+   "sec": 47167,
+   "sender": "m:458935bf01",
+   "text": "صباح الخير عندي اوعي بيبي 0ل9اشهر بنت متخام 5رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5625590604F269557AF7640307E6C5",
+   "group": 1,
+   "time": "13:06:09",
+   "sec": 47169,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "acbcf8d6cadc07d8e22b42558ea45945deb04cb2ea72e123c9d64edde036c0eb",
+     "md5": "ce143bbe9a4c96a9ec726e507ad68bbd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA9CBF189AC4426A1AA978043753351",
+   "group": 3,
+   "time": "13:06:11",
+   "sec": 47171,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "acbcf8d6cadc07d8e22b42558ea45945deb04cb2ea72e123c9d64edde036c0eb",
+     "md5": "ce143bbe9a4c96a9ec726e507ad68bbd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA72C3619C3C06A49757C0F297FCF51",
+   "group": 6,
+   "time": "13:06:11",
+   "sec": 47171,
+   "sender": "m:458935bf01",
+   "text": "صباح الخير عندي اوعي بيبي 0ل9اشهر بنت متخام 5رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACFD0A5AC3C0CCB3ED40069F325B5023",
+   "group": 2,
+   "time": "13:06:12",
+   "sec": 47172,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4f2f1b7b5d50a55f"
+   ]
+  },
+  {
+   "id": "AC8B113C59E8E04DD1558961680D765E",
+   "group": 4,
+   "time": "13:06:12",
+   "sec": 47172,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4f2f1b7b5d50a55f"
+   ]
+  },
+  {
+   "id": "AC5F4C2515452F0B1BFAFC1ABBAA32A7",
+   "group": 1,
+   "time": "13:06:13",
+   "sec": 47173,
+   "sender": "m:458935bf01",
+   "text": "صباح الخير عندي اوعي بيبي 0ل9اشهر بنت متخام 5رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC974FE48243C0AFA1CE57D70B788C48",
+   "group": 3,
+   "time": "13:06:13",
+   "sec": 47173,
+   "sender": "m:458935bf01",
+   "text": "صباح الخير عندي اوعي بيبي 0ل9اشهر بنت متخام 5رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC35A3B0756525A177A00708C37B7FB0",
+   "group": 6,
+   "time": "13:06:14",
+   "sec": 47174,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4f2f1b7b5d50a55f"
+   ]
+  },
+  {
+   "id": "ACE1255353132CFC3EDAF4421314A74E",
+   "group": 5,
+   "time": "13:06:15",
+   "sec": 47175,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "acbcf8d6cadc07d8e22b42558ea45945deb04cb2ea72e123c9d64edde036c0eb",
+     "md5": "ce143bbe9a4c96a9ec726e507ad68bbd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB394B95941042E1AE65F4B37455528",
+   "group": 1,
+   "time": "13:06:16",
+   "sec": 47176,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4f2f1b7b5d50a55f"
+   ]
+  },
+  {
+   "id": "ACD5144C173F077E625E1129D35C92E4",
+   "group": 3,
+   "time": "13:06:16",
+   "sec": 47176,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4f2f1b7b5d50a55f"
+   ]
+  },
+  {
+   "id": "AC5DC6A01491FA78BFF0ADA37D9EAC3F",
+   "group": 5,
+   "time": "13:06:16",
+   "sec": 47176,
+   "sender": "m:458935bf01",
+   "text": "صباح الخير عندي اوعي بيبي 0ل9اشهر بنت متخام 5رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA25832B1F339228B4ED3F2FDA3CF7C",
+   "group": 5,
+   "time": "13:06:17",
+   "sec": 47177,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4f2f1b7b5d50a55f"
+   ]
+  },
+  {
+   "id": "AC8A5823A7F96E66173DBACF5B58214C",
+   "group": 1,
+   "time": "13:22:02",
+   "sec": 48122,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1EABD50E0B038735E1F2E3659C5EA1",
+   "group": 5,
+   "time": "13:22:06",
+   "sec": 48126,
+   "sender": "m:458935bf01",
+   "text": "انججز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC306992CB10025EBA5C1895F33E3592",
+   "group": 6,
+   "time": "13:22:12",
+   "sec": 48132,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC02C829D6DB678AC36AE195BD8A9770",
+   "group": 2,
+   "time": "13:22:19",
+   "sec": 48139,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7E54F71420B77BA70F969306782413",
+   "group": 3,
+   "time": "13:22:28",
+   "sec": 48148,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC23D6826EB4E73A876B52BCC8785BF7",
+   "group": 4,
+   "time": "13:22:35",
+   "sec": 48155,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -2147,6 +2459,26 @@
    "count": 1,
    "whoHashes": [
     "5a2faec666228ba2"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-11T11:15:24.628Z",
+   "time": "13:15:24",
+   "count": 1,
+   "whoHashes": [
+    "221bed75d9154f46"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-11T11:22:56.746Z",
+   "time": "13:22:56",
+   "count": 1,
+   "whoHashes": [
+    "2efb5c2c2e87a5fe"
    ]
   }
  ]
