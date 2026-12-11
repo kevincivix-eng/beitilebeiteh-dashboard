@@ -1823,6 +1823,183 @@
    "phoneHashes": [
     "6353229f809e965a"
    ]
+  },
+  {
+   "id": "AC5136B9F992C772DD1ED7E668CCFA62",
+   "group": 1,
+   "time": "10:27:24",
+   "sec": 37644,
+   "sender": "m:458935bf01",
+   "text": "يعطيكي  العافيه \nبدي  اعرض  طقم سجاد \nسجاده  كبيره وممرين وثلاث قطع لغرفه نوم \nكثير منيح بس  محتاج غسيل  \nمن تل  السبع الاستلام اليوم مساءً او بكرا  \n[טלפון] \nالرجاء  الإرسال فقط واتس  اب بدون اتصال\nوما في  امكانيه توصيل  المعنيه هي  تاخذه",
+   "media": [
+    {
+     "sha256": "6a0943ac6c220c6a19f4722b03b549c9d2c4eba9e1b935ca21b8020370688360",
+     "md5": "ab41ab50e9aa45688ccf738f6f645bb3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "6353229f809e965a"
+   ]
+  },
+  {
+   "id": "AC16CA383C23EAE8C0CA6C8483D26A76",
+   "group": 2,
+   "time": "10:27:29",
+   "sec": 37649,
+   "sender": "m:458935bf01",
+   "text": "يعطيكي  العافيه \nبدي  اعرض  طقم سجاد \nسجاده  كبيره وممرين وثلاث قطع لغرفه نوم \nكثير منيح بس  محتاج غسيل  \nمن تل  السبع الاستلام اليوم مساءً او بكرا  \n[טלפון] \nالرجاء  الإرسال فقط واتس  اب بدون اتصال\nوما في  امكانيه توصيل  المعنيه هي  تاخذه",
+   "media": [
+    {
+     "sha256": "6a0943ac6c220c6a19f4722b03b549c9d2c4eba9e1b935ca21b8020370688360",
+     "md5": "ab41ab50e9aa45688ccf738f6f645bb3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "6353229f809e965a"
+   ]
+  },
+  {
+   "id": "AC45EFC58601C8CC2DE070CBE3587105",
+   "group": 4,
+   "time": "10:28:04",
+   "sec": 37684,
+   "sender": "m:458935bf01",
+   "text": "يعطيكي  العافيه \nبدي  اعرض  طقم سجاد \nسجاده  كبيره وممرين وثلاث قطع لغرفه نوم \nكثير منيح بس  محتاج غسيل  \nمن تل  السبع الاستلام اليوم مساءً او بكرا  \n[טלפון] \nالرجاء  الإرسال فقط واتس  اب بدون اتصال\nوما في  امكانيه توصيل  المعنيه هي  تاخذه",
+   "media": [
+    {
+     "sha256": "6a0943ac6c220c6a19f4722b03b549c9d2c4eba9e1b935ca21b8020370688360",
+     "md5": "ab41ab50e9aa45688ccf738f6f645bb3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "6353229f809e965a"
+   ]
+  },
+  {
+   "id": "ACFCC80D263E8355925DF374B871FBA5",
+   "group": 6,
+   "time": "10:28:36",
+   "sec": 37716,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "415b8de6966aaed1"
+   ]
+  },
+  {
+   "id": "AC0F89D29EEBAB2CF21EE5A8A7424BE1",
+   "group": 6,
+   "time": "10:28:36",
+   "sec": 37716,
+   "sender": "m:458935bf01",
+   "text": "عبي وهدوم صبايا للمعنيه تتواصل معي رهط",
+   "media": [
+    {
+     "sha256": "fe4b4550f3eaa73d99b9fc9a063fc76cf1c078ee06cd0ee0ae34a08656e9ab7b",
+     "md5": "bce55a74cbd597201fa6af4a8cab34b5",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1E6858627645A9125D61989916C4B8",
+   "group": 2,
+   "time": "10:28:42",
+   "sec": 37722,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "415b8de6966aaed1"
+   ]
+  },
+  {
+   "id": "ACD743FED1FCB4DA4912D9206B760CCB",
+   "group": 2,
+   "time": "10:28:42",
+   "sec": 37722,
+   "sender": "m:458935bf01",
+   "text": "عبي وهدوم صبايا للمعنيه تتواصل معي رهط",
+   "media": [
+    {
+     "sha256": "fe4b4550f3eaa73d99b9fc9a063fc76cf1c078ee06cd0ee0ae34a08656e9ab7b",
+     "md5": "bce55a74cbd597201fa6af4a8cab34b5",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7C8AB97960F78603620E42AC60E858",
+   "group": 1,
+   "time": "10:28:49",
+   "sec": 37729,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "415b8de6966aaed1"
+   ]
+  },
+  {
+   "id": "AC95647D5C3960CF65ABAE3B61AE9857",
+   "group": 1,
+   "time": "10:28:49",
+   "sec": 37729,
+   "sender": "m:458935bf01",
+   "text": "عبي وهدوم صبايا للمعنيه تتواصل معي رهط",
+   "media": [
+    {
+     "sha256": "fe4b4550f3eaa73d99b9fc9a063fc76cf1c078ee06cd0ee0ae34a08656e9ab7b",
+     "md5": "bce55a74cbd597201fa6af4a8cab34b5",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC60ABC1C77428A9DA06D1F88E4BFD91",
+   "group": 5,
+   "time": "10:29:09",
+   "sec": 37749,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "415b8de6966aaed1"
+   ]
+  },
+  {
+   "id": "AC49BDBA13D6A85332A46354F49661F1",
+   "group": 5,
+   "time": "10:29:09",
+   "sec": 37749,
+   "sender": "m:458935bf01",
+   "text": "عبي وهدوم صبايا للمعنيه تتواصل معي رهط",
+   "media": [
+    {
+     "sha256": "fe4b4550f3eaa73d99b9fc9a063fc76cf1c078ee06cd0ee0ae34a08656e9ab7b",
+     "md5": "bce55a74cbd597201fa6af4a8cab34b5",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1916,6 +2093,16 @@
    "count": 1,
    "whoHashes": [
     "d98ae12bc25a3493"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-11T09:08:10.001Z",
+   "time": "11:08:10",
+   "count": 1,
+   "whoHashes": [
+    "5a2faec666228ba2"
    ]
   }
  ]
