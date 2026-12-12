@@ -1033,6 +1033,16 @@
    "whoHashes": [
     "a59dda98b4431b01"
    ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-12T17:49:33.976Z",
+   "time": "19:49:33",
+   "count": 1,
+   "whoHashes": [
+    "72a38cedc2790b4e"
+   ]
   }
  ]
 }
