@@ -2,7 +2,254 @@
  "date": "2026-12-13",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "ACB95F5779872F9376F11B572F350156",
+   "group": 2,
+   "time": "11:29:14",
+   "sec": 41354,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6e85159b788fb828daff2a62be4031481a3cd81f34c74b71bad7e8c18e4167e5",
+     "md5": "e61aee873410773ee289e0f15fb93b95",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACBC3BEC128DB77A36E782868D886DFA",
+   "group": 3,
+   "time": "11:29:14",
+   "sec": 41354,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6e85159b788fb828daff2a62be4031481a3cd81f34c74b71bad7e8c18e4167e5",
+     "md5": "e61aee873410773ee289e0f15fb93b95",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA87312512F3C5F6C3DD06D5BB7AEE8",
+   "group": 4,
+   "time": "11:29:14",
+   "sec": 41354,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6e85159b788fb828daff2a62be4031481a3cd81f34c74b71bad7e8c18e4167e5",
+     "md5": "e61aee873410773ee289e0f15fb93b95",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC38B41D763570A32E01BCE1D3281438",
+   "group": 1,
+   "time": "11:29:15",
+   "sec": 41355,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6e85159b788fb828daff2a62be4031481a3cd81f34c74b71bad7e8c18e4167e5",
+     "md5": "e61aee873410773ee289e0f15fb93b95",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAED01ECFE53330A497BC5C34DEF49B",
+   "group": 2,
+   "time": "11:29:15",
+   "sec": 41355,
+   "sender": "m:458935bf01",
+   "text": "عندي هاي الهزازه بتصير كرسي اكل وبتصير تخت للهز حالتها ممتازه بدها شوية تنظيف معها من فوق العاب للي معنيه تبعث فقط رسالة بديش اتصالات .\nرهط متحام خمسه\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0a189e460813e3d5"
+   ]
+  },
+  {
+   "id": "ACA02BB03356E4A93CF36D1C1221D777",
+   "group": 6,
+   "time": "11:29:15",
+   "sec": 41355,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6e85159b788fb828daff2a62be4031481a3cd81f34c74b71bad7e8c18e4167e5",
+     "md5": "e61aee873410773ee289e0f15fb93b95",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA7370EB1580E6D9FEC7DEAE959D6F9",
+   "group": 3,
+   "time": "11:29:16",
+   "sec": 41356,
+   "sender": "m:458935bf01",
+   "text": "عندي هاي الهزازه بتصير كرسي اكل وبتصير تخت للهز حالتها ممتازه بدها شوية تنظيف معها من فوق العاب للي معنيه تبعث فقط رسالة بديش اتصالات .\nرهط متحام خمسه\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0a189e460813e3d5"
+   ]
+  },
+  {
+   "id": "ACA428B7C589ABC64995B55CAF1ECC8C",
+   "group": 4,
+   "time": "11:29:16",
+   "sec": 41356,
+   "sender": "m:458935bf01",
+   "text": "عندي هاي الهزازه بتصير كرسي اكل وبتصير تخت للهز حالتها ممتازه بدها شوية تنظيف معها من فوق العاب للي معنيه تبعث فقط رسالة بديش اتصالات .\nرهط متحام خمسه\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0a189e460813e3d5"
+   ]
+  },
+  {
+   "id": "ACFE9FDC7E832B7A9106B597105EC91E",
+   "group": 6,
+   "time": "11:29:16",
+   "sec": 41356,
+   "sender": "m:458935bf01",
+   "text": "عندي هاي الهزازه بتصير كرسي اكل وبتصير تخت للهز حالتها ممتازه بدها شوية تنظيف معها من فوق العاب للي معنيه تبعث فقط رسالة بديش اتصالات .\nرهط متحام خمسه\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0a189e460813e3d5"
+   ]
+  },
+  {
+   "id": "AC5A9293FEE8134689A10DAF2C9F7C66",
+   "group": 1,
+   "time": "11:29:17",
+   "sec": 41357,
+   "sender": "m:458935bf01",
+   "text": "عندي هاي الهزازه بتصير كرسي اكل وبتصير تخت للهز حالتها ممتازه بدها شوية تنظيف معها من فوق العاب للي معنيه تبعث فقط رسالة بديش اتصالات .\nرهط متحام خمسه\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0a189e460813e3d5"
+   ]
+  },
+  {
+   "id": "AC895DAB0B3339AEC08534AC09EA3E0E",
+   "group": 5,
+   "time": "11:29:23",
+   "sec": 41363,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6e85159b788fb828daff2a62be4031481a3cd81f34c74b71bad7e8c18e4167e5",
+     "md5": "e61aee873410773ee289e0f15fb93b95",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA664C780D36CCD7EDCEB37514146AD",
+   "group": 5,
+   "time": "11:29:24",
+   "sec": 41364,
+   "sender": "m:458935bf01",
+   "text": "عندي هاي الهزازه بتصير كرسي اكل وبتصير تخت للهز حالتها ممتازه بدها شوية تنظيف معها من فوق العاب للي معنيه تبعث فقط رسالة بديش اتصالات .\nرهط متحام خمسه\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0a189e460813e3d5"
+   ]
+  },
+  {
+   "id": "AC69E0236C51CAB399FA5B532B8D8F80",
+   "group": 5,
+   "time": "11:47:34",
+   "sec": 42454,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAFAB7B3D11FF55F45A7D287263467E",
+   "group": 1,
+   "time": "11:47:41",
+   "sec": 42461,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC88ED87E32CBB9766B030F52C6B0CD4",
+   "group": 2,
+   "time": "11:47:52",
+   "sec": 42472,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACEE1D4C82E46FFF50EE4457BCE95129",
+   "group": 3,
+   "time": "11:48:03",
+   "sec": 42483,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC20BF1F1E6DE6FC350A57B7A72DC864",
+   "group": 4,
+   "time": "11:48:06",
+   "sec": 42486,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC30C6300E15F3FAA1CCEA7330A2D441",
+   "group": 6,
+   "time": "11:48:15",
+   "sec": 42495,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  }
+ ],
  "events": [
   {
    "type": "left",
@@ -42,6 +289,26 @@
    "count": 1,
    "whoHashes": [
     "0ab57ff8ec490a93"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-13T09:30:09.648Z",
+   "time": "11:30:09",
+   "count": 1,
+   "whoHashes": [
+    "21dd4a4840e27734"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-13T09:38:13.164Z",
+   "time": "11:38:13",
+   "count": 1,
+   "whoHashes": [
+    "b6e51d584408fc55"
    ]
   }
  ]
