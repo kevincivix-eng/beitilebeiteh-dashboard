@@ -620,6 +620,36 @@
    "whoHashes": [
     "6e199fd776c49c09"
    ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-13T12:15:43.118Z",
+   "time": "14:15:43",
+   "count": 1,
+   "whoHashes": [
+    "fbbe13df900f9fd0"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-13T12:25:12.764Z",
+   "time": "14:25:12",
+   "count": 1,
+   "whoHashes": [
+    "bfa69b9bee603588"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-13T12:43:51.590Z",
+   "time": "14:43:51",
+   "count": 1,
+   "whoHashes": [
+    "4c15a75ccd815dad"
+   ]
   }
  ]
 }
