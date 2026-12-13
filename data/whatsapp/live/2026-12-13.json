@@ -248,6 +248,296 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "ACA866B0452FF6EAE12823705D326538",
+   "group": 6,
+   "time": "12:51:09",
+   "sec": 46269,
+   "sender": "m:458935bf01",
+   "text": "لبس محير مظيف وجديد للي معنيه .. ما بحجز الجديه تتفظل",
+   "media": [
+    {
+     "sha256": "7f2e0cd83ee48206dd9657f0f9473454c96eb61b715b53c7dcb9f835becf500e",
+     "md5": "0b3e54d24ca249e49c69bd4d3c4beb78",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6D734E80AA48612B335D4BEF4738C6",
+   "group": 6,
+   "time": "12:51:10",
+   "sec": 46270,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "94c2ffc052176c8f"
+   ]
+  },
+  {
+   "id": "AC328DA150D89391C963EE6EAFB65740",
+   "group": 6,
+   "time": "12:51:10",
+   "sec": 46270,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cd2d66330fc4e2a09146e08239fe359ddfe7f72efe01ae99766875a9ed1e88c7",
+     "md5": "9b8385c42679f798cc0b18a74080f599",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC710403F5E4845D156687C58C86F6CE",
+   "group": 6,
+   "time": "12:51:11",
+   "sec": 46271,
+   "sender": "m:458935bf01",
+   "text": "عرعره \nابو جامع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC0053EA5101FCD493801DEE06A623F5",
+   "group": 2,
+   "time": "12:51:28",
+   "sec": 46288,
+   "sender": "m:458935bf01",
+   "text": "لبس محير مظيف وجديد للي معنيه .. ما بحجز الجديه تتفظل",
+   "media": [
+    {
+     "sha256": "7f2e0cd83ee48206dd9657f0f9473454c96eb61b715b53c7dcb9f835becf500e",
+     "md5": "0b3e54d24ca249e49c69bd4d3c4beb78",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC79A144D188F9F8D19CE8F3D27EFB82",
+   "group": 2,
+   "time": "12:51:29",
+   "sec": 46289,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "94c2ffc052176c8f"
+   ]
+  },
+  {
+   "id": "ACA6FB62435D9C77440FCA2AECC8DFB2",
+   "group": 2,
+   "time": "12:51:29",
+   "sec": 46289,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cd2d66330fc4e2a09146e08239fe359ddfe7f72efe01ae99766875a9ed1e88c7",
+     "md5": "9b8385c42679f798cc0b18a74080f599",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3470974E715F5D0CD89E63C9C2C2F0",
+   "group": 2,
+   "time": "12:51:30",
+   "sec": 46290,
+   "sender": "m:458935bf01",
+   "text": "عرعره \nابو جامع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC945FA488C7E782003F6AC9D7B29CF1",
+   "group": 3,
+   "time": "12:51:41",
+   "sec": 46301,
+   "sender": "m:458935bf01",
+   "text": "لبس محير مظيف وجديد للي معنيه .. ما بحجز الجديه تتفظل",
+   "media": [
+    {
+     "sha256": "7f2e0cd83ee48206dd9657f0f9473454c96eb61b715b53c7dcb9f835becf500e",
+     "md5": "0b3e54d24ca249e49c69bd4d3c4beb78",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAC2FA1D96C2DA592B2F5CA8B1DD157",
+   "group": 3,
+   "time": "12:51:42",
+   "sec": 46302,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "94c2ffc052176c8f"
+   ]
+  },
+  {
+   "id": "AC3127723CEEA6B7A17BE426C60F84B0",
+   "group": 3,
+   "time": "12:51:42",
+   "sec": 46302,
+   "sender": "m:458935bf01",
+   "text": "عرعره \nابو جامع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACEA83369E0D9EAA4DC482966397A096",
+   "group": 3,
+   "time": "12:51:42",
+   "sec": 46302,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cd2d66330fc4e2a09146e08239fe359ddfe7f72efe01ae99766875a9ed1e88c7",
+     "md5": "9b8385c42679f798cc0b18a74080f599",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC09816B550DBA4270227CFD329F91C7",
+   "group": 4,
+   "time": "12:51:58",
+   "sec": 46318,
+   "sender": "m:458935bf01",
+   "text": "لبس محير مظيف وجديد للي معنيه .. ما بحجز الجديه تتفظل",
+   "media": [
+    {
+     "sha256": "7f2e0cd83ee48206dd9657f0f9473454c96eb61b715b53c7dcb9f835becf500e",
+     "md5": "0b3e54d24ca249e49c69bd4d3c4beb78",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC4D8E71055852CF70360904D1755F15",
+   "group": 4,
+   "time": "12:51:59",
+   "sec": 46319,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "94c2ffc052176c8f"
+   ]
+  },
+  {
+   "id": "AC264BF21BC2B6DD22489E25A9627928",
+   "group": 4,
+   "time": "12:51:59",
+   "sec": 46319,
+   "sender": "m:458935bf01",
+   "text": "عرعره \nابو جامع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC75FE609E556AA013726F086FDCB37D",
+   "group": 4,
+   "time": "12:51:59",
+   "sec": 46319,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cd2d66330fc4e2a09146e08239fe359ddfe7f72efe01ae99766875a9ed1e88c7",
+     "md5": "9b8385c42679f798cc0b18a74080f599",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC32F05A6E35FC42054031A163857038",
+   "group": 4,
+   "time": "12:52:09",
+   "sec": 46329,
+   "sender": "m:458935bf01",
+   "text": "لبس محير مظيف وجديد للي معنيه .. ما بحجز الجديه تتفظل",
+   "media": [
+    {
+     "sha256": "7f2e0cd83ee48206dd9657f0f9473454c96eb61b715b53c7dcb9f835becf500e",
+     "md5": "0b3e54d24ca249e49c69bd4d3c4beb78",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2E80096BE3B4CC750E2B65E8AEA229",
+   "group": 4,
+   "time": "12:52:09",
+   "sec": 46329,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cd2d66330fc4e2a09146e08239fe359ddfe7f72efe01ae99766875a9ed1e88c7",
+     "md5": "9b8385c42679f798cc0b18a74080f599",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF08701A7765891325BDD097FDA1697",
+   "group": 4,
+   "time": "12:52:10",
+   "sec": 46330,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "94c2ffc052176c8f"
+   ]
+  },
+  {
+   "id": "ACC3C8AE2092D512B856F3B107AB8AFC",
+   "group": 4,
+   "time": "12:52:10",
+   "sec": 46330,
+   "sender": "m:458935bf01",
+   "text": "عرعره \nابو جامع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -309,6 +599,16 @@
    "count": 1,
    "whoHashes": [
     "b6e51d584408fc55"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-13T10:10:48.979Z",
+   "time": "12:10:48",
+   "count": 1,
+   "whoHashes": [
+    "6e634336fb66693b"
    ]
   }
  ]
