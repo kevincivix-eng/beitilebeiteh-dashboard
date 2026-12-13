@@ -1,161 +1,161 @@
 {
  "note": "נפח לפי עיר מוצא — איחוד ההיסטוריה (Airtable) עם הנתונים החדשים (וואטסאפ)",
- "overlapWarning": "חפיפת תקופות: היסטוריה עד 2026-W36, חדש מ-2026-W23",
+ "overlapWarning": "חפיפת תקופות: היסטוריה עד 2026-W48, חדש מ-2026-W23",
  "periods": {
-  "old": "… → 2026-W36",
+  "old": "… → 2026-W48",
   "new": "2026-W23 → …"
  },
  "cities": [
   {
    "name": "ערערה בנגב",
    "old": {
-    "deliveries": 1081,
-    "items": 8084,
-    "ton": 97.46
+    "deliveries": 1180,
+    "items": 8178,
+    "ton": 99.48
    },
    "new": {
-    "deliveries": 268,
-    "items": 378,
-    "ton": 6.94
+    "deliveries": 277,
+    "items": 389,
+    "ton": 7.33
    },
    "total": {
-    "deliveries": 1349,
-    "items": 8462,
-    "ton": 104.4
+    "deliveries": 1457,
+    "items": 8567,
+    "ton": 106.81
    }
   },
   {
    "name": "רהט",
    "old": {
-    "deliveries": 480,
-    "items": 1246,
-    "ton": 20.54
+    "deliveries": 645,
+    "items": 1360,
+    "ton": 23.98
    },
    "new": {
-    "deliveries": 569,
-    "items": 795,
-    "ton": 16.41
+    "deliveries": 597,
+    "items": 841,
+    "ton": 17.28
    },
    "total": {
-    "deliveries": 1049,
-    "items": 2041,
-    "ton": 36.95
-   }
-  },
-  {
-   "name": "חורה",
-   "old": {
-    "deliveries": 137,
-    "items": 1047,
-    "ton": 9.44
-   },
-   "new": {
-    "deliveries": 77,
-    "items": 140,
-    "ton": 3.07
-   },
-   "total": {
-    "deliveries": 214,
-    "items": 1187,
-    "ton": 12.51
+    "deliveries": 1242,
+    "items": 2201,
+    "ton": 41.26
    }
   },
   {
    "name": "אחר",
    "old": {
-    "deliveries": 247,
-    "items": 422,
-    "ton": 6.32
+    "deliveries": 596,
+    "items": 809,
+    "ton": 15.27
    },
    "new": {
-    "deliveries": 592,
-    "items": 740,
-    "ton": 14.46
+    "deliveries": 604,
+    "items": 753,
+    "ton": 14.7
    },
    "total": {
-    "deliveries": 839,
-    "items": 1162,
-    "ton": 20.78
+    "deliveries": 1200,
+    "items": 1562,
+    "ton": 29.97
+   }
+  },
+  {
+   "name": "חורה",
+   "old": {
+    "deliveries": 155,
+    "items": 1065,
+    "ton": 9.99
+   },
+   "new": {
+    "deliveries": 81,
+    "items": 154,
+    "ton": 3.17
+   },
+   "total": {
+    "deliveries": 236,
+    "items": 1219,
+    "ton": 13.16
    }
   },
   {
    "name": "כסיפה",
    "old": {
-    "deliveries": 119,
-    "items": 599,
-    "ton": 8.09
+    "deliveries": 157,
+    "items": 624,
+    "ton": 8.83
    },
    "new": {
-    "deliveries": 93,
-    "items": 125,
-    "ton": 2.26
+    "deliveries": 98,
+    "items": 133,
+    "ton": 2.52
    },
    "total": {
-    "deliveries": 212,
-    "items": 724,
-    "ton": 10.35
+    "deliveries": 255,
+    "items": 757,
+    "ton": 11.35
    }
   },
   {
    "name": "תל שבע",
    "old": {
-    "deliveries": 131,
-    "items": 463,
-    "ton": 7.13
+    "deliveries": 172,
+    "items": 467,
+    "ton": 7.75
    },
    "new": {
-    "deliveries": 137,
-    "items": 197,
-    "ton": 3.59
+    "deliveries": 147,
+    "items": 209,
+    "ton": 3.8
    },
    "total": {
-    "deliveries": 268,
-    "items": 660,
-    "ton": 10.72
+    "deliveries": 319,
+    "items": 676,
+    "ton": 11.55
    }
   },
   {
    "name": "לקיה",
    "old": {
-    "deliveries": 89,
-    "items": 304,
-    "ton": 4.03
+    "deliveries": 128,
+    "items": 352,
+    "ton": 5.41
    },
    "new": {
-    "deliveries": 105,
-    "items": 149,
-    "ton": 3.18
+    "deliveries": 113,
+    "items": 164,
+    "ton": 3.25
    },
    "total": {
-    "deliveries": 194,
-    "items": 453,
-    "ton": 7.21
+    "deliveries": 241,
+    "items": 516,
+    "ton": 8.66
    }
   },
   {
    "name": "שגב שלום",
    "old": {
-    "deliveries": 68,
-    "items": 316,
-    "ton": 4.34
+    "deliveries": 111,
+    "items": 367,
+    "ton": 5.25
    },
    "new": {
-    "deliveries": 84,
-    "items": 108,
-    "ton": 1.89
+    "deliveries": 87,
+    "items": 112,
+    "ton": 1.93
    },
    "total": {
-    "deliveries": 152,
-    "items": 424,
-    "ton": 6.23
+    "deliveries": 198,
+    "items": 479,
+    "ton": 7.18
    }
   },
   {
    "name": "נווה מדבר",
    "old": {
     "deliveries": 31,
-    "items": 147,
-    "ton": 1.93
+    "items": 149,
+    "ton": 2.03
    },
    "new": {
     "deliveries": 8,
@@ -164,8 +164,8 @@
    },
    "total": {
     "deliveries": 39,
-    "items": 158,
-    "ton": 2.19
+    "items": 160,
+    "ton": 2.29
    }
   },
   {
@@ -189,45 +189,45 @@
   {
    "name": "ערד",
    "old": {
-    "deliveries": 9,
-    "items": 28,
-    "ton": 0.54
+    "deliveries": 14,
+    "items": 32,
+    "ton": 0.57
    },
    "new": {
-    "deliveries": 11,
-    "items": 15,
-    "ton": 0.33
+    "deliveries": 12,
+    "items": 16,
+    "ton": 0.34
    },
    "total": {
-    "deliveries": 20,
-    "items": 43,
-    "ton": 0.87
+    "deliveries": 26,
+    "items": 48,
+    "ton": 0.91
    }
   },
   {
    "name": "באר שבע",
    "old": {
-    "deliveries": 13,
-    "items": 28,
-    "ton": 0.99
+    "deliveries": 15,
+    "items": 29,
+    "ton": 1.43
    },
    "new": {
-    "deliveries": 8,
-    "items": 8,
-    "ton": 0.56
+    "deliveries": 10,
+    "items": 10,
+    "ton": 0.59
    },
    "total": {
-    "deliveries": 21,
-    "items": 36,
-    "ton": 1.55
+    "deliveries": 25,
+    "items": 39,
+    "ton": 2.02
    }
   },
   {
    "name": "להבים",
    "old": {
-    "deliveries": 2,
-    "items": 9,
-    "ton": 0.14
+    "deliveries": 3,
+    "items": 12,
+    "ton": 0.16
    },
    "new": {
     "deliveries": 2,
@@ -235,9 +235,27 @@
     "ton": 0.03
    },
    "total": {
+    "deliveries": 5,
+    "items": 16,
+    "ton": 0.19
+   }
+  },
+  {
+   "name": "חברון",
+   "old": {
+    "deliveries": 2,
+    "items": 3,
+    "ton": 0.06
+   },
+   "new": {
+    "deliveries": 2,
+    "items": 3,
+    "ton": 0.06
+   },
+   "total": {
     "deliveries": 4,
-    "items": 13,
-    "ton": 0.17
+    "items": 6,
+    "ton": 0.12
    }
   },
   {
@@ -255,24 +273,6 @@
    "total": {
     "deliveries": 4,
     "items": 6,
-    "ton": 0.06
-   }
-  },
-  {
-   "name": "חברון",
-   "old": {
-    "deliveries": 0,
-    "items": 0,
-    "ton": 0
-   },
-   "new": {
-    "deliveries": 2,
-    "items": 3,
-    "ton": 0.06
-   },
-   "total": {
-    "deliveries": 2,
-    "items": 3,
     "ton": 0.06
    }
   }

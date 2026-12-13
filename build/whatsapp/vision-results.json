@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-29T12:59:51.204682+02:00",
+ "generated": "2026-12-13T09:33:33.322Z",
  "note": "Keyed by the representative photo filename, which survives re-clustering.",
- "count": 978,
+ "count": 1012,
  "results": {
   "00000059-PHOTO-2026-06-08-13-39-35.jpg": {
    "items": [
@@ -7635,6 +7635,298 @@
    "items": [
     {
      "nameHe": "מקרר",
+     "qty": 1
+    }
+   ]
+  },
+  "919845f0cf7d6f1c8f8fee9e4b526400a3295f3ea75a0eb0f52010499c2025de.jpg": {
+   "items": [],
+   "notAnItem": true
+  },
+  "348ccdc51f53f2d0aeb2a58529b304227adaa51e2fad5d82aed383187e0f80c3.jpg": {
+   "items": [],
+   "notAnItem": true
+  },
+  "74937b01a37a0a17a417d13ad4a8180f4df47f4a66990e6fd7d941d87a649770.webp": {
+   "items": [],
+   "notAnItem": true
+  },
+  "5d0c09079a5a8548fa4d4d9edfd00e871dc636a047eab3a327226f2743e7e5c9.jpg": {
+   "items": [
+    {
+     "nameHe": "מקרר",
+     "qty": 1
+    }
+   ]
+  },
+  "9eefc9bcd26fecc3fefc076d0898219dac946dd2156fb2a6d1c01e6adbff94b4.jpg": {
+   "items": [
+    {
+     "nameHe": "מקרר",
+     "qty": 1
+    }
+   ]
+  },
+  "e78ff5ceb8537eb2c1d47c0823bfd3a55d80d5d990877e1286eb781e71678f31.jpg": {
+   "items": [
+    {
+     "nameHe": "תיק בית ספר",
+     "qty": 1
+    },
+    {
+     "nameHe": "מזרן לישיבה",
+     "qty": 7
+    },
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 25
+    }
+   ]
+  },
+  "e341fc936a0bc2759089675cea97b53b75d1d1051c36a9b1fb829dcda02370cc.jpg": {
+   "items": [
+    {
+     "nameHe": "ציוד רפואי",
+     "qty": 2
+    }
+   ]
+  },
+  "ff31ec43885cd1c5902d6086296fcc8b109c3191325b496c9a20cb91d1ec4b1d.jpg": {
+   "items": [
+    {
+     "nameHe": "אלוורה",
+     "qty": 1
+    }
+   ]
+  },
+  "2b74a91ee6d1a30b059e9c878d9dde22bccc42cfc40ba395249cec528c2e4c0c.jpg": {
+   "items": [
+    {
+     "nameHe": "שמיכה",
+     "qty": 1
+    }
+   ]
+  },
+  "844cb8cf6057f5a8e3bdff757993afa2b4550a9cb40a24515d1bab3d2588544b.jpg": {
+   "items": [
+    {
+     "nameHe": "קולט אדים",
+     "qty": 1
+    }
+   ]
+  },
+  "dbeabca4370528bcbdd20e9643e799b1c8bbed697886488657e4bed8afff66db.jpg": {
+   "items": [
+    {
+     "nameHe": "סטים של כלי מטבח וכלי בישול - צלחות, כוסות, סירים, וכו",
+     "qty": 32
+    }
+   ]
+  },
+  "cd7e2ae1fd67586736c82fb74fd2425ea0cbc305a93ba792575e21296dec4354.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 4
+    }
+   ]
+  },
+  "f6b5af58fe26cc6c6452541e5f46bfececb45818707ea292beef68c10027d7ea.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 6
+    },
+    {
+     "nameHe": "תיקים לנשים",
+     "qty": 1
+    }
+   ]
+  },
+  "5325ed46230d39681eafa23f565d95fb1c4dfa705b1fded5f15067ad0c4f806f.jpg": {
+   "items": [
+    {
+     "nameHe": "כלוב להובלת חיית מחמד",
+     "qty": 1
+    }
+   ]
+  },
+  "7238cfaf8a4761d243f5f8a64a251d7f875608746912ae189000434d35853d7f.jpg": {
+   "items": [
+    {
+     "nameHe": "תיקים לנשים",
+     "qty": 12
+    },
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 2
+    }
+   ]
+  },
+  "3a0fec1707b03af668413985c27f1926735fcff672b427558e38ef2b314a03c9.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 9
+    }
+   ]
+  },
+  "afd4303085e5726fa6c224a464d298d5b5e634742f292ecbfc970866b75a3516.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 4
+    }
+   ]
+  },
+  "7b2b15e48a7a761a4af83dae8a137cb51991849766e73592003890ad37cf059a.jpg": {
+   "items": [
+    {
+     "nameHe": "מטרנה לתינוק",
+     "qty": 1
+    }
+   ]
+  },
+  "fd2c530bb383345c3a4eff11c2de1c4ff9b15f1535cd341a192a98ac3da647d3.jpg": {
+   "items": [
+    {
+     "nameHe": "בסיס מיטה",
+     "qty": 1
+    }
+   ]
+  },
+  "d3ac0f72b0504c49e833e65eccecab8d0502d48678b4c982c26a0df37d92c81e.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 10
+    }
+   ]
+  },
+  "498abc7725fef729580828615a986134980a79df7f1a2542bc02038e7e5a8579.jpg": {
+   "items": [
+    {
+     "nameHe": "מיטה",
+     "qty": 1
+    }
+   ]
+  },
+  "a5bca61827ba89538793af6c59e93ab50db019c2c5a77e7c11dcb677bc15bc84.jpg": {
+   "items": [
+    {
+     "nameHe": "ארון בגדים",
+     "qty": 1
+    }
+   ]
+  },
+  "108c988993d09d574d5f7127cc04627f96342281a0f3fe43472ada170f962a79.jpg": {
+   "items": [
+    {
+     "nameHe": "כורסה",
+     "qty": 1
+    }
+   ]
+  },
+  "e0c6c2865fa26fa4841695af0a5345de102a18ace5df28c8f9f674b9fa403df0.jpg": {
+   "items": [
+    {
+     "nameHe": "תיק בית ספר",
+     "qty": 7
+    },
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 2
+    }
+   ]
+  },
+  "e1a40bcf8785dd01b0443b76ae5d1b58a884a136252fbdd73f92e80e664a0889.jpg": {
+   "items": [
+    {
+     "nameHe": "סט ספות",
+     "qty": 1
+    }
+   ]
+  },
+  "97a9d49934b85ba6adeed946e74d311aa0f9a552e8e4247234f24b2f8229e418.jpg": {
+   "items": [
+    {
+     "nameHe": "מיטה זוגית",
+     "qty": 1
+    },
+    {
+     "nameHe": "שידת מיטה",
+     "qty": 2
+    }
+   ]
+  },
+  "14c7aa9fda985f125f3af3634841ac502afbcc03b59e454256a041fa5e9fc79a.jpg": {
+   "items": [
+    {
+     "nameHe": "עגלת תינוק",
+     "qty": 1
+    }
+   ]
+  },
+  "8808555203abe0325d5c0823009b6f8de38561c02b5569dfe89e924b86f642aa.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 100
+    }
+   ]
+  },
+  "d60e892441577a6584418cfb84d999e440e6baf0c995ead0ff0252d03c7adf7b.jpg": {
+   "items": [
+    {
+     "nameHe": "מיטת תינוק",
+     "qty": 1
+    }
+   ]
+  },
+  "831e6c20152ecaed79a7617c4cd4e4e3922653da48d7b937e90a05b0e074b6ff.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 20
+    },
+    {
+     "nameHe": "תיקים לנשים",
+     "qty": 2
+    }
+   ]
+  },
+  "acbcf8d6cadc07d8e22b42558ea45945deb04cb2ea72e123c9d64edde036c0eb.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית בגדים",
+     "qty": 50
+    }
+   ]
+  },
+  "9d8904115778e1b49317478e9bd54ac596ab92cea1a510bb8a9b02a3dcd454f4.jpg": {
+   "items": [
+    {
+     "nameHe": "שקית נעלים",
+     "qty": 18
+    }
+   ]
+  },
+  "3c3ac03a46f5d2a41ff04271ab01737d7fc4301e480e1a367ad7b9c2e7b3457c.jpg": {
+   "items": [
+    {
+     "nameHe": "מיטה",
+     "qty": 2
+    },
+    {
+     "nameHe": "שידת מיטה",
+     "qty": 2
+    }
+   ]
+  },
+  "35cc3905f6a0e39142e9aec3e8b16ab130ef6f1feb606ccf130a8178c448ee24.jpg": {
+   "items": [
+    {
+     "nameHe": "כיסא בטיחות לרכב",
      "qty": 1
     }
    ]

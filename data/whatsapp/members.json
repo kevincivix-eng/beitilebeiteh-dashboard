@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-29T12:39:25.749Z",
+ "generated": "2026-12-13T09:34:09.108Z",
  "note": "Counted from the chat exports. Only covers days inside each chat's own window — see coverage.",
  "totals": {
-  "joined": 13753,
-  "left": 9072,
+  "joined": 13871,
+  "left": 9198,
   "undatedJoined": 15,
   "undatedLeft": 0
  },
@@ -5425,15 +5425,208 @@
   },
   {
    "date": "2026-11-29",
-   "joined": 3,
-   "left": 6,
-   "cumulative": 13753,
+   "joined": 12,
+   "left": 10,
+   "cumulative": 13762,
    "groups": [
     1,
     2,
     5,
     6,
     7
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-11-30",
+   "joined": 3,
+   "left": 10,
+   "cumulative": 13765,
+   "groups": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-01",
+   "joined": 17,
+   "left": 6,
+   "cumulative": 13782,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-02",
+   "joined": 1,
+   "left": 6,
+   "cumulative": 13783,
+   "groups": [
+    1,
+    4,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-03",
+   "joined": 9,
+   "left": 9,
+   "cumulative": 13792,
+   "groups": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-04",
+   "joined": 14,
+   "left": 13,
+   "cumulative": 13806,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-05",
+   "joined": 2,
+   "left": 4,
+   "cumulative": 13808,
+   "groups": [
+    1,
+    2,
+    3
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-06",
+   "joined": 35,
+   "left": 18,
+   "cumulative": 13843,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-07",
+   "joined": 5,
+   "left": 14,
+   "cumulative": 13848,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-08",
+   "joined": 0,
+   "left": 5,
+   "cumulative": 13848,
+   "groups": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-09",
+   "joined": 3,
+   "left": 6,
+   "cumulative": 13851,
+   "groups": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-10",
+   "joined": 1,
+   "left": 4,
+   "cumulative": 13852,
+   "groups": [
+    1,
+    4,
+    5,
+    7
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-11",
+   "joined": 0,
+   "left": 15,
+   "cumulative": 13852,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-12",
+   "joined": 19,
+   "left": 8,
+   "cumulative": 13871,
+   "groups": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "live": true
+  },
+  {
+   "date": "2026-12-13",
+   "joined": 0,
+   "left": 4,
+   "cumulative": 13871,
+   "groups": [
+    2,
+    3,
+    6
    ],
    "live": true
   }

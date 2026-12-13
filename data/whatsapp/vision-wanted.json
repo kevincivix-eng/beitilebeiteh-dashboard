@@ -1,21 +1,7 @@
 {
- "generated": "2026-11-29T11:07:34.941Z",
+ "generated": "2026-12-13T09:34:03.215Z",
  "note": "Photos the live collector holds that the parser needs to identify. Fetched by the phone; contains hashes only.",
- "count": 1,
- "files": [
-  "777c871459c6fc9f1d10c36780bcb96992a889f4d22fd9c4b185a1f966068437.jpg"
- ],
- "data": [
-  {
-   "id": "wa-2026-11-21-124340-2",
-   "date": "2026-11-21",
-   "city": "תל שבע",
-   "mediaCount": 1,
-   "text": "",
-   "file": "777c871459c6fc9f1d10c36780bcb96992a889f4d22fd9c4b185a1f966068437.jpg",
-   "alternates": [
-    "7f1a3028e77881e6cbdbcf49881df4f789eef094aa188d5309266ce559d487b4.jpg"
-   ]
-  }
- ]
+ "count": 0,
+ "files": [],
+ "data": []
 }
