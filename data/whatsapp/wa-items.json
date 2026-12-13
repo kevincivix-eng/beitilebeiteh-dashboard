@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T09:34:09.033Z",
+ "generated": "2026-12-13T09:44:53.700Z",
  "count": 2040,
  "data": [
   {
@@ -56798,12 +56798,12 @@
      "nameHe": "כורסה",
      "qty": 2,
      "source": "vision",
-     "category": "אחר",
-     "unitKg": null,
+     "category": "רהיטים",
+     "unitKg": 30,
      "countsObjects": false,
      "objectLabel": null,
      "units": 2,
-     "weightKg": null,
+     "weightKg": 60,
      "weightEstimated": true
     }
    ],
@@ -81401,12 +81401,12 @@
      "nameHe": "קולט אדים",
      "qty": 1,
      "source": "vision",
-     "category": "אחר",
-     "unitKg": null,
+     "category": "אלקטרוניקה",
+     "unitKg": 10,
      "countsObjects": false,
      "objectLabel": null,
      "units": 1,
-     "weightKg": null,
+     "weightKg": 10,
      "weightEstimated": true
     }
    ],
@@ -82648,12 +82648,12 @@
      "nameHe": "קולט אדים",
      "qty": 1,
      "source": "vision",
-     "category": "אחר",
-     "unitKg": null,
+     "category": "אלקטרוניקה",
+     "unitKg": 10,
      "countsObjects": false,
      "objectLabel": null,
      "units": 1,
-     "weightKg": null,
+     "weightKg": 10,
      "weightEstimated": true
     }
    ],
@@ -85420,12 +85420,12 @@
      "nameHe": "קולט אדים",
      "qty": 1,
      "source": "vision",
-     "category": "אחר",
-     "unitKg": null,
+     "category": "אלקטרוניקה",
+     "unitKg": 10,
      "countsObjects": false,
      "objectLabel": null,
      "units": 1,
-     "weightKg": null,
+     "weightKg": 10,
      "weightEstimated": true
     }
    ],
@@ -86396,12 +86396,12 @@
      "nameHe": "קולט אדים",
      "qty": 1,
      "source": "vision",
-     "category": "אחר",
-     "unitKg": null,
+     "category": "אלקטרוניקה",
+     "unitKg": 10,
      "countsObjects": false,
      "objectLabel": null,
      "units": 1,
-     "weightKg": null,
+     "weightKg": 10,
      "weightEstimated": true
     }
    ],
@@ -86695,12 +86695,12 @@
      "nameHe": "כלוב להובלת חיית מחמד",
      "qty": 1,
      "source": "vision",
-     "category": "אחר",
-     "unitKg": null,
+     "category": "ציוד כללי לבית",
+     "unitKg": 3,
      "countsObjects": false,
      "objectLabel": null,
      "units": 1,
-     "weightKg": null,
+     "weightKg": 3,
      "weightEstimated": true
     }
    ],
@@ -87940,12 +87940,12 @@
      "nameHe": "כורסה",
      "qty": 1,
      "source": "vision",
-     "category": "אחר",
-     "unitKg": null,
+     "category": "רהיטים",
+     "unitKg": 30,
      "countsObjects": false,
      "objectLabel": null,
      "units": 1,
-     "weightKg": null,
+     "weightKg": 30,
      "weightEstimated": true
     }
    ],

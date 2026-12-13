@@ -6,8 +6,8 @@
  },
  "deliveries": 2040,
  "items": 2802,
- "weightTon": 55.29,
- "weightEstimatedTon": 0,
+ "weightTon": 55.42,
+ "weightEstimatedTon": 0.13,
  "weightEstimatedPct": 0,
  "unidentifiedListings": 153,
  "unidentifiedPct": 8,
@@ -18,7 +18,7 @@
    "out": {
     "deliveries": 113,
     "items": 164,
-    "weightTon": 3.25,
+    "weightTon": 3.28,
     "unidentified": 9
    }
   },
@@ -34,7 +34,7 @@
    "out": {
     "deliveries": 604,
     "items": 753,
-    "weightTon": 14.7,
+    "weightTon": 14.78,
     "unidentified": 65
    }
   },
@@ -42,7 +42,7 @@
    "out": {
     "deliveries": 277,
     "items": 389,
-    "weightTon": 7.33,
+    "weightTon": 7.34,
     "unidentified": 14
    }
   },
@@ -66,7 +66,7 @@
    "out": {
     "deliveries": 597,
     "items": 841,
-    "weightTon": 17.28,
+    "weightTon": 17.29,
     "unidentified": 31
    }
   },
@@ -127,5 +127,5 @@
    }
   }
  },
- "updated": "2026-12-13T09:34:09.027Z"
+ "updated": "2026-12-13T09:44:53.695Z"
 }
