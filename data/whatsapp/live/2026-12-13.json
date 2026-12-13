@@ -1982,6 +1982,26 @@
    "whoHashes": [
     "87f65757cb2918e0"
    ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-13T19:34:56.808Z",
+   "time": "21:34:56",
+   "count": 1,
+   "whoHashes": [
+    "7583fb6388dc6cde"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-13T19:34:56.922Z",
+   "time": "21:34:56",
+   "count": 1,
+   "whoHashes": [
+    "d1dd89d56ae606dd"
+   ]
   }
  ]
 }
