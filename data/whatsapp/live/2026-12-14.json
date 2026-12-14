@@ -810,6 +810,36 @@
    "whoHashes": [
     "fde71ca099eaae9b"
    ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-14T20:37:14.200Z",
+   "time": "22:37:14",
+   "count": 1,
+   "whoHashes": [
+    "af1e99f57569473d"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-14T20:56:52.248Z",
+   "time": "22:56:52",
+   "count": 1,
+   "whoHashes": [
+    "ab920dfe9d3026da"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-14T20:58:10.843Z",
+   "time": "22:58:10",
+   "count": 1,
+   "whoHashes": [
+    "ab920dfe9d3026da"
+   ]
   }
  ]
 }
