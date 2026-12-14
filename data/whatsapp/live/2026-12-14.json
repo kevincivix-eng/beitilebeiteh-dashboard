@@ -262,6 +262,126 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A97BC5054904DDBD86B",
+   "group": 4,
+   "time": "15:29:11",
+   "sec": 55751,
+   "sender": "m:89ecf743f6",
+   "text": "عندي شنته أطفال ومخاد دتبرع فيهن رهط",
+   "media": [
+    {
+     "sha256": "9b0c8ba8afca8598bd1832b513751665828cb3a0aacf18c414b854a2bddf350a",
+     "md5": "235051c22bc0dc91f279ce4a1ba804a4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8D213FC4CE96F48819",
+   "group": 6,
+   "time": "15:29:12",
+   "sec": 55752,
+   "sender": "m:89ecf743f6",
+   "text": "عندي شنته أطفال ومخاد دتبرع فيهن رهط",
+   "media": [
+    {
+     "sha256": "9b0c8ba8afca8598bd1832b513751665828cb3a0aacf18c414b854a2bddf350a",
+     "md5": "235051c22bc0dc91f279ce4a1ba804a4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A95B1DFCDBB79B9A824",
+   "group": 1,
+   "time": "15:29:13",
+   "sec": 55753,
+   "sender": "m:89ecf743f6",
+   "text": "عندي شنته أطفال ومخاد دتبرع فيهن رهط",
+   "media": [
+    {
+     "sha256": "9b0c8ba8afca8598bd1832b513751665828cb3a0aacf18c414b854a2bddf350a",
+     "md5": "235051c22bc0dc91f279ce4a1ba804a4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A79CE2344A6E46B5401",
+   "group": 3,
+   "time": "15:29:13",
+   "sec": 55753,
+   "sender": "m:89ecf743f6",
+   "text": "عندي شنته أطفال ومخاد دتبرع فيهن رهط",
+   "media": [
+    {
+     "sha256": "9b0c8ba8afca8598bd1832b513751665828cb3a0aacf18c414b854a2bddf350a",
+     "md5": "235051c22bc0dc91f279ce4a1ba804a4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA31CC8BD896E9A928E",
+   "group": 4,
+   "time": "15:29:13",
+   "sec": 55753,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "3A990DF13EB6AC94A623",
+   "group": 6,
+   "time": "15:29:14",
+   "sec": 55754,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "3AD612B5C0C70B03FDF9",
+   "group": 1,
+   "time": "15:29:15",
+   "sec": 55755,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "3A6F8AABE4CFCA7D81E8",
+   "group": 3,
+   "time": "15:29:15",
+   "sec": 55755,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
   }
  ],
  "events": [
@@ -303,6 +423,16 @@
    "count": 1,
    "whoHashes": [
     "96e1fdef461aea38"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-14T13:57:13.223Z",
+   "time": "15:57:13",
+   "count": 1,
+   "whoHashes": [
+    "1b016aa6409dbdfd"
    ]
   }
  ]
