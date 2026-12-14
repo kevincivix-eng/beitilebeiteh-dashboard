@@ -382,6 +382,307 @@
    "phoneHashes": [
     "db9a6e4c2a3797ec"
    ]
+  },
+  {
+   "id": "ACE96719AC4FEE21CA55AFAD478ED55A",
+   "group": 5,
+   "time": "18:46:29",
+   "sec": 67589,
+   "sender": "m:458935bf01",
+   "text": "السلام عليك\nعرضي على المجموعه غساله شغاله بتسحب ميه وبطلع ميه بس ما بتلف الي ودها اياها  شبه جديده",
+   "media": [
+    {
+     "sha256": "d94c0732b66d330777a25b2f8e57b4a35095d582a5a80240022b0a8a96739d4b",
+     "md5": "86cb5696aaa0ba0ddc66a911a2be26ff",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC254F0B7E3D1345EB20A8B32EBA81A",
+   "group": 5,
+   "time": "18:46:30",
+   "sec": 67590,
+   "sender": "m:458935bf01",
+   "text": "من حوره بكره تجي تاخذها",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC19ED9924A1237C965708E9DFC6648C",
+   "group": 5,
+   "time": "18:46:30",
+   "sec": 67590,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "5b065e6087f21ea7"
+   ]
+  },
+  {
+   "id": "AC81E2B8703A3975F98702B4CC6B4483",
+   "group": 2,
+   "time": "18:46:31",
+   "sec": 67591,
+   "sender": "m:458935bf01",
+   "text": "السلام عليك\nعرضي على المجموعه غساله شغاله بتسحب ميه وبطلع ميه بس ما بتلف الي ودها اياها  شبه جديده",
+   "media": [
+    {
+     "sha256": "d94c0732b66d330777a25b2f8e57b4a35095d582a5a80240022b0a8a96739d4b",
+     "md5": "86cb5696aaa0ba0ddc66a911a2be26ff",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC13172C59A7AA8D9B150B1894AF08B5",
+   "group": 3,
+   "time": "18:46:31",
+   "sec": 67591,
+   "sender": "m:458935bf01",
+   "text": "السلام عليك\nعرضي على المجموعه غساله شغاله بتسحب ميه وبطلع ميه بس ما بتلف الي ودها اياها  شبه جديده",
+   "media": [
+    {
+     "sha256": "d94c0732b66d330777a25b2f8e57b4a35095d582a5a80240022b0a8a96739d4b",
+     "md5": "86cb5696aaa0ba0ddc66a911a2be26ff",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAF6A474F264405E4954DF2815CFC13",
+   "group": 2,
+   "time": "18:46:32",
+   "sec": 67592,
+   "sender": "m:458935bf01",
+   "text": "من حوره بكره تجي تاخذها",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDDD3E97AB8654BD0C276044AE3BF66",
+   "group": 3,
+   "time": "18:46:32",
+   "sec": 67592,
+   "sender": "m:458935bf01",
+   "text": "من حوره بكره تجي تاخذها",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC387A86E0E3FF302EEDC88F2A688348",
+   "group": 6,
+   "time": "18:46:32",
+   "sec": 67592,
+   "sender": "m:458935bf01",
+   "text": "السلام عليك\nعرضي على المجموعه غساله شغاله بتسحب ميه وبطلع ميه بس ما بتلف الي ودها اياها  شبه جديده",
+   "media": [
+    {
+     "sha256": "d94c0732b66d330777a25b2f8e57b4a35095d582a5a80240022b0a8a96739d4b",
+     "md5": "86cb5696aaa0ba0ddc66a911a2be26ff",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC9CAB02858CD16FDC0A1A107E185FAA",
+   "group": 6,
+   "time": "18:46:32",
+   "sec": 67592,
+   "sender": "m:458935bf01",
+   "text": "من حوره بكره تجي تاخذها",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC343087F22D36C8FDBA4590D2A4C862",
+   "group": 1,
+   "time": "18:46:33",
+   "sec": 67593,
+   "sender": "m:458935bf01",
+   "text": "السلام عليك\nعرضي على المجموعه غساله شغاله بتسحب ميه وبطلع ميه بس ما بتلف الي ودها اياها  شبه جديده",
+   "media": [
+    {
+     "sha256": "d94c0732b66d330777a25b2f8e57b4a35095d582a5a80240022b0a8a96739d4b",
+     "md5": "86cb5696aaa0ba0ddc66a911a2be26ff",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7BB7DDE92F6BEBED9FC1C505576FF1",
+   "group": 2,
+   "time": "18:46:33",
+   "sec": 67593,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "5b065e6087f21ea7"
+   ]
+  },
+  {
+   "id": "AC1E64D9D398FB88EFA0E367C0D80C20",
+   "group": 3,
+   "time": "18:46:33",
+   "sec": 67593,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "5b065e6087f21ea7"
+   ]
+  },
+  {
+   "id": "ACCB4AA6AEB4F4ED019AE231D0DFAF32",
+   "group": 1,
+   "time": "18:46:34",
+   "sec": 67594,
+   "sender": "m:458935bf01",
+   "text": "من حوره بكره تجي تاخذها",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF12AEB9B9C550BDE71D92AEAD6C163",
+   "group": 1,
+   "time": "18:46:34",
+   "sec": 67594,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "5b065e6087f21ea7"
+   ]
+  },
+  {
+   "id": "AC90EA9EA0F3E231FA18EB8E2DF482FD",
+   "group": 6,
+   "time": "18:46:34",
+   "sec": 67594,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "5b065e6087f21ea7"
+   ]
+  },
+  {
+   "id": "AC7341FDBD71F7DE82A933B55F0ED57D",
+   "group": 5,
+   "time": "18:46:36",
+   "sec": 67596,
+   "sender": "m:458935bf01",
+   "text": "السلام عليك\nعرضي على المجموعه غساله شغاله بتسحب ميه وبطلع ميه بس ما بتلف الي ودها اياها  شبه جديده",
+   "media": [
+    {
+     "sha256": "d94c0732b66d330777a25b2f8e57b4a35095d582a5a80240022b0a8a96739d4b",
+     "md5": "86cb5696aaa0ba0ddc66a911a2be26ff",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC599FDAA5FA771D057D292A2CA325A1",
+   "group": 5,
+   "time": "18:46:36",
+   "sec": 67596,
+   "sender": "m:458935bf01",
+   "text": "من حوره بكره تجي تاخذها",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF652088DD515EFF192962E9027A667",
+   "group": 5,
+   "time": "18:46:36",
+   "sec": 67596,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "5b065e6087f21ea7"
+   ]
+  },
+  {
+   "id": "AC313FC5215B11E4610644BD78A68130",
+   "group": 5,
+   "time": "19:03:30",
+   "sec": 68610,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCBA2B4D07770DE2A492C62EAA5B991",
+   "group": 1,
+   "time": "19:03:44",
+   "sec": 68624,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5D5DDEFD9BECC084AE6A4F56277CF5",
+   "group": 6,
+   "time": "19:03:58",
+   "sec": 68638,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCB6E596715F82DBB51A4B25E65B62C",
+   "group": 2,
+   "time": "19:04:12",
+   "sec": 68652,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3BF66E857647EF8CF94E5697276626",
+   "group": 3,
+   "time": "19:04:25",
+   "sec": 68665,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -433,6 +734,71 @@
    "count": 1,
    "whoHashes": [
     "1b016aa6409dbdfd"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-14T16:47:15.604Z",
+   "time": "18:47:15",
+   "count": 1,
+   "whoHashes": [
+    "dd7913ee32787912"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-14T16:55:45.759Z",
+   "time": "18:55:45",
+   "count": 1,
+   "whoHashes": [
+    "41e1a2395d3772c1"
+   ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 5,
+   "at": "2026-12-14T17:03:26.000Z",
+   "time": "19:03:26",
+   "targetId": "ACF652088DD515EFF192962E9027A667"
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-14T17:03:40.000Z",
+   "time": "19:03:40",
+   "targetId": "ACF12AEB9B9C550BDE71D92AEAD6C163"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-14T17:03:50.000Z",
+   "time": "19:03:50",
+   "targetId": "AC90EA9EA0F3E231FA18EB8E2DF482FD"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-14T17:04:09.000Z",
+   "time": "19:04:09",
+   "targetId": "AC7BB7DDE92F6BEBED9FC1C505576FF1"
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-14T17:04:18.000Z",
+   "time": "19:04:18",
+   "targetId": "AC1E64D9D398FB88EFA0E367C0D80C20"
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-14T17:05:08.247Z",
+   "time": "19:05:08",
+   "count": 1,
+   "whoHashes": [
+    "d75359ca94e82b79"
    ]
   }
  ]
