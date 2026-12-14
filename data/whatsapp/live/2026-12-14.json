@@ -800,6 +800,16 @@
    "whoHashes": [
     "d75359ca94e82b79"
    ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-14T17:22:12.156Z",
+   "time": "19:22:12",
+   "count": 1,
+   "whoHashes": [
+    "fde71ca099eaae9b"
+   ]
   }
  ]
 }
