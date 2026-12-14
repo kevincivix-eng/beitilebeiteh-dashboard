@@ -294,6 +294,16 @@
    "whoHashes": [
     "c2be4658a503c2d2"
    ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-14T11:45:53.397Z",
+   "time": "13:45:53",
+   "count": 1,
+   "whoHashes": [
+    "96e1fdef461aea38"
+   ]
   }
  ]
 }
