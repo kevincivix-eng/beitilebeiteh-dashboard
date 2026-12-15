@@ -885,6 +885,16 @@
    "whoHashes": [
     "a4bc97a205bb346d"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-15T18:36:35.463Z",
+   "time": "20:36:35",
+   "count": 1,
+   "whoHashes": [
+    "fa252ed7fa50cff1"
+   ]
   }
  ]
 }
