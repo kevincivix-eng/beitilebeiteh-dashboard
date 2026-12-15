@@ -514,6 +514,235 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A101B6EA4C3BC1A03FF",
+   "group": 1,
+   "time": "19:39:15",
+   "sec": 70755,
+   "sender": "m:89ecf743f6",
+   "text": "عندي طقم صالون وضع منيح بس له كم يوم تحت الدار بس وده تنظيف رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACB0E01BAB5C1207F29",
+   "group": 1,
+   "time": "19:39:15",
+   "sec": 70755,
+   "sender": "m:89ecf743f6",
+   "text": "3+1",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A2591A325826F1F21D9",
+   "group": 1,
+   "time": "19:39:16",
+   "sec": 70756,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6b82a3fd8b11c512cc0aca3fb424aae44af7007e883fecea8504101ee6b9f529",
+     "md5": "df7b3f0df94b04fa5cb20e4e8dad795d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A2D704E9DFAD47662FD",
+   "group": 1,
+   "time": "19:39:17",
+   "sec": 70757,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "c62ff0302c1fc469"
+   ]
+  },
+  {
+   "id": "3AECBB0983A9F9898170",
+   "group": 1,
+   "time": "19:39:17",
+   "sec": 70757,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e7d4f478d8b50f1df1902934ad01698e6723c4fab25e380506aa5ae8047a572b",
+     "md5": "eedbdbf940f341dcd41a37b96361ec65",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A920BBE2B440ADE04DE",
+   "group": 2,
+   "time": "19:39:38",
+   "sec": 70778,
+   "sender": "m:89ecf743f6",
+   "text": "عندي طقم صالون وضع منيح بس له كم يوم تحت الدار بس وده تنظيف رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6DCE27981C0BB34B4F",
+   "group": 2,
+   "time": "19:39:39",
+   "sec": 70779,
+   "sender": "m:89ecf743f6",
+   "text": "3+1",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA9968B71880A130A8B",
+   "group": 2,
+   "time": "19:39:39",
+   "sec": 70779,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6b82a3fd8b11c512cc0aca3fb424aae44af7007e883fecea8504101ee6b9f529",
+     "md5": "df7b3f0df94b04fa5cb20e4e8dad795d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ADC62BC9D967275A1E6",
+   "group": 2,
+   "time": "19:39:40",
+   "sec": 70780,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "c62ff0302c1fc469"
+   ]
+  },
+  {
+   "id": "3AD0065679265370E632",
+   "group": 2,
+   "time": "19:39:40",
+   "sec": 70780,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e7d4f478d8b50f1df1902934ad01698e6723c4fab25e380506aa5ae8047a572b",
+     "md5": "eedbdbf940f341dcd41a37b96361ec65",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A62602C55D88932D282",
+   "group": 6,
+   "time": "19:39:58",
+   "sec": 70798,
+   "sender": "m:89ecf743f6",
+   "text": "عندي طقم صالون وضع منيح بس له كم يوم تحت الدار بس وده تنظيف رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A1E114026BC3DF0E4BB",
+   "group": 6,
+   "time": "19:39:59",
+   "sec": 70799,
+   "sender": "m:89ecf743f6",
+   "text": "3+1",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF536E5F8DBFF61ABFD",
+   "group": 6,
+   "time": "19:40:00",
+   "sec": 70800,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6b82a3fd8b11c512cc0aca3fb424aae44af7007e883fecea8504101ee6b9f529",
+     "md5": "df7b3f0df94b04fa5cb20e4e8dad795d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A167A6ECD987FF011D7",
+   "group": 6,
+   "time": "19:40:00",
+   "sec": 70800,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e7d4f478d8b50f1df1902934ad01698e6723c4fab25e380506aa5ae8047a572b",
+     "md5": "eedbdbf940f341dcd41a37b96361ec65",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD72EB162A56D9A51D1",
+   "group": 6,
+   "time": "19:40:01",
+   "sec": 70801,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "c62ff0302c1fc469"
+   ]
+  },
+  {
+   "id": "3AA5B10E4864A144FD2C",
+   "group": 2,
+   "time": "19:59:25",
+   "sec": 71965,
+   "sender": "m:89ecf743f6",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A684D3850345BC58CC4",
+   "group": 1,
+   "time": "19:59:33",
+   "sec": 71973,
+   "sender": "m:89ecf743f6",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -645,6 +874,16 @@
    "count": 1,
    "whoHashes": [
     "ad47814bccbe465e"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-15T17:43:04.989Z",
+   "time": "19:43:04",
+   "count": 1,
+   "whoHashes": [
+    "a4bc97a205bb346d"
    ]
   }
  ]
