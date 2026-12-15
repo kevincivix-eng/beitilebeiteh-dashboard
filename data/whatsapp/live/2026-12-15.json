@@ -636,6 +636,16 @@
    "whoHashes": [
     "1b703504ab71e430"
    ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-15T16:31:26.319Z",
+   "time": "18:31:26",
+   "count": 1,
+   "whoHashes": [
+    "ad47814bccbe465e"
+   ]
   }
  ]
 }
