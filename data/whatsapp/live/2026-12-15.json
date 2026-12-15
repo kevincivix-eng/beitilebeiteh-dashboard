@@ -374,6 +374,146 @@
    "phoneHashes": [
     "eb47abe0573490c4"
    ]
+  },
+  {
+   "id": "3AA3E26938EE1AAE45A0",
+   "group": 5,
+   "time": "17:26:23",
+   "sec": 62783,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "2d51e48f8e1384fc2ce3d25d9bcebc7367b6be868cc830b233fb6fa51860d8b1",
+     "md5": "029d69596b4cb18900e825224e26748a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A85E22C21CFBFC2A0B4",
+   "group": 5,
+   "time": "17:26:24",
+   "sec": 62784,
+   "sender": "m:8ff2f7ab6d",
+   "text": "ااسلام عليكم\nموجود لبس جديد تقريباً بلبس Lو xl\nالاستلام من عرعره\nالمعنيه تبعت عهاذا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "de2ab3c951e7a375"
+   ]
+  },
+  {
+   "id": "3AA39C43FDF688046E49",
+   "group": 2,
+   "time": "17:26:26",
+   "sec": 62786,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "2d51e48f8e1384fc2ce3d25d9bcebc7367b6be868cc830b233fb6fa51860d8b1",
+     "md5": "029d69596b4cb18900e825224e26748a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8F089BBB2F524802B2",
+   "group": 1,
+   "time": "17:26:28",
+   "sec": 62788,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "2d51e48f8e1384fc2ce3d25d9bcebc7367b6be868cc830b233fb6fa51860d8b1",
+     "md5": "029d69596b4cb18900e825224e26748a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A600B4C9C9E7D9B8F40",
+   "group": 2,
+   "time": "17:26:28",
+   "sec": 62788,
+   "sender": "m:8ff2f7ab6d",
+   "text": "ااسلام عليكم\nموجود لبس جديد تقريباً بلبس Lو xl\nالاستلام من عرعره\nالمعنيه تبعت عهاذا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "de2ab3c951e7a375"
+   ]
+  },
+  {
+   "id": "3A8F089BBB2F524802B2",
+   "group": 1,
+   "time": "17:26:39",
+   "sec": 62799,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "2d51e48f8e1384fc2ce3d25d9bcebc7367b6be868cc830b233fb6fa51860d8b1",
+     "md5": "029d69596b4cb18900e825224e26748a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A736DA4999E802CBDC3",
+   "group": 1,
+   "time": "17:26:40",
+   "sec": 62800,
+   "sender": "m:8ff2f7ab6d",
+   "text": "ااسلام عليكم\nموجود لبس جديد تقريباً بلبس Lو xl\nالاستلام من عرعره\nالمعنيه تبعت عهاذا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "de2ab3c951e7a375"
+   ]
+  },
+  {
+   "id": "3A46D640B6D2664D4DFA",
+   "group": 2,
+   "time": "18:15:42",
+   "sec": 65742,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF215586851D09A047C",
+   "group": 5,
+   "time": "18:15:42",
+   "sec": 65742,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8125D7AF6FE7AACA1C",
+   "group": 1,
+   "time": "18:16:35",
+   "sec": 65795,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
