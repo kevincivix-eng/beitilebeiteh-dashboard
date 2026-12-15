@@ -325,6 +325,36 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3AB74E7846530E7B094D",
+   "group": 7,
+   "time": "13:48:31",
+   "sec": 49711,
+   "sender": "m:61077419e0",
+   "text": "مرحبا منى هاي التخت منيح كتير وابني مقعدش كتير في \nبس اجرو مطبوشه وهاي مش مشكله بنفع حدا يحطله اي اجر بس بديش يا لانو عالفاظي شريتو\nمن الطيبه المثلث [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2b580e4d36493948"
+   ]
+  },
+  {
+   "id": "3AF2B9AE759492B4DD41",
+   "group": 7,
+   "time": "13:48:31",
+   "sec": 49711,
+   "sender": "m:61077419e0",
+   "text": "",
+   "media": [
+    {
+     "sha256": "4bcbaade3e2452bb5b29bb696a135c43dbe52aa9342c8268326e83313e0c3135",
+     "md5": "f6167ada0517de16c72bbbb4293b6ce4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
