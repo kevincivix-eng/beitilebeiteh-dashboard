@@ -406,6 +406,96 @@
    "whoHashes": [
     "9fd086cca230968f"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-15T14:22:28.060Z",
+   "time": "16:22:28",
+   "count": 1,
+   "whoHashes": [
+    "ec67756e94f8432c"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-15T14:22:30.051Z",
+   "time": "16:22:30",
+   "count": 1,
+   "whoHashes": [
+    "babe4b4ecaa1a3a0"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-15T14:22:32.196Z",
+   "time": "16:22:32",
+   "count": 1,
+   "whoHashes": [
+    "de4f97e9aca6a5e3"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-15T14:22:34.446Z",
+   "time": "16:22:34",
+   "count": 1,
+   "whoHashes": [
+    "70da90e2e3ac4b1f"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-15T14:22:38.901Z",
+   "time": "16:22:38",
+   "count": 1,
+   "whoHashes": [
+    "65004caeb3ed3146"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-15T14:22:41.540Z",
+   "time": "16:22:41",
+   "count": 1,
+   "whoHashes": [
+    "a717884aeb56c79d"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-15T14:22:48.253Z",
+   "time": "16:22:48",
+   "count": 1,
+   "whoHashes": [
+    "1b703504ab71e430"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 3,
+   "at": "2026-12-15T14:23:02.177Z",
+   "time": "16:23:02",
+   "count": 1,
+   "whoHashes": [
+    "3bebe825ab6e9691"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-15T15:11:58.248Z",
+   "time": "17:11:58",
+   "count": 1,
+   "whoHashes": [
+    "1b703504ab71e430"
+   ]
   }
  ]
 }
