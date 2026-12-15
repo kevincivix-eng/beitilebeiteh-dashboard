@@ -2,7 +2,254 @@
  "date": "2026-12-15",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "ACF9DC33BE534454BAF30029C56F9CEA",
+   "group": 4,
+   "time": "08:03:39",
+   "sec": 29019,
+   "sender": "m:458935bf01",
+   "text": "مسا الخير عندي الصحون هذول اذا في حد وده اياهن من رهط",
+   "media": [
+    {
+     "sha256": "741a18dd1a6bfab8b2e65bdbd65b5ae1f75e9e1fcf1174627b6976deba733ce4",
+     "md5": "a0ebd99cd6c40aab16e0579820ebef56",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACFFE2DAE8F879F7A209A14637D9D588",
+   "group": 2,
+   "time": "08:03:40",
+   "sec": 29020,
+   "sender": "m:458935bf01",
+   "text": "مسا الخير عندي الصحون هذول اذا في حد وده اياهن من رهط",
+   "media": [
+    {
+     "sha256": "741a18dd1a6bfab8b2e65bdbd65b5ae1f75e9e1fcf1174627b6976deba733ce4",
+     "md5": "a0ebd99cd6c40aab16e0579820ebef56",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD79A30CA30CFAAADCD957C806CCFD8",
+   "group": 3,
+   "time": "08:03:41",
+   "sec": 29021,
+   "sender": "m:458935bf01",
+   "text": "مسا الخير عندي الصحون هذول اذا في حد وده اياهن من رهط",
+   "media": [
+    {
+     "sha256": "741a18dd1a6bfab8b2e65bdbd65b5ae1f75e9e1fcf1174627b6976deba733ce4",
+     "md5": "a0ebd99cd6c40aab16e0579820ebef56",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAEFDB9FCB3BBEC3838732B602F4917",
+   "group": 6,
+   "time": "08:03:41",
+   "sec": 29021,
+   "sender": "m:458935bf01",
+   "text": "مسا الخير عندي الصحون هذول اذا في حد وده اياهن من رهط",
+   "media": [
+    {
+     "sha256": "741a18dd1a6bfab8b2e65bdbd65b5ae1f75e9e1fcf1174627b6976deba733ce4",
+     "md5": "a0ebd99cd6c40aab16e0579820ebef56",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC8FDC88FFD145DB56EAAAA99AA43BF",
+   "group": 1,
+   "time": "08:03:42",
+   "sec": 29022,
+   "sender": "m:458935bf01",
+   "text": "مسا الخير عندي الصحون هذول اذا في حد وده اياهن من رهط",
+   "media": [
+    {
+     "sha256": "741a18dd1a6bfab8b2e65bdbd65b5ae1f75e9e1fcf1174627b6976deba733ce4",
+     "md5": "a0ebd99cd6c40aab16e0579820ebef56",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD90988F8D33736B4983B1A88C1DA5D",
+   "group": 2,
+   "time": "08:03:42",
+   "sec": 29022,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a7802c35708e3b80"
+   ]
+  },
+  {
+   "id": "ACF0BB5B027B3CBE343564E56E6C8E28",
+   "group": 3,
+   "time": "08:03:42",
+   "sec": 29022,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a7802c35708e3b80"
+   ]
+  },
+  {
+   "id": "AC017426CADD4CF01658B19280E4FF13",
+   "group": 4,
+   "time": "08:03:42",
+   "sec": 29022,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a7802c35708e3b80"
+   ]
+  },
+  {
+   "id": "AC2A9D33B846359C97086AAF80E78C53",
+   "group": 1,
+   "time": "08:03:43",
+   "sec": 29023,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a7802c35708e3b80"
+   ]
+  },
+  {
+   "id": "AC4638AA42E205E493B35DC2DDACDC41",
+   "group": 2,
+   "time": "08:03:43",
+   "sec": 29023,
+   "sender": "m:458935bf01",
+   "text": "وكم لبسة شتويه للاولاد لجيل سنة ونص \nبعثت قبل ما بعث حد لهن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5D79C05F84554F39FDD5189FFC52ED",
+   "group": 4,
+   "time": "08:03:43",
+   "sec": 29023,
+   "sender": "m:458935bf01",
+   "text": "وكم لبسة شتويه للاولاد لجيل سنة ونص \nبعثت قبل ما بعث حد لهن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1782D400509CF2F097FAC8406C6E60",
+   "group": 6,
+   "time": "08:03:43",
+   "sec": 29023,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a7802c35708e3b80"
+   ]
+  },
+  {
+   "id": "AC8B569EDF95869C6B86BB463EC3009B",
+   "group": 1,
+   "time": "08:03:44",
+   "sec": 29024,
+   "sender": "m:458935bf01",
+   "text": "وكم لبسة شتويه للاولاد لجيل سنة ونص \nبعثت قبل ما بعث حد لهن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC50B39675ACECD31CF0D2E353DACA53",
+   "group": 3,
+   "time": "08:03:44",
+   "sec": 29024,
+   "sender": "m:458935bf01",
+   "text": "وكم لبسة شتويه للاولاد لجيل سنة ونص \nبعثت قبل ما بعث حد لهن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACEF746F781F7260EE0F07E50581FFA8",
+   "group": 6,
+   "time": "08:03:44",
+   "sec": 29024,
+   "sender": "m:458935bf01",
+   "text": "وكم لبسة شتويه للاولاد لجيل سنة ونص \nبعثت قبل ما بعث حد لهن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC419C8C2E64427E547EDD4453A1FA7A",
+   "group": 5,
+   "time": "08:03:46",
+   "sec": 29026,
+   "sender": "m:458935bf01",
+   "text": "مسا الخير عندي الصحون هذول اذا في حد وده اياهن من رهط",
+   "media": [
+    {
+     "sha256": "741a18dd1a6bfab8b2e65bdbd65b5ae1f75e9e1fcf1174627b6976deba733ce4",
+     "md5": "a0ebd99cd6c40aab16e0579820ebef56",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC22439BAFF1291715F375045FC87EC9",
+   "group": 5,
+   "time": "08:03:47",
+   "sec": 29027,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a7802c35708e3b80"
+   ]
+  },
+  {
+   "id": "AC3329CF71AC3BC8D7872621A8B49CC4",
+   "group": 5,
+   "time": "08:03:48",
+   "sec": 29028,
+   "sender": "m:458935bf01",
+   "text": "وكم لبسة شتويه للاولاد لجيل سنة ونص \nبعثت قبل ما بعث حد لهن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  }
+ ],
  "events": [
   {
    "type": "left",
@@ -12,6 +259,16 @@
    "count": 1,
    "whoHashes": [
     "e88f859c245fcdc8"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-15T06:04:12.351Z",
+   "time": "08:04:12",
+   "count": 1,
+   "whoHashes": [
+    "69a9670c47eb4118"
    ]
   }
  ]
