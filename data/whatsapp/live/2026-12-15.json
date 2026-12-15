@@ -355,6 +355,25 @@
    ],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "AC02BABBB707D0B78E732E0E459E43A0",
+   "group": 7,
+   "time": "16:10:05",
+   "sec": 58205,
+   "sender": "m:23bbed9f7b",
+   "text": "من قلنسوه للتواصل \n[טלפון]",
+   "media": [
+    {
+     "sha256": "af73951ea3d223095a1350ffb55eebfe45b875372404e15ea03c15d85fb6274c",
+     "md5": "2e8848d54d04aff033b9dbf49e0fe785",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "eb47abe0573490c4"
+   ]
   }
  ],
  "events": [
