@@ -905,6 +905,240 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A125954495AD99E6FFF",
+   "group": 6,
+   "time": "16:36:16",
+   "sec": 59776,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "7d083c1013cca08c9e314a1081bdace8ff7b7cc27f5a80a3982ff2de5ae438a3",
+     "md5": "6ee478812ea5d824a1e55a0965ae5eab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD324BC25E604DA5267",
+   "group": 3,
+   "time": "16:36:17",
+   "sec": 59777,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "7d083c1013cca08c9e314a1081bdace8ff7b7cc27f5a80a3982ff2de5ae438a3",
+     "md5": "6ee478812ea5d824a1e55a0965ae5eab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A294DEE91ECC25EE3EF",
+   "group": 1,
+   "time": "16:36:18",
+   "sec": 59778,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "7d083c1013cca08c9e314a1081bdace8ff7b7cc27f5a80a3982ff2de5ae438a3",
+     "md5": "6ee478812ea5d824a1e55a0965ae5eab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A32ACEF3057AE5EADD3",
+   "group": 6,
+   "time": "16:37:14",
+   "sec": 59834,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0A007FA391886D49CF",
+   "group": 1,
+   "time": "16:37:24",
+   "sec": 59844,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A967AFFB3CFC63879C0",
+   "group": 3,
+   "time": "16:42:40",
+   "sec": 60160,
+   "sender": "m:89ecf743f6",
+   "text": "السلام عليكم عندي طاوله سفره اربع كراسي بحاله جيده رقم التلفون [טלפון] من رهط المتخام",
+   "media": [
+    {
+     "sha256": "7e23b221a0753cbd08cdffcc84b737bf17706b2f84bd0ad7b628a5c4b6253d5e",
+     "md5": "6e0add0550900eff4ffec0a92e73a9a6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "40df4a8365f43005"
+   ]
+  },
+  {
+   "id": "3A40E163FFDB36D9A639",
+   "group": 6,
+   "time": "16:42:40",
+   "sec": 60160,
+   "sender": "m:89ecf743f6",
+   "text": "السلام عليكم عندي طاوله سفره اربع كراسي بحاله جيده رقم التلفون [טלפון] من رهط المتخام",
+   "media": [
+    {
+     "sha256": "7e23b221a0753cbd08cdffcc84b737bf17706b2f84bd0ad7b628a5c4b6253d5e",
+     "md5": "6e0add0550900eff4ffec0a92e73a9a6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "40df4a8365f43005"
+   ]
+  },
+  {
+   "id": "3A93FC20185CE3E4AD82",
+   "group": 1,
+   "time": "16:42:41",
+   "sec": 60161,
+   "sender": "m:89ecf743f6",
+   "text": "السلام عليكم عندي طاوله سفره اربع كراسي بحاله جيده رقم التلفون [טלפון] من رهط المتخام",
+   "media": [
+    {
+     "sha256": "7e23b221a0753cbd08cdffcc84b737bf17706b2f84bd0ad7b628a5c4b6253d5e",
+     "md5": "6e0add0550900eff4ffec0a92e73a9a6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "40df4a8365f43005"
+   ]
+  },
+  {
+   "id": "3A0A691662DA3537D1B8",
+   "group": 2,
+   "time": "16:42:41",
+   "sec": 60161,
+   "sender": "m:89ecf743f6",
+   "text": "السلام عليكم عندي طاوله سفره اربع كراسي بحاله جيده رقم التلفون [טלפון] من رهط المتخام",
+   "media": [
+    {
+     "sha256": "7e23b221a0753cbd08cdffcc84b737bf17706b2f84bd0ad7b628a5c4b6253d5e",
+     "md5": "6e0add0550900eff4ffec0a92e73a9a6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "40df4a8365f43005"
+   ]
+  },
+  {
+   "id": "3AEF8DF018B94C23F1AB",
+   "group": 4,
+   "time": "16:42:42",
+   "sec": 60162,
+   "sender": "m:89ecf743f6",
+   "text": "السلام عليكم عندي طاوله سفره اربع كراسي بحاله جيده رقم التلفون [טלפון] من رهط المتخام",
+   "media": [
+    {
+     "sha256": "7e23b221a0753cbd08cdffcc84b737bf17706b2f84bd0ad7b628a5c4b6253d5e",
+     "md5": "6e0add0550900eff4ffec0a92e73a9a6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "40df4a8365f43005"
+   ]
+  },
+  {
+   "id": "3A333300636D93EB9607",
+   "group": 4,
+   "time": "16:42:59",
+   "sec": 60179,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC3BA86D1CB33A7F665",
+   "group": 3,
+   "time": "16:43:16",
+   "sec": 60196,
+   "sender": "m:89ecf743f6",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AEB36BAF60D84CE4767",
+   "group": 3,
+   "time": "16:46:24",
+   "sec": 60384,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA9E4AF31962298D187",
+   "group": 2,
+   "time": "16:46:34",
+   "sec": 60394,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD62E79B73C319FCEE7",
+   "group": 1,
+   "time": "16:46:44",
+   "sec": 60404,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0684CB4497BC573DCB",
+   "group": 6,
+   "time": "16:46:52",
+   "sec": 60412,
+   "sender": "m:89ecf743f6",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -977,6 +1211,33 @@
    "whoHashes": [
     "e80b6451c9ea0baa"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-16T14:29:48.654Z",
+   "time": "16:29:48",
+   "count": 1,
+   "whoHashes": [
+    "776968cb543f6a86"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-16T14:29:50.397Z",
+   "time": "16:29:50",
+   "count": 1,
+   "whoHashes": [
+    "0e803ccb54e88023"
+   ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-16T14:49:35.000Z",
+   "time": "16:49:35",
+   "targetId": "3A18D0483FC75A04794B"
   }
  ]
 }
