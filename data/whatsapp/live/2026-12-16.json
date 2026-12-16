@@ -842,6 +842,36 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A2505D69F5C96718E03",
+   "group": 1,
+   "time": "14:39:18",
+   "sec": 52758,
+   "sender": "m:89ecf743f6",
+   "text": "مقلى كهربائي طبقتين",
+   "media": [
+    {
+     "sha256": "07f7d8e93f6311f7bb1c3eef860384f62159a3a3637971a8409d6784f2f083e8",
+     "md5": "58ffb4d502fa40477ad063b07a1a6d67",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A33EF754225F50346C9",
+   "group": 1,
+   "time": "14:39:19",
+   "sec": 52759,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1ea8a2cbd4ce5822"
+   ]
   }
  ],
  "events": [
@@ -873,6 +903,36 @@
    "count": 1,
    "whoHashes": [
     "5a3e546a50839ca5"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-16T12:15:07.915Z",
+   "time": "14:15:07",
+   "count": 1,
+   "whoHashes": [
+    "d353a5e8611047a2"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-16T12:32:12.943Z",
+   "time": "14:32:12",
+   "count": 1,
+   "whoHashes": [
+    "89141a214ef6bfeb"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-16T13:07:45.207Z",
+   "time": "15:07:45",
+   "count": 1,
+   "whoHashes": [
+    "c3c31257c28f0aa8"
    ]
   }
  ]
