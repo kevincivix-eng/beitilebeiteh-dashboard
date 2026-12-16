@@ -1238,6 +1238,41 @@
    "at": "2026-12-16T14:49:35.000Z",
    "time": "16:49:35",
    "targetId": "3A18D0483FC75A04794B"
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-16T15:46:20.000Z",
+   "time": "17:46:20",
+   "targetId": "3A93FC20185CE3E4AD82"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-16T15:46:35.000Z",
+   "time": "17:46:35",
+   "targetId": "3A40E163FFDB36D9A639"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-16T15:46:42.000Z",
+   "time": "17:46:42",
+   "targetId": "3A0A691662DA3537D1B8"
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-16T15:47:00.000Z",
+   "time": "17:47:00",
+   "targetId": "3A967AFFB3CFC63879C0"
+  },
+  {
+   "type": "message-deleted",
+   "group": 4,
+   "at": "2026-12-16T15:47:18.000Z",
+   "time": "17:47:18",
+   "targetId": "3AEF8DF018B94C23F1AB"
   }
  ]
 }
