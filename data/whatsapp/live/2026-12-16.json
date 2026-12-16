@@ -564,6 +564,26 @@
    "whoHashes": [
     "b7fc718bca4ba2f7"
    ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-16T07:23:18.129Z",
+   "time": "09:23:18",
+   "count": 1,
+   "whoHashes": [
+    "5a3e546a50839ca5"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 3,
+   "at": "2026-12-16T07:32:52.183Z",
+   "time": "09:32:52",
+   "count": 1,
+   "whoHashes": [
+    "5a3e546a50839ca5"
+   ]
   }
  ]
 }
