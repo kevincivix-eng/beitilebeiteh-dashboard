@@ -458,6 +458,16 @@
    "whoHashes": [
     "e574d95d26133b6a"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 7,
+   "at": "2026-12-17T19:46:59.648Z",
+   "time": "21:46:59",
+   "count": 1,
+   "whoHashes": [
+    "3288aabdfd5686db"
+   ]
   }
  ]
 }
