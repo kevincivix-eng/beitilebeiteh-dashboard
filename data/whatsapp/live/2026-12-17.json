@@ -468,6 +468,16 @@
    "whoHashes": [
     "3288aabdfd5686db"
    ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-17T21:38:12.885Z",
+   "time": "23:38:12",
+   "count": 1,
+   "whoHashes": [
+    "d4d257147b823de4"
+   ]
   }
  ]
 }
