@@ -428,6 +428,16 @@
    "whoHashes": [
     "96aee300ffeef0bb"
    ]
+  },
+  {
+   "type": "left",
+   "group": 7,
+   "at": "2026-12-17T15:55:04.870Z",
+   "time": "17:55:04",
+   "count": 1,
+   "whoHashes": [
+    "bdfc47131e8683ef"
+   ]
   }
  ]
 }
