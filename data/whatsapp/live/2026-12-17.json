@@ -438,6 +438,26 @@
    "whoHashes": [
     "bdfc47131e8683ef"
    ]
+  },
+  {
+   "type": "left",
+   "group": 7,
+   "at": "2026-12-17T16:25:28.924Z",
+   "time": "18:25:28",
+   "count": 1,
+   "whoHashes": [
+    "d5b775fb82f08283"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-17T16:34:41.074Z",
+   "time": "18:34:41",
+   "count": 1,
+   "whoHashes": [
+    "e574d95d26133b6a"
+   ]
   }
  ]
 }
