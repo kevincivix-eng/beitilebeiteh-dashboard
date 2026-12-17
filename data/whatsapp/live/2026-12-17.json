@@ -349,6 +349,48 @@
    "at": "2026-12-17T11:15:00.000Z",
    "time": "13:15:00",
    "targetId": "ACD1A0E551BDE977434DE93F4FEB33DA"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-17T11:15:24.000Z",
+   "time": "13:15:24",
+   "targetId": "ACE9C861733F70F13727E58DA7958607"
+  },
+  {
+   "type": "message-deleted",
+   "group": 4,
+   "at": "2026-12-17T11:15:24.000Z",
+   "time": "13:15:24",
+   "targetId": "ACDD2182DCE83A87B68E2FA85821CF4C"
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-17T11:15:24.000Z",
+   "time": "13:15:24",
+   "targetId": "ACDBF392FD818D41F309499B7544BA3F"
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-17T11:15:24.000Z",
+   "time": "13:15:24",
+   "targetId": "AC707FD6C0EAD786559FFAC24969FE6C"
+  },
+  {
+   "type": "message-deleted",
+   "group": 4,
+   "at": "2026-12-17T11:15:34.000Z",
+   "time": "13:15:34",
+   "targetId": "AC56449D91F65CCFECC25F588C7A9EBF"
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-17T11:15:35.000Z",
+   "time": "13:15:35",
+   "targetId": "AC4D10D1D497D07F7B91DF0EF7770C86"
   }
  ]
 }
