@@ -1821,6 +1821,453 @@
    "phoneHashes": [
     "d72d2e4cd3a191ab"
    ]
+  },
+  {
+   "id": "AC5C411FA7897D4DF4B06AE302B4E54E",
+   "group": 1,
+   "time": "19:38:20",
+   "sec": 70700,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC66761EC66D421E5FA517E40F3533B",
+   "group": 6,
+   "time": "19:38:28",
+   "sec": 70708,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD5A955DDA70DFF5375D97093277E7A",
+   "group": 2,
+   "time": "19:38:35",
+   "sec": 70715,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC438AC9C618DEB3C4E84ACD19999F0",
+   "group": 3,
+   "time": "19:38:44",
+   "sec": 70724,
+   "sender": "m:458935bf01",
+   "text": "انح٠زت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC08E410F8D37FEC11720782A41023E7",
+   "group": 4,
+   "time": "19:39:00",
+   "sec": 70740,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC2B581D4F2D81130BBB350C02F9ECB",
+   "group": 6,
+   "time": "19:39:12",
+   "sec": 70752,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "f287c5b0710a26e11bee7dccfba8835e4ec04623f3a46e3686abc3360c2d69fe",
+     "md5": "c8a48057d746a9709aa5ef312bf35b8b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC77550D15C10AC2631BD70A7AD1F347",
+   "group": 1,
+   "time": "19:39:13",
+   "sec": 70753,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "f287c5b0710a26e11bee7dccfba8835e4ec04623f3a46e3686abc3360c2d69fe",
+     "md5": "c8a48057d746a9709aa5ef312bf35b8b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8E1CA536091FC2EF09A74ADFF1855E",
+   "group": 2,
+   "time": "19:39:13",
+   "sec": 70753,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "f287c5b0710a26e11bee7dccfba8835e4ec04623f3a46e3686abc3360c2d69fe",
+     "md5": "c8a48057d746a9709aa5ef312bf35b8b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC17573654EC48F746B0FDCECDAD6397",
+   "group": 3,
+   "time": "19:39:14",
+   "sec": 70754,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "f287c5b0710a26e11bee7dccfba8835e4ec04623f3a46e3686abc3360c2d69fe",
+     "md5": "c8a48057d746a9709aa5ef312bf35b8b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE90C68E24789A843756DB829460707",
+   "group": 4,
+   "time": "19:39:15",
+   "sec": 70755,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "f287c5b0710a26e11bee7dccfba8835e4ec04623f3a46e3686abc3360c2d69fe",
+     "md5": "c8a48057d746a9709aa5ef312bf35b8b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDEBFDA681E96BA21BDEE544284CEFF",
+   "group": 6,
+   "time": "19:39:15",
+   "sec": 70755,
+   "sender": "m:458935bf01",
+   "text": "عندي خزانتين مطبخ جداد بدون أبواب  دتبرع فيهم رهط \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "AC358424D55B648FDD5E85AF206E82BB",
+   "group": 2,
+   "time": "19:39:16",
+   "sec": 70756,
+   "sender": "m:458935bf01",
+   "text": "عندي خزانتين مطبخ جداد بدون أبواب  دتبرع فيهم رهط \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "AC78AA4A18E65D5CD018E51573E3ECFD",
+   "group": 1,
+   "time": "19:39:21",
+   "sec": 70761,
+   "sender": "m:458935bf01",
+   "text": "عندي خزانتين مطبخ جداد بدون أبواب  دتبرع فيهم رهط \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "ACDE833A8D52E9C56A4A4CD4ABDE0E23",
+   "group": 3,
+   "time": "19:39:21",
+   "sec": 70761,
+   "sender": "m:458935bf01",
+   "text": "عندي خزانتين مطبخ جداد بدون أبواب  دتبرع فيهم رهط \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "AC70EF60F1B44DD51CC0611548CE2A9D",
+   "group": 4,
+   "time": "19:39:21",
+   "sec": 70761,
+   "sender": "m:458935bf01",
+   "text": "عندي خزانتين مطبخ جداد بدون أبواب  دتبرع فيهم رهط \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "db9a6e4c2a3797ec"
+   ]
+  },
+  {
+   "id": "3A7DD495E3228DECDB4B",
+   "group": 1,
+   "time": "19:47:16",
+   "sec": 71236,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e1f8207f990c191071ca696064f0818e5d560483235d01f28c329cc8822e04ec",
+     "md5": "94744fd9c5d29187043a82584663a6d6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A48D55A6CB995F00631",
+   "group": 1,
+   "time": "19:47:17",
+   "sec": 71237,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6e472beb4c7663c6eeb1a274a21511c42c4851577394ef7469493e0cd10c67b9",
+     "md5": "a33ef7dddb4eb9b44acf83952d73708a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A47EEDC03477764C3B1",
+   "group": 1,
+   "time": "19:47:18",
+   "sec": 71238,
+   "sender": "m:8ff2f7ab6d",
+   "text": "وهاضا",
+   "media": [
+    {
+     "sha256": "12b364b88a2520005494e7adb5bdc87418d63a9cfbc8e2d1a98f7c09d2235357",
+     "md5": "8934e8178e7b0f6fd6a33a441903cfa7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A466EDF2DC479C891EB",
+   "group": 1,
+   "time": "19:47:20",
+   "sec": 71240,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nموجود غساله وفرن ومكنسه كهربائه\nشغالات عادي\nالاستلام من عرعره\nالمعنيه تبعت عهاذا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f60e8575ffb39de5"
+   ]
+  },
+  {
+   "id": "3A25EF2B7A68B1DEAAC8",
+   "group": 2,
+   "time": "19:47:38",
+   "sec": 71258,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e1f8207f990c191071ca696064f0818e5d560483235d01f28c329cc8822e04ec",
+     "md5": "94744fd9c5d29187043a82584663a6d6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA59A90ECA7F57F82D6",
+   "group": 2,
+   "time": "19:47:39",
+   "sec": 71259,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6e472beb4c7663c6eeb1a274a21511c42c4851577394ef7469493e0cd10c67b9",
+     "md5": "a33ef7dddb4eb9b44acf83952d73708a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC149A8B997D7B81DAD",
+   "group": 2,
+   "time": "19:47:39",
+   "sec": 71259,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "12b364b88a2520005494e7adb5bdc87418d63a9cfbc8e2d1a98f7c09d2235357",
+     "md5": "8934e8178e7b0f6fd6a33a441903cfa7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFAC74E90ACC01624A3",
+   "group": 2,
+   "time": "19:47:40",
+   "sec": 71260,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nموجود غساله وفرن ومكنسه كهربائه\nشغالات عادي\nالاستلام من عرعره\nالمعنيه تبعت عهاذا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f60e8575ffb39de5"
+   ]
+  },
+  {
+   "id": "3AE804D322405F3EE74F",
+   "group": 5,
+   "time": "19:48:10",
+   "sec": 71290,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e1f8207f990c191071ca696064f0818e5d560483235d01f28c329cc8822e04ec",
+     "md5": "94744fd9c5d29187043a82584663a6d6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A81B4F0A193B4A24A0F",
+   "group": 5,
+   "time": "19:48:13",
+   "sec": 71293,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6e472beb4c7663c6eeb1a274a21511c42c4851577394ef7469493e0cd10c67b9",
+     "md5": "a33ef7dddb4eb9b44acf83952d73708a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8CD5973629752F43F5",
+   "group": 5,
+   "time": "19:48:15",
+   "sec": 71295,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "12b364b88a2520005494e7adb5bdc87418d63a9cfbc8e2d1a98f7c09d2235357",
+     "md5": "8934e8178e7b0f6fd6a33a441903cfa7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A10C6448CCE0F25B233",
+   "group": 5,
+   "time": "19:48:16",
+   "sec": 71296,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nموجود غساله وفرن ومكنسه كهربائه\nشغالات عادي\nالاستلام من عرعره\nالمعنيه تبعت عهاذا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f60e8575ffb39de5"
+   ]
+  },
+  {
+   "id": "3A1F8EE0639C75180A52",
+   "group": 2,
+   "time": "19:54:27",
+   "sec": 71667,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF2F0E93FFCA2148DA3",
+   "group": 5,
+   "time": "19:54:35",
+   "sec": 71675,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A989A8AA168364D9B91",
+   "group": 1,
+   "time": "19:54:39",
+   "sec": 71679,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A84FF2AF6520BBA2D74",
+   "group": 2,
+   "time": "20:03:06",
+   "sec": 72186,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "32bdafd83798fbaea105a9e21da7bee523be88c4ecff68532f307ed235a994a1",
+     "md5": "72ae40dfeb0e4a7149a66adf2adff07d",
+     "kind": "stickerMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1934,6 +2381,16 @@
    "at": "2026-12-18T17:16:22.000Z",
    "time": "19:16:22",
    "targetId": "AC2C7477C34FE4F30452600D756966BD"
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-18T17:48:59.692Z",
+   "time": "19:48:59",
+   "count": 1,
+   "whoHashes": [
+    "d6b0b06402205a9b"
+   ]
   }
  ]
 }
