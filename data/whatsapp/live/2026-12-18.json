@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-18",
+ "source": "wa-live",
+ "tz": "Asia/Jerusalem",
+ "messages": [
+  {
+   "id": "3A40AE8A19A54D270718",
+   "group": 7,
+   "time": "09:11:24",
+   "sec": 33084,
+   "sender": "m:61077419e0",
+   "text": "",
+   "media": [
+    {
+     "sha256": "b859e9f021f48caed71a71cc97d108f955e31433a9e40c7f2a74ce4d3828d9ce",
+     "md5": "27de9580e4d15d75433839d5f7c1883e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0A2CC52D0F08E272CF",
+   "group": 7,
+   "time": "09:11:24",
+   "sec": 33084,
+   "sender": "m:61077419e0",
+   "text": "",
+   "media": [
+    {
+     "sha256": "556b8d14710c49279b50050b15e8420e34c50a6344f96f2f8144059bf99c2f40",
+     "md5": "6663fd811804638891fc4673d0d68fff",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6C2CB8DAFB741EECE5",
+   "group": 7,
+   "time": "09:11:24",
+   "sec": 33084,
+   "sender": "m:61077419e0",
+   "text": "",
+   "media": [
+    {
+     "sha256": "b9dc4cb625e57e714f6aa04c665cccd46206d66b7c4243c4fb636b972f536f05",
+     "md5": "0e88810bc268ee5e21cdbda7148a9c60",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A793A05BB31E3513E02",
+   "group": 7,
+   "time": "09:11:25",
+   "sec": 33085,
+   "sender": "m:61077419e0",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a1ab3e4e19db3bfdefb2e36643c44606dbc4642b559c08f7c0b25edcd38cae27",
+     "md5": "3f3ad8f39f193b6aa20296e7495f0c3e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A76DF2354B705614B14",
+   "group": 7,
+   "time": "09:11:25",
+   "sec": 33085,
+   "sender": "m:61077419e0",
+   "text": "",
+   "media": [
+    {
+     "sha256": "53d2302b5d140c3a112e83994a7fa4ceb69daa22f9cea109b74e29c2aeba27c3",
+     "md5": "d7fe1e625e235ab8a2bdaedc8a4ecf7d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A51F8DBB3DEB070656F",
+   "group": 7,
+   "time": "09:12:22",
+   "sec": 33142,
+   "sender": "m:61077419e0",
+   "text": "[טלפון]\nالطيبة \nالطقم بوضع جيد بدو بس تنضيف\nمع الطاوله",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "82f8031ef7c09c1e"
+   ]
+  }
+ ],
+ "events": []
+}
