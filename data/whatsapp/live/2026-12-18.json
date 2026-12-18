@@ -100,6 +100,109 @@
    "phoneHashes": [
     "82f8031ef7c09c1e"
    ]
+  },
+  {
+   "id": "3AB827318A5AE3D6ECE9",
+   "group": 7,
+   "time": "12:24:39",
+   "sec": 44679,
+   "sender": "m:61077419e0",
+   "text": "في ٣قطع جداد بنمرهن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A18D20922160FFB7632",
+   "group": 7,
+   "time": "12:24:39",
+   "sec": 44679,
+   "sender": "m:61077419e0",
+   "text": "",
+   "media": [
+    {
+     "sha256": "46d2811ab14fbd97129b797e23a2049b3f9872e9f315dfbc0584e08eb1b77af9",
+     "md5": "35b7b116e15351b58336faa7f2ddb934",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0712AA4C80663BD423",
+   "group": 7,
+   "time": "12:24:39",
+   "sec": 44679,
+   "sender": "m:61077419e0",
+   "text": "",
+   "media": [
+    {
+     "sha256": "006176618d0f0c017b0f862f6977cc9a2c6293d576dc3b764aa04497c60715b0",
+     "md5": "162a27e6644baa4e0f44c34fcd7d965d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7389D394915A9E3A64",
+   "group": 7,
+   "time": "12:24:39",
+   "sec": 44679,
+   "sender": "m:61077419e0",
+   "text": "",
+   "media": [
+    {
+     "sha256": "23fbfbea4b47bd9bc51bb7e52be39d5615df5881651488b0029a8f2555b3d9f4",
+     "md5": "3481ba7ee9b3a3a66ee1b25338fdaede",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE059ABC6D43800323B",
+   "group": 7,
+   "time": "12:24:40",
+   "sec": 44680,
+   "sender": "m:61077419e0",
+   "text": "الطيبه المثلث اكس لارج بلبسن لارج \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "79bdc9186e6baebf"
+   ]
+  },
+  {
+   "id": "3A08ABA42456CE96A501",
+   "group": 7,
+   "time": "12:24:40",
+   "sec": 44680,
+   "sender": "m:61077419e0",
+   "text": "",
+   "media": [
+    {
+     "sha256": "058e669e8c380c4722a375e579fb5a23606f32327257b377fa394a9e93d4b1eb",
+     "md5": "c2e2ebea137a8729f3d97be6d8f5a1ec",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC0CD4F4F1A6D153F2E",
+   "group": 7,
+   "time": "12:54:58",
+   "sec": 46498,
+   "sender": "m:61077419e0",
+   "text": "انحجزن 🙏🏻",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -111,6 +214,16 @@
    "count": 1,
    "whoHashes": [
     "38abca417f9acdf2"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-18T10:23:25.801Z",
+   "time": "12:23:25",
+   "count": 1,
+   "whoHashes": [
+    "576a34edcb60c8bd"
    ]
   }
  ]
