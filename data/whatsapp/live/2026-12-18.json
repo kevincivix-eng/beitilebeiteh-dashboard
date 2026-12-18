@@ -2391,6 +2391,16 @@
    "whoHashes": [
     "d6b0b06402205a9b"
    ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-18T18:50:11.773Z",
+   "time": "20:50:11",
+   "count": 1,
+   "whoHashes": [
+    "29ca58f339c5fbcb"
+   ]
   }
  ]
 }
