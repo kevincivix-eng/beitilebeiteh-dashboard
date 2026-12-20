@@ -2,7 +2,243 @@
  "date": "2026-12-20",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "AC2E47B8C0CF6B0BB96F3B84F51993EA",
+   "group": 2,
+   "time": "08:38:55",
+   "sec": 31135,
+   "sender": "m:458935bf01",
+   "text": "مرحبا \nعندي بوات شباب -وبناتي \n\n34-40-36 وكذي \n\nيلي ودها تجي بكره \n‏📍عراد",
+   "media": [
+    {
+     "sha256": "e8ffcb8bc87f4de452cb1dadedf412527d25fe35dff3dea3a2ad40e20e715770",
+     "md5": "1d4a2e76ea207d98afa70c8eee594a1b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA765DD1391758BD7053326CBABC351",
+   "group": 4,
+   "time": "08:38:55",
+   "sec": 31135,
+   "sender": "m:458935bf01",
+   "text": "مرحبا \nعندي بوات شباب -وبناتي \n\n34-40-36 وكذي \n\nيلي ودها تجي بكره \n‏📍عراد",
+   "media": [
+    {
+     "sha256": "e8ffcb8bc87f4de452cb1dadedf412527d25fe35dff3dea3a2ad40e20e715770",
+     "md5": "1d4a2e76ea207d98afa70c8eee594a1b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD5293173ED00A8E0471E8834ECC384",
+   "group": 3,
+   "time": "08:38:56",
+   "sec": 31136,
+   "sender": "m:458935bf01",
+   "text": "مرحبا \nعندي بوات شباب -وبناتي \n\n34-40-36 وكذي \n\nيلي ودها تجي بكره \n‏📍عراد",
+   "media": [
+    {
+     "sha256": "e8ffcb8bc87f4de452cb1dadedf412527d25fe35dff3dea3a2ad40e20e715770",
+     "md5": "1d4a2e76ea207d98afa70c8eee594a1b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6E74C1BAD9B1DD6FC3D4E3DFF62857",
+   "group": 6,
+   "time": "08:38:56",
+   "sec": 31136,
+   "sender": "m:458935bf01",
+   "text": "مرحبا \nعندي بوات شباب -وبناتي \n\n34-40-36 وكذي \n\nيلي ودها تجي بكره \n‏📍عراد",
+   "media": [
+    {
+     "sha256": "e8ffcb8bc87f4de452cb1dadedf412527d25fe35dff3dea3a2ad40e20e715770",
+     "md5": "1d4a2e76ea207d98afa70c8eee594a1b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA28D8691707BA0E9759856E7763202",
+   "group": 1,
+   "time": "08:38:57",
+   "sec": 31137,
+   "sender": "m:458935bf01",
+   "text": "مرحبا \nعندي بوات شباب -وبناتي \n\n34-40-36 وكذي \n\nيلي ودها تجي بكره \n‏📍عراد",
+   "media": [
+    {
+     "sha256": "e8ffcb8bc87f4de452cb1dadedf412527d25fe35dff3dea3a2ad40e20e715770",
+     "md5": "1d4a2e76ea207d98afa70c8eee594a1b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB1D367DF37F7A49048FC33554B9B80",
+   "group": 2,
+   "time": "08:38:58",
+   "sec": 31138,
+   "sender": "m:458935bf01",
+   "text": "وعندي كمان كيس اواعي \nبناتي عمر 10 نمر 9",
+   "media": [
+    {
+     "sha256": "7bbf20af9a571b2107f5d81f0dec95446801a5dec6268a51a038428af4c2b17b",
+     "md5": "93545778d254833c9e48a88ee321070a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC396AC910720AB0AA684274DA22F5E0",
+   "group": 3,
+   "time": "08:38:58",
+   "sec": 31138,
+   "sender": "m:458935bf01",
+   "text": "وعندي كمان كيس اواعي \nبناتي عمر 10 نمر 9",
+   "media": [
+    {
+     "sha256": "7bbf20af9a571b2107f5d81f0dec95446801a5dec6268a51a038428af4c2b17b",
+     "md5": "93545778d254833c9e48a88ee321070a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC66E06B97E1A227BC87AEC98D74EFB7",
+   "group": 4,
+   "time": "08:38:58",
+   "sec": 31138,
+   "sender": "m:458935bf01",
+   "text": "وعندي كمان كيس اواعي \nبناتي عمر 10 نمر 9",
+   "media": [
+    {
+     "sha256": "7bbf20af9a571b2107f5d81f0dec95446801a5dec6268a51a038428af4c2b17b",
+     "md5": "93545778d254833c9e48a88ee321070a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDCFB3592E9F5B874AA826100E6DAF2",
+   "group": 1,
+   "time": "08:38:59",
+   "sec": 31139,
+   "sender": "m:458935bf01",
+   "text": "وعندي كمان كيس اواعي \nبناتي عمر 10 نمر 9",
+   "media": [
+    {
+     "sha256": "7bbf20af9a571b2107f5d81f0dec95446801a5dec6268a51a038428af4c2b17b",
+     "md5": "93545778d254833c9e48a88ee321070a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA32722D4888CBA91472C9D86452990",
+   "group": 2,
+   "time": "08:38:59",
+   "sec": 31139,
+   "sender": "m:458935bf01",
+   "text": "عراد \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "50a9df546e1583a0"
+   ]
+  },
+  {
+   "id": "AC7029FD38EC57E20B8FB7BB0D6B68E0",
+   "group": 6,
+   "time": "08:38:59",
+   "sec": 31139,
+   "sender": "m:458935bf01",
+   "text": "وعندي كمان كيس اواعي \nبناتي عمر 10 نمر 9",
+   "media": [
+    {
+     "sha256": "7bbf20af9a571b2107f5d81f0dec95446801a5dec6268a51a038428af4c2b17b",
+     "md5": "93545778d254833c9e48a88ee321070a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC62C78DF55E0D4CBCEF4D241982D2E1",
+   "group": 1,
+   "time": "08:39:00",
+   "sec": 31140,
+   "sender": "m:458935bf01",
+   "text": "عراد \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "50a9df546e1583a0"
+   ]
+  },
+  {
+   "id": "AC8F4CE6D5F1ADCD07399A756D995F3E",
+   "group": 3,
+   "time": "08:39:00",
+   "sec": 31140,
+   "sender": "m:458935bf01",
+   "text": "عراد \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "50a9df546e1583a0"
+   ]
+  },
+  {
+   "id": "AC6B989139846EB4E6FBECD0F7632FD2",
+   "group": 4,
+   "time": "08:39:00",
+   "sec": 31140,
+   "sender": "m:458935bf01",
+   "text": "عراد \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "50a9df546e1583a0"
+   ]
+  },
+  {
+   "id": "AC4A34B23FB5FD76998795915FC61BC8",
+   "group": 6,
+   "time": "08:39:00",
+   "sec": 31140,
+   "sender": "m:458935bf01",
+   "text": "عراد \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "50a9df546e1583a0"
+   ]
+  }
+ ],
  "events": [
   {
    "type": "left",
@@ -12,6 +248,16 @@
    "count": 1,
    "whoHashes": [
     "dadb354a9e78c42d"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-20T07:03:14.248Z",
+   "time": "09:03:14",
+   "count": 1,
+   "whoHashes": [
+    "03a30a3faea93f92"
    ]
   }
  ]
