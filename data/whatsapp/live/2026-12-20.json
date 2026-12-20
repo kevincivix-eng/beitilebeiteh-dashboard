@@ -292,6 +292,815 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "ACBED639260DF36DD609ED4FD1E97A4C",
+   "group": 6,
+   "time": "16:38:33",
+   "sec": 59913,
+   "sender": "m:458935bf01",
+   "text": "عندي جاكيتات وبناطيل جينس\nوملابس بنات نمره18\nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE33049FF4621BA15F1375B23624615",
+   "group": 6,
+   "time": "16:38:34",
+   "sec": 59914,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "3bcf79190f303a7d"
+   ]
+  },
+  {
+   "id": "AC7AF5F3E22831D236B10FF7260F1E31",
+   "group": 6,
+   "time": "16:38:34",
+   "sec": 59914,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "3e9d161b459d5ab04db47da05b1a6276f26f7c3fe957019bad619901c0d11a54",
+     "md5": "6e81caec1fc2e45ef02d372d366805a1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD304DE0186F44B6744C4B2FEFC14B7",
+   "group": 6,
+   "time": "16:38:35",
+   "sec": 59915,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c997201ea37a593f0294456ad3cdfe6e49400ee16a9d0259e489ac70a1dbb4d3",
+     "md5": "2a7ef6744acf7cf297ebc63aa6200e86",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC9EA3B345AD486166D9091F31CC5B35",
+   "group": 6,
+   "time": "16:38:35",
+   "sec": 59915,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6cef46c052292fa4b2b771caec79ab00e04df10179e8e634348e6477fa9a7f77",
+     "md5": "03b75eea2841458622700199fff02377",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC4B65FB92733445EABA97FA645827BB",
+   "group": 6,
+   "time": "16:38:36",
+   "sec": 59916,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "480f0fabd579618da392047574fc4c7647bc4882a1eb377f1d9fdb0388443ef4",
+     "md5": "eb3b1b9e04500ad51ff1a4c3c37b628f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC22548899C6A3FEC4130CD126966432",
+   "group": 6,
+   "time": "16:38:36",
+   "sec": 59916,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "849745c7a50e686c80ea3fe2a28f85d702028fe9eefccb704c257633655b636e",
+     "md5": "17ba595628cbc8b0a8eddacfc1324bec",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC986A814E759A1A1BC3C0A1775CDD8F",
+   "group": 6,
+   "time": "16:38:37",
+   "sec": 59917,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a65cf1814d58d5ef13109b1e15e350ba97c220ec3308a1f20f1e078f7987ddaf",
+     "md5": "b8a0418cccb6e3b3ccf9ff57fd5e09c9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE20DD06B37CE0046659718F77A1AF9",
+   "group": 2,
+   "time": "16:38:47",
+   "sec": 59927,
+   "sender": "m:458935bf01",
+   "text": "عندي جاكيتات وبناطيل جينس\nوملابس بنات نمره18\nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3BFA0E5FB5B6294B63A22567225DD0",
+   "group": 2,
+   "time": "16:38:48",
+   "sec": 59928,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "3bcf79190f303a7d"
+   ]
+  },
+  {
+   "id": "ACADA2D919272F83B59D2D98F782625C",
+   "group": 2,
+   "time": "16:38:49",
+   "sec": 59929,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "3e9d161b459d5ab04db47da05b1a6276f26f7c3fe957019bad619901c0d11a54",
+     "md5": "6e81caec1fc2e45ef02d372d366805a1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1D20407AED9272CFEE2A6018D29781",
+   "group": 2,
+   "time": "16:38:50",
+   "sec": 59930,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6cef46c052292fa4b2b771caec79ab00e04df10179e8e634348e6477fa9a7f77",
+     "md5": "03b75eea2841458622700199fff02377",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC0D1523D1FBDB502E0EB2849CD0117",
+   "group": 2,
+   "time": "16:38:50",
+   "sec": 59930,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c997201ea37a593f0294456ad3cdfe6e49400ee16a9d0259e489ac70a1dbb4d3",
+     "md5": "2a7ef6744acf7cf297ebc63aa6200e86",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC083693804E0D447486112CE13FA3CD",
+   "group": 2,
+   "time": "16:38:51",
+   "sec": 59931,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "480f0fabd579618da392047574fc4c7647bc4882a1eb377f1d9fdb0388443ef4",
+     "md5": "eb3b1b9e04500ad51ff1a4c3c37b628f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF12070D4E905824E725D54A3D22680",
+   "group": 2,
+   "time": "16:38:52",
+   "sec": 59932,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "849745c7a50e686c80ea3fe2a28f85d702028fe9eefccb704c257633655b636e",
+     "md5": "17ba595628cbc8b0a8eddacfc1324bec",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2360AB92576C9A845270C3960C92B2",
+   "group": 2,
+   "time": "16:38:52",
+   "sec": 59932,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a65cf1814d58d5ef13109b1e15e350ba97c220ec3308a1f20f1e078f7987ddaf",
+     "md5": "b8a0418cccb6e3b3ccf9ff57fd5e09c9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC4C826B1FB35870E1F48B4176906508",
+   "group": 1,
+   "time": "16:39:01",
+   "sec": 59941,
+   "sender": "m:458935bf01",
+   "text": "عندي جاكيتات وبناطيل جينس\nوملابس بنات نمره18\nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC0FF3F7367BEAF6FA8D4823C677CB05",
+   "group": 1,
+   "time": "16:39:02",
+   "sec": 59942,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "3bcf79190f303a7d"
+   ]
+  },
+  {
+   "id": "AC682D9FA02E7E2405836E0BCA76C919",
+   "group": 1,
+   "time": "16:39:03",
+   "sec": 59943,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "3e9d161b459d5ab04db47da05b1a6276f26f7c3fe957019bad619901c0d11a54",
+     "md5": "6e81caec1fc2e45ef02d372d366805a1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC8E89D4BB9DE4A1179E3A4DA6FE684",
+   "group": 1,
+   "time": "16:39:03",
+   "sec": 59943,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c997201ea37a593f0294456ad3cdfe6e49400ee16a9d0259e489ac70a1dbb4d3",
+     "md5": "2a7ef6744acf7cf297ebc63aa6200e86",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC0C980FF730EFC7165D271CDCF3A27E",
+   "group": 1,
+   "time": "16:39:03",
+   "sec": 59943,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6cef46c052292fa4b2b771caec79ab00e04df10179e8e634348e6477fa9a7f77",
+     "md5": "03b75eea2841458622700199fff02377",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACEFC7F07F574E80372AE0053A8E94FC",
+   "group": 1,
+   "time": "16:39:04",
+   "sec": 59944,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "480f0fabd579618da392047574fc4c7647bc4882a1eb377f1d9fdb0388443ef4",
+     "md5": "eb3b1b9e04500ad51ff1a4c3c37b628f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACBB1E3ABB396AFE88E4104D3E34FC88",
+   "group": 1,
+   "time": "16:39:04",
+   "sec": 59944,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "849745c7a50e686c80ea3fe2a28f85d702028fe9eefccb704c257633655b636e",
+     "md5": "17ba595628cbc8b0a8eddacfc1324bec",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA42C5748A4CFAF80F227D4A626A4C7",
+   "group": 1,
+   "time": "16:39:05",
+   "sec": 59945,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a65cf1814d58d5ef13109b1e15e350ba97c220ec3308a1f20f1e078f7987ddaf",
+     "md5": "b8a0418cccb6e3b3ccf9ff57fd5e09c9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD95DDA5FF0C085B960BACD058A4B15",
+   "group": 3,
+   "time": "16:39:11",
+   "sec": 59951,
+   "sender": "m:458935bf01",
+   "text": "عندي جاكيتات وبناطيل جينس\nوملابس بنات نمره18\nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC675808369E4D5C12A209D9ACA05314",
+   "group": 3,
+   "time": "16:39:12",
+   "sec": 59952,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "3e9d161b459d5ab04db47da05b1a6276f26f7c3fe957019bad619901c0d11a54",
+     "md5": "6e81caec1fc2e45ef02d372d366805a1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE6E0E15589CD03347B9386905C4CC3",
+   "group": 3,
+   "time": "16:39:13",
+   "sec": 59953,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c997201ea37a593f0294456ad3cdfe6e49400ee16a9d0259e489ac70a1dbb4d3",
+     "md5": "2a7ef6744acf7cf297ebc63aa6200e86",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC0976FC4B93ACEA5C92A7EC2A34AD3F",
+   "group": 3,
+   "time": "16:39:13",
+   "sec": 59953,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6cef46c052292fa4b2b771caec79ab00e04df10179e8e634348e6477fa9a7f77",
+     "md5": "03b75eea2841458622700199fff02377",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB0909DF59A8FAADD020BB50AF87F09",
+   "group": 3,
+   "time": "16:39:13",
+   "sec": 59953,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "480f0fabd579618da392047574fc4c7647bc4882a1eb377f1d9fdb0388443ef4",
+     "md5": "eb3b1b9e04500ad51ff1a4c3c37b628f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC770142E6C386B622A8E60031E6CDAB",
+   "group": 3,
+   "time": "16:39:14",
+   "sec": 59954,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "849745c7a50e686c80ea3fe2a28f85d702028fe9eefccb704c257633655b636e",
+     "md5": "17ba595628cbc8b0a8eddacfc1324bec",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6B748551FA508DD76850D40A923BC3",
+   "group": 3,
+   "time": "16:39:14",
+   "sec": 59954,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a65cf1814d58d5ef13109b1e15e350ba97c220ec3308a1f20f1e078f7987ddaf",
+     "md5": "b8a0418cccb6e3b3ccf9ff57fd5e09c9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB8656E5FF5C529340664225BC4CB9E",
+   "group": 4,
+   "time": "16:39:29",
+   "sec": 59969,
+   "sender": "m:458935bf01",
+   "text": "عندي جاكيتات وبناطيل جينس\nوملابس بنات نمره18\nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAE08979D3523EACBB9103F3AE62B88",
+   "group": 4,
+   "time": "16:39:30",
+   "sec": 59970,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "3bcf79190f303a7d"
+   ]
+  },
+  {
+   "id": "AC8FCF724031CC71B7EEA67E658DA09E",
+   "group": 4,
+   "time": "16:39:31",
+   "sec": 59971,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "3e9d161b459d5ab04db47da05b1a6276f26f7c3fe957019bad619901c0d11a54",
+     "md5": "6e81caec1fc2e45ef02d372d366805a1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC71B31EF21690DD5FB59842594C1D81",
+   "group": 4,
+   "time": "16:39:31",
+   "sec": 59971,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6cef46c052292fa4b2b771caec79ab00e04df10179e8e634348e6477fa9a7f77",
+     "md5": "03b75eea2841458622700199fff02377",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5BD805CB9B8C8306499C4296684493",
+   "group": 4,
+   "time": "16:39:31",
+   "sec": 59971,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c997201ea37a593f0294456ad3cdfe6e49400ee16a9d0259e489ac70a1dbb4d3",
+     "md5": "2a7ef6744acf7cf297ebc63aa6200e86",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD0691A2CB93665C73F3D62AAE32104",
+   "group": 4,
+   "time": "16:39:32",
+   "sec": 59972,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "480f0fabd579618da392047574fc4c7647bc4882a1eb377f1d9fdb0388443ef4",
+     "md5": "eb3b1b9e04500ad51ff1a4c3c37b628f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7BBCCA74A156EF2841F9832F774993",
+   "group": 4,
+   "time": "16:39:32",
+   "sec": 59972,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "849745c7a50e686c80ea3fe2a28f85d702028fe9eefccb704c257633655b636e",
+     "md5": "17ba595628cbc8b0a8eddacfc1324bec",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACFFA04DC967C172565F287015BF3CBC",
+   "group": 4,
+   "time": "16:39:32",
+   "sec": 59972,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a65cf1814d58d5ef13109b1e15e350ba97c220ec3308a1f20f1e078f7987ddaf",
+     "md5": "b8a0418cccb6e3b3ccf9ff57fd5e09c9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC50B9601E33FEB0F56C8574A9B05566",
+   "group": 5,
+   "time": "16:40:02",
+   "sec": 60002,
+   "sender": "m:458935bf01",
+   "text": "عندي جاكيتات وبناطيل جينس\nوملابس بنات نمره18\nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC11AE2A1B5EDBB6BB634D8850B11722",
+   "group": 5,
+   "time": "16:40:03",
+   "sec": 60003,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "3bcf79190f303a7d"
+   ]
+  },
+  {
+   "id": "AC7E9974115FBC7AD06E7B6FE3042AB3",
+   "group": 5,
+   "time": "16:40:03",
+   "sec": 60003,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "3e9d161b459d5ab04db47da05b1a6276f26f7c3fe957019bad619901c0d11a54",
+     "md5": "6e81caec1fc2e45ef02d372d366805a1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6BF07D573CCEFB87E183D3877FB323",
+   "group": 5,
+   "time": "16:40:04",
+   "sec": 60004,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6cef46c052292fa4b2b771caec79ab00e04df10179e8e634348e6477fa9a7f77",
+     "md5": "03b75eea2841458622700199fff02377",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2748A302F977524EE08CAC7C283CDE",
+   "group": 5,
+   "time": "16:40:04",
+   "sec": 60004,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c997201ea37a593f0294456ad3cdfe6e49400ee16a9d0259e489ac70a1dbb4d3",
+     "md5": "2a7ef6744acf7cf297ebc63aa6200e86",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC0A46839877534AB1EC29D3020249FA",
+   "group": 5,
+   "time": "16:40:04",
+   "sec": 60004,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "480f0fabd579618da392047574fc4c7647bc4882a1eb377f1d9fdb0388443ef4",
+     "md5": "eb3b1b9e04500ad51ff1a4c3c37b628f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC4311501CF2804F711850D867934FD4",
+   "group": 5,
+   "time": "16:40:05",
+   "sec": 60005,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "849745c7a50e686c80ea3fe2a28f85d702028fe9eefccb704c257633655b636e",
+     "md5": "17ba595628cbc8b0a8eddacfc1324bec",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB664F32FF11EC0817D468F99CA317C",
+   "group": 5,
+   "time": "16:40:05",
+   "sec": 60005,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "a65cf1814d58d5ef13109b1e15e350ba97c220ec3308a1f20f1e078f7987ddaf",
+     "md5": "b8a0418cccb6e3b3ccf9ff57fd5e09c9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6246CEBEA8216EDC13ADC51B01C492",
+   "group": 5,
+   "time": "17:06:40",
+   "sec": 61600,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC28F22D7D32151E694D48D731F4ACC0",
+   "group": 4,
+   "time": "17:06:46",
+   "sec": 61606,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAD222E6BE87ABC1B923174F4AF37F6",
+   "group": 3,
+   "time": "17:06:56",
+   "sec": 61616,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB725D71EA6BF737EAFBC2EC4EAD31D",
+   "group": 1,
+   "time": "17:07:06",
+   "sec": 61626,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA6E7BDE127F9D243037BEDAE6A55A5",
+   "group": 2,
+   "time": "17:07:34",
+   "sec": 61654,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC71B940E6552B52BBDFFF87DFAA9BC5",
+   "group": 6,
+   "time": "17:07:43",
+   "sec": 61663,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -389,6 +1198,51 @@
    "whoHashes": [
     "83abd9390cd00198"
    ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-20T14:58:29.037Z",
+   "time": "16:58:29",
+   "count": 1,
+   "whoHashes": [
+    "a0e66ae7e6fe2e83"
+   ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 5,
+   "at": "2026-12-20T15:06:36.000Z",
+   "time": "17:06:36",
+   "targetId": "AC11AE2A1B5EDBB6BB634D8850B11722"
+  },
+  {
+   "type": "message-deleted",
+   "group": 4,
+   "at": "2026-12-20T15:06:42.000Z",
+   "time": "17:06:42",
+   "targetId": "ACAE08979D3523EACBB9103F3AE62B88"
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-20T15:07:02.000Z",
+   "time": "17:07:02",
+   "targetId": "AC0FF3F7367BEAF6FA8D4823C677CB05"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-20T15:07:28.000Z",
+   "time": "17:07:28",
+   "targetId": "AC3BFA0E5FB5B6294B63A22567225DD0"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-20T15:07:39.000Z",
+   "time": "17:07:39",
+   "targetId": "ACE33049FF4621BA15F1375B23624615"
   }
  ]
 }
