@@ -1770,6 +1770,186 @@
    "phoneHashes": [
     "7900016a24dcbc2e"
    ]
+  },
+  {
+   "id": "3AC30BD6786D60C4D1E2",
+   "group": 4,
+   "time": "18:17:58",
+   "sec": 65878,
+   "sender": "m:808d1308f9",
+   "text": "عندي الجلي هاد نصو مش مستعمل للي ودها تاخذة الاستلام ضروري بكرا تل السبع \n[טלפון]",
+   "media": [
+    {
+     "sha256": "20afa0d1278985f6898284bd28b1ad413e33c2092fce82c4d0facc7c285f0ad4",
+     "md5": "028226335cd8a092ced399f1b4d9e42a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d2f85959fe319c3b"
+   ]
+  },
+  {
+   "id": "3ADA3B4A9E2F9EF4677C",
+   "group": 3,
+   "time": "18:18:03",
+   "sec": 65883,
+   "sender": "m:808d1308f9",
+   "text": "عندي الجلي هاد نصو مش مستعمل للي ودها تاخذة الاستلام ضروري بكرا تل السبع \n[טלפון]",
+   "media": [
+    {
+     "sha256": "20afa0d1278985f6898284bd28b1ad413e33c2092fce82c4d0facc7c285f0ad4",
+     "md5": "028226335cd8a092ced399f1b4d9e42a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d2f85959fe319c3b"
+   ]
+  },
+  {
+   "id": "3A857D406DDC8665B745",
+   "group": 6,
+   "time": "18:18:05",
+   "sec": 65885,
+   "sender": "m:808d1308f9",
+   "text": "عندي الجلي هاد نصو مش مستعمل للي ودها تاخذة الاستلام ضروري بكرا تل السبع \n[טלפון]",
+   "media": [
+    {
+     "sha256": "20afa0d1278985f6898284bd28b1ad413e33c2092fce82c4d0facc7c285f0ad4",
+     "md5": "028226335cd8a092ced399f1b4d9e42a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d2f85959fe319c3b"
+   ]
+  },
+  {
+   "id": "3AFB5E042EE2691BD1E4",
+   "group": 2,
+   "time": "18:18:06",
+   "sec": 65886,
+   "sender": "m:808d1308f9",
+   "text": "عندي الجلي هاد نصو مش مستعمل للي ودها تاخذة الاستلام ضروري بكرا تل السبع \n[טלפון]",
+   "media": [
+    {
+     "sha256": "20afa0d1278985f6898284bd28b1ad413e33c2092fce82c4d0facc7c285f0ad4",
+     "md5": "028226335cd8a092ced399f1b4d9e42a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d2f85959fe319c3b"
+   ]
+  },
+  {
+   "id": "3AE41A848149B591C702",
+   "group": 1,
+   "time": "18:18:07",
+   "sec": 65887,
+   "sender": "m:808d1308f9",
+   "text": "عندي الجلي هاد نصو مش مستعمل للي ودها تاخذة الاستلام ضروري بكرا تل السبع \n[טלפון]",
+   "media": [
+    {
+     "sha256": "20afa0d1278985f6898284bd28b1ad413e33c2092fce82c4d0facc7c285f0ad4",
+     "md5": "028226335cd8a092ced399f1b4d9e42a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d2f85959fe319c3b"
+   ]
+  },
+  {
+   "id": "3A050E87AA3022298DF1",
+   "group": 5,
+   "time": "18:18:09",
+   "sec": 65889,
+   "sender": "m:808d1308f9",
+   "text": "عندي الجلي هاد نصو مش مستعمل للي ودها تاخذة الاستلام ضروري بكرا تل السبع \n[טלפון]",
+   "media": [
+    {
+     "sha256": "20afa0d1278985f6898284bd28b1ad413e33c2092fce82c4d0facc7c285f0ad4",
+     "md5": "028226335cd8a092ced399f1b4d9e42a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d2f85959fe319c3b"
+   ]
+  },
+  {
+   "id": "3AB2B50951E6D0CF17CD",
+   "group": 1,
+   "time": "18:26:18",
+   "sec": 66378,
+   "sender": "m:808d1308f9",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8B1E6B6AE01594C7C9",
+   "group": 2,
+   "time": "18:26:38",
+   "sec": 66398,
+   "sender": "m:808d1308f9",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A367E7E13DEDB44A1AB",
+   "group": 6,
+   "time": "18:26:52",
+   "sec": 66412,
+   "sender": "m:808d1308f9",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF7CE0E1DEBA4C41E9F",
+   "group": 3,
+   "time": "18:27:24",
+   "sec": 66444,
+   "sender": "m:808d1308f9",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF3772B28A65E5C94B2",
+   "group": 4,
+   "time": "18:27:39",
+   "sec": 66459,
+   "sender": "m:808d1308f9",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A62D9D4FFD65574846D",
+   "group": 5,
+   "time": "18:28:01",
+   "sec": 66481,
+   "sender": "m:808d1308f9",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1912,6 +2092,56 @@
    "at": "2026-12-20T15:07:39.000Z",
    "time": "17:07:39",
    "targetId": "ACE33049FF4621BA15F1375B23624615"
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-20T16:24:58.683Z",
+   "time": "18:24:58",
+   "count": 1,
+   "whoHashes": [
+    "b09a42b70f7c4cd3"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-20T16:26:55.723Z",
+   "time": "18:26:55",
+   "count": 1,
+   "whoHashes": [
+    "b6754aebbcd642dc"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-20T16:32:08.654Z",
+   "time": "18:32:08",
+   "count": 1,
+   "whoHashes": [
+    "1917b4588cc75ff6"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-20T16:45:54.206Z",
+   "time": "18:45:54",
+   "count": 1,
+   "whoHashes": [
+    "6eed915eac508532"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-20T17:05:31.204Z",
+   "time": "19:05:31",
+   "count": 1,
+   "whoHashes": [
+    "0e3b679eabea73e5"
+   ]
   }
  ]
 }
