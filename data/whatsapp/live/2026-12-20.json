@@ -237,6 +237,61 @@
    "phoneHashes": [
     "50a9df546e1583a0"
    ]
+  },
+  {
+   "id": "AC8240DC173D06BCE98CF1A60E94E07F",
+   "group": 1,
+   "time": "09:33:38",
+   "sec": 34418,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6C9A9D48293CE7069345ECEE0A4998",
+   "group": 2,
+   "time": "09:33:51",
+   "sec": 34431,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC1FF13950A898C6DD878B07396AE00",
+   "group": 3,
+   "time": "09:33:59",
+   "sec": 34439,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA7940AB65FD3143C94383FAB891EFE",
+   "group": 4,
+   "time": "09:34:09",
+   "sec": 34449,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC90A433EFED044933F738572EB255AA",
+   "group": 6,
+   "time": "09:34:21",
+   "sec": 34461,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -259,6 +314,41 @@
    "whoHashes": [
     "03a30a3faea93f92"
    ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-20T07:33:33.000Z",
+   "time": "09:33:33",
+   "targetId": "AC62C78DF55E0D4CBCEF4D241982D2E1"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-20T07:33:47.000Z",
+   "time": "09:33:47",
+   "targetId": "ACA32722D4888CBA91472C9D86452990"
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-20T07:33:57.000Z",
+   "time": "09:33:57",
+   "targetId": "AC8F4CE6D5F1ADCD07399A756D995F3E"
+  },
+  {
+   "type": "message-deleted",
+   "group": 4,
+   "at": "2026-12-20T07:34:03.000Z",
+   "time": "09:34:03",
+   "targetId": "AC6B989139846EB4E6FBECD0F7632FD2"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-20T07:34:15.000Z",
+   "time": "09:34:15",
+   "targetId": "AC4A34B23FB5FD76998795915FC61BC8"
   }
  ]
 }
