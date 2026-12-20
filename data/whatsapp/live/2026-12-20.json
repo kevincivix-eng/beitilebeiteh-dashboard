@@ -2152,6 +2152,46 @@
    "whoHashes": [
     "b49d2cc816319d88"
    ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-20T18:28:37.808Z",
+   "time": "20:28:37",
+   "count": 1,
+   "whoHashes": [
+    "074e162a2f72884d"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-20T18:35:58.442Z",
+   "time": "20:35:58",
+   "count": 1,
+   "whoHashes": [
+    "518bdcd5d2254c30"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-20T18:42:53.262Z",
+   "time": "20:42:53",
+   "count": 1,
+   "whoHashes": [
+    "3d2f619883116403"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-20T19:04:39.999Z",
+   "time": "21:04:39",
+   "count": 1,
+   "whoHashes": [
+    "efccba762e25f883"
+   ]
   }
  ]
 }
