@@ -369,6 +369,26 @@
    "whoHashes": [
     "907ff461ccef63d1"
    ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-20T09:38:40.771Z",
+   "time": "11:38:40",
+   "count": 1,
+   "whoHashes": [
+    "83abd9390cd00198"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-20T09:38:49.375Z",
+   "time": "11:38:49",
+   "count": 1,
+   "whoHashes": [
+    "83abd9390cd00198"
+   ]
   }
  ]
 }
