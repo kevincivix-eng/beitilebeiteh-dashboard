@@ -654,6 +654,416 @@
    "phoneHashes": [
     "61cba5ec45d6f17a"
    ]
+  },
+  {
+   "id": "3A8167D3167AD5E532CD",
+   "group": 2,
+   "time": "18:35:38",
+   "sec": 66938,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "259e4b9d45a055349762eaff003a15ff327a29b791a1ec7995a6498a03caecfe",
+     "md5": "484948ff041a7a84de847303dfae811d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A504E67ED38EB70A4AB",
+   "group": 2,
+   "time": "18:35:39",
+   "sec": 66939,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c291c6b04a858f2199e14c26bfe8b05e3576ac8bf404df2744e49b520e0d1fed",
+     "md5": "5e8342a214cd99304b16ad592c33dbab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A43176BC9B4257D2414",
+   "group": 2,
+   "time": "18:35:39",
+   "sec": 66939,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "713285d26e85faf5b320fb02419c32b787394fc95cfef201110d98d0ac69f0f3",
+     "md5": "bfa63736a7d28241fa87186736d0821a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE6E30015B80D50B7BA",
+   "group": 2,
+   "time": "18:35:40",
+   "sec": 66940,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0fc05ebdfc2172a7"
+   ]
+  },
+  {
+   "id": "3A710918BCB96BCACA97",
+   "group": 2,
+   "time": "18:35:41",
+   "sec": 66941,
+   "sender": "m:89ecf743f6",
+   "text": "مرحبا\nفي تحت مفرد ونص\nللاستلام فوري جنب كسيفة",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3FEDBE7B8C1F52A7C5",
+   "group": 2,
+   "time": "18:35:41",
+   "sec": 66941,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "eafce830603abe0f028035aae9fdc99743a73e7415f490e653d255f112168a3a",
+     "md5": "d85a9347361326ad1068a18ee25f0235",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD7FBFDA4A91AE86713",
+   "group": 2,
+   "time": "18:35:42",
+   "sec": 66942,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]\nعرعره بس الجديه والاستلام فوري",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "262b190b8844df9e"
+   ]
+  },
+  {
+   "id": "3A3AAEB357CA58834E9E",
+   "group": 2,
+   "time": "18:35:42",
+   "sec": 66942,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "eb71548e2f78f4742496089a9e4f186565cbd8442dcf956adc95b62405feda5e",
+     "md5": "ba779c3ce7be34a9fb501784455e080a",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF80DCFB89AE4ACC891",
+   "group": 1,
+   "time": "18:36:02",
+   "sec": 66962,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "259e4b9d45a055349762eaff003a15ff327a29b791a1ec7995a6498a03caecfe",
+     "md5": "484948ff041a7a84de847303dfae811d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A41E8C5733541D72535",
+   "group": 1,
+   "time": "18:36:03",
+   "sec": 66963,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "713285d26e85faf5b320fb02419c32b787394fc95cfef201110d98d0ac69f0f3",
+     "md5": "bfa63736a7d28241fa87186736d0821a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A342182B395CC380CC6",
+   "group": 1,
+   "time": "18:36:04",
+   "sec": 66964,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0fc05ebdfc2172a7"
+   ]
+  },
+  {
+   "id": "3A406F5659894CCF9514",
+   "group": 1,
+   "time": "18:36:04",
+   "sec": 66964,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c291c6b04a858f2199e14c26bfe8b05e3576ac8bf404df2744e49b520e0d1fed",
+     "md5": "5e8342a214cd99304b16ad592c33dbab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF80CB10E23304B23C2",
+   "group": 1,
+   "time": "18:36:05",
+   "sec": 66965,
+   "sender": "m:89ecf743f6",
+   "text": "مرحبا\nفي تحت مفرد ونص\nللاستلام فوري جنب كسيفة",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A25D807C1A6FFF1ED78",
+   "group": 1,
+   "time": "18:36:06",
+   "sec": 66966,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "eb71548e2f78f4742496089a9e4f186565cbd8442dcf956adc95b62405feda5e",
+     "md5": "ba779c3ce7be34a9fb501784455e080a",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AAF9F90F2E04AC340E1",
+   "group": 1,
+   "time": "18:36:06",
+   "sec": 66966,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "eafce830603abe0f028035aae9fdc99743a73e7415f490e653d255f112168a3a",
+     "md5": "d85a9347361326ad1068a18ee25f0235",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A5ED343ABACC108F4F8",
+   "group": 1,
+   "time": "18:36:07",
+   "sec": 66967,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]\nعرعره بس الجديه والاستلام فوري",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "262b190b8844df9e"
+   ]
+  },
+  {
+   "id": "3AC8B47F0D959D09BA13",
+   "group": 4,
+   "time": "18:36:23",
+   "sec": 66983,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "259e4b9d45a055349762eaff003a15ff327a29b791a1ec7995a6498a03caecfe",
+     "md5": "484948ff041a7a84de847303dfae811d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A207DCB51EFFF985CD1",
+   "group": 4,
+   "time": "18:36:24",
+   "sec": 66984,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "713285d26e85faf5b320fb02419c32b787394fc95cfef201110d98d0ac69f0f3",
+     "md5": "bfa63736a7d28241fa87186736d0821a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A93AAEC6CC015F78202",
+   "group": 4,
+   "time": "18:36:24",
+   "sec": 66984,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c291c6b04a858f2199e14c26bfe8b05e3576ac8bf404df2744e49b520e0d1fed",
+     "md5": "5e8342a214cd99304b16ad592c33dbab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC123B2158794539A24",
+   "group": 4,
+   "time": "18:36:25",
+   "sec": 66985,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0fc05ebdfc2172a7"
+   ]
+  },
+  {
+   "id": "3ACB80A2A33D440430FD",
+   "group": 4,
+   "time": "18:36:26",
+   "sec": 66986,
+   "sender": "m:89ecf743f6",
+   "text": "مرحبا\nفي تحت مفرد ونص\nللاستلام فوري جنب كسيفة",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ADE5CD2E0BCEE5492E6",
+   "group": 4,
+   "time": "18:36:26",
+   "sec": 66986,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "eafce830603abe0f028035aae9fdc99743a73e7415f490e653d255f112168a3a",
+     "md5": "d85a9347361326ad1068a18ee25f0235",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A887070FAFBF8569970",
+   "group": 4,
+   "time": "18:36:27",
+   "sec": 66987,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]\nعرعره بس الجديه والاستلام فوري",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "262b190b8844df9e"
+   ]
+  },
+  {
+   "id": "3AC9CBD0A153F02E20F6",
+   "group": 4,
+   "time": "18:36:27",
+   "sec": 66987,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "eb71548e2f78f4742496089a9e4f186565cbd8442dcf956adc95b62405feda5e",
+     "md5": "ba779c3ce7be34a9fb501784455e080a",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3BD30FDDD838B7E20E570C1BC7082D",
+   "group": 4,
+   "time": "18:41:23",
+   "sec": 67283,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC67C5EA5730D7701102B937DDCEF618",
+   "group": 1,
+   "time": "18:41:36",
+   "sec": 67296,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC03A132EE90A96E716BAABF15A49A75",
+   "group": 2,
+   "time": "18:41:53",
+   "sec": 67313,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF8CB440F362859B9D6E2F0977DD3A0",
+   "group": 6,
+   "time": "18:42:16",
+   "sec": 67336,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -700,6 +1110,26 @@
    "at": "2026-12-21T14:46:08.000Z",
    "time": "16:46:08",
    "targetId": "3A10AF7F0E04AF141C25"
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-21T16:43:31.100Z",
+   "time": "18:43:31",
+   "count": 1,
+   "whoHashes": [
+    "778d2cc65f0b39a1"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-21T17:14:53.887Z",
+   "time": "19:14:53",
+   "count": 1,
+   "whoHashes": [
+    "404af3d303042b6a"
+   ]
   }
  ]
 }
