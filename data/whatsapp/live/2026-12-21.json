@@ -460,6 +460,200 @@
    "phoneHashes": [
     "b7959f21423b931c"
    ]
+  },
+  {
+   "id": "ACD90D87608BBC94CB9B52197C5EA1FC",
+   "group": 6,
+   "time": "17:40:06",
+   "sec": 63606,
+   "sender": "m:458935bf01",
+   "text": "2 فتحات \n2 مسكرات",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1001A8C0015A4F2546B819A380F179",
+   "group": 6,
+   "time": "17:40:06",
+   "sec": 63606,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c45451e7c275b407a1b27db23ac2733807a1bee885293d502f9738edbfeee2c2",
+     "md5": "a18403960b4a9b8648ebf88b0ce8c66b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA6DF05F4DE2D36A698011AB0C7D4E4",
+   "group": 6,
+   "time": "17:40:07",
+   "sec": 63607,
+   "sender": "m:458935bf01",
+   "text": "رهط \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "61cba5ec45d6f17a"
+   ]
+  },
+  {
+   "id": "AC1FEC0EFB5D31E6FA3A4F82E2D21D59",
+   "group": 4,
+   "time": "17:40:15",
+   "sec": 63615,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c45451e7c275b407a1b27db23ac2733807a1bee885293d502f9738edbfeee2c2",
+     "md5": "a18403960b4a9b8648ebf88b0ce8c66b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA2D7DDD6E6B89D687E0CE249CBF2B0",
+   "group": 4,
+   "time": "17:40:16",
+   "sec": 63616,
+   "sender": "m:458935bf01",
+   "text": "2 فتحات \n2 مسكرات",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC39D9DD38870E45A40FEA0498D698C1",
+   "group": 4,
+   "time": "17:40:16",
+   "sec": 63616,
+   "sender": "m:458935bf01",
+   "text": "رهط \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "61cba5ec45d6f17a"
+   ]
+  },
+  {
+   "id": "AC972AD4E0E921AA82DDE6F47F6FEB0D",
+   "group": 5,
+   "time": "17:40:28",
+   "sec": 63628,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c45451e7c275b407a1b27db23ac2733807a1bee885293d502f9738edbfeee2c2",
+     "md5": "a18403960b4a9b8648ebf88b0ce8c66b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC52343E71A4878AAB14DDC80A1E1360",
+   "group": 5,
+   "time": "17:40:29",
+   "sec": 63629,
+   "sender": "m:458935bf01",
+   "text": "2 فتحات \n2 مسكرات",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACFFEA5EBBB883A5FF75048AB588BE84",
+   "group": 5,
+   "time": "17:40:29",
+   "sec": 63629,
+   "sender": "m:458935bf01",
+   "text": "رهط \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "61cba5ec45d6f17a"
+   ]
+  },
+  {
+   "id": "ACDBBE5E268B07CBA53C2AE42512F24B",
+   "group": 1,
+   "time": "17:40:41",
+   "sec": 63641,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c45451e7c275b407a1b27db23ac2733807a1bee885293d502f9738edbfeee2c2",
+     "md5": "a18403960b4a9b8648ebf88b0ce8c66b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3660989FF5818515E6326CD748182F",
+   "group": 1,
+   "time": "17:40:42",
+   "sec": 63642,
+   "sender": "m:458935bf01",
+   "text": "2 فتحات \n2 مسكرات",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5E479B9AB4F387B5BE3C28816ED542",
+   "group": 1,
+   "time": "17:40:43",
+   "sec": 63643,
+   "sender": "m:458935bf01",
+   "text": "رهط \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "61cba5ec45d6f17a"
+   ]
+  },
+  {
+   "id": "ACB472469BBEF1A33A85A95BB97F9EF9",
+   "group": 2,
+   "time": "17:41:26",
+   "sec": 63686,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c45451e7c275b407a1b27db23ac2733807a1bee885293d502f9738edbfeee2c2",
+     "md5": "a18403960b4a9b8648ebf88b0ce8c66b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8A147CE3393C7F60906F86718A3E89",
+   "group": 2,
+   "time": "17:41:28",
+   "sec": 63688,
+   "sender": "m:458935bf01",
+   "text": "رهط \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "61cba5ec45d6f17a"
+   ]
   }
  ],
  "events": [
