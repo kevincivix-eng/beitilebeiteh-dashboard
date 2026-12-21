@@ -2,7 +2,68 @@
  "date": "2026-12-21",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "3A498E476FAC9E47C242",
+   "group": 4,
+   "time": "14:02:34",
+   "sec": 50554,
+   "sender": "m:89ecf743f6",
+   "text": "٥ علب \nتل السبع\n[טלפון]",
+   "media": [
+    {
+     "sha256": "a07e305c86da7e132b1dd66ef3e38a02fecfde3d299106595c5b4259c48d557a",
+     "md5": "480d454bf6b7d447455e8a9f0b486b62",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "e80011ab234c2a8f"
+   ]
+  },
+  {
+   "id": "3AAA719AD012DACFEB64",
+   "group": 3,
+   "time": "14:02:49",
+   "sec": 50569,
+   "sender": "m:89ecf743f6",
+   "text": "٥ علب \nتل السبع\n[טלפון]",
+   "media": [
+    {
+     "sha256": "a07e305c86da7e132b1dd66ef3e38a02fecfde3d299106595c5b4259c48d557a",
+     "md5": "480d454bf6b7d447455e8a9f0b486b62",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "e80011ab234c2a8f"
+   ]
+  },
+  {
+   "id": "3A76D6A771754686DCC8",
+   "group": 3,
+   "time": "14:04:55",
+   "sec": 50695,
+   "sender": "m:89ecf743f6",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFFEFD39551C6D2A5A9",
+   "group": 4,
+   "time": "14:05:07",
+   "sec": 50707,
+   "sender": "m:89ecf743f6",
+   "text": "انححز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  }
+ ],
  "events": [
   {
    "type": "left",
@@ -12,6 +73,16 @@
    "count": 1,
    "whoHashes": [
     "943c9912c3edd56e"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-21T11:37:06.936Z",
+   "time": "13:37:06",
+   "count": 1,
+   "whoHashes": [
+    "287e7644016e7d97"
    ]
   }
  ]
