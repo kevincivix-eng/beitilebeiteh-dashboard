@@ -705,6 +705,129 @@
    "phoneHashes": [
     "94e5c7545f823013"
    ]
+  },
+  {
+   "id": "3AD19BE1B7D05D0E0682",
+   "group": 2,
+   "time": "14:59:50",
+   "sec": 53990,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "794dae50c4776e6c9e071e2bbf764bf44f44658189f96d050f9d34d1b975303f",
+     "md5": "e11ada65d93c265e1d34c4d5f53b7eb3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A28A5FB80D504797137",
+   "group": 1,
+   "time": "14:59:51",
+   "sec": 53991,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "794dae50c4776e6c9e071e2bbf764bf44f44658189f96d050f9d34d1b975303f",
+     "md5": "e11ada65d93c265e1d34c4d5f53b7eb3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFCD88A061F6F48BCFF",
+   "group": 5,
+   "time": "14:59:52",
+   "sec": 53992,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "794dae50c4776e6c9e071e2bbf764bf44f44658189f96d050f9d34d1b975303f",
+     "md5": "e11ada65d93c265e1d34c4d5f53b7eb3",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6D40652E03512624FB",
+   "group": 1,
+   "time": "14:59:54",
+   "sec": 53994,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nموجود جلي بوضع ممتار\nالاستلام من عرعره\nالمعنيه تبعت عهادا الرقم  [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f60e8575ffb39de5"
+   ]
+  },
+  {
+   "id": "3A6BD368808BE71A17E0",
+   "group": 2,
+   "time": "14:59:54",
+   "sec": 53994,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nموجود جلي بوضع ممتار\nالاستلام من عرعره\nالمعنيه تبعت عهادا الرقم  [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f60e8575ffb39de5"
+   ]
+  },
+  {
+   "id": "3A70110A1B806714366E",
+   "group": 5,
+   "time": "14:59:55",
+   "sec": 53995,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nموجود جلي بوضع ممتار\nالاستلام من عرعره\nالمعنيه تبعت عهادا الرقم  [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f60e8575ffb39de5"
+   ]
+  },
+  {
+   "id": "3A019B26BBED0C674198",
+   "group": 1,
+   "time": "15:07:14",
+   "sec": 54434,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ADA657BE9E04E5AAFC4",
+   "group": 5,
+   "time": "15:07:19",
+   "sec": 54439,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6940D32635C944B76F",
+   "group": 2,
+   "time": "15:07:24",
+   "sec": 54444,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -796,6 +919,16 @@
    "count": 1,
    "whoHashes": [
     "555289cc1791a74a"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-22T13:02:52.591Z",
+   "time": "15:02:52",
+   "count": 1,
+   "whoHashes": [
+    "d337e3ccbe53605b"
    ]
   }
  ]
