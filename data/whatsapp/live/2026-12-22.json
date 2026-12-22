@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-22",
+ "source": "wa-live",
+ "tz": "Asia/Jerusalem",
+ "messages": [],
+ "events": [
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-22T07:28:05.197Z",
+   "time": "09:28:05",
+   "count": 1,
+   "whoHashes": [
+    "9eff381c11e8701a"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-22T07:28:09.747Z",
+   "time": "09:28:09",
+   "count": 1,
+   "whoHashes": [
+    "2d50c93e50bda9ab"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 4,
+   "at": "2026-12-22T07:28:31.145Z",
+   "time": "09:28:31",
+   "count": 1,
+   "whoHashes": [
+    "f1a01339637faf5b"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 4,
+   "at": "2026-12-22T07:28:42.592Z",
+   "time": "09:28:42",
+   "count": 1,
+   "whoHashes": [
+    "79bc0c8c8d33bff0"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-22T07:29:08.830Z",
+   "time": "09:29:08",
+   "count": 1,
+   "whoHashes": [
+    "6858e1df71e5a4fd"
+   ]
+  }
+ ]
+}
