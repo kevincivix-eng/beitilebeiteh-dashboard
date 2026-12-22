@@ -828,6 +828,493 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "AC07D2FCE28FBEA7173C0840BFF1BD17",
+   "group": 6,
+   "time": "19:19:34",
+   "sec": 69574,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم \nلبس بيبي اشهر ( بنات )\nاغلبه جديد بالاكياس حقيبه\nقصر السر \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "55f354bdcc5a75d6"
+   ]
+  },
+  {
+   "id": "AC35AD608F792A96875FE736241B2257",
+   "group": 2,
+   "time": "19:19:35",
+   "sec": 69575,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم \nلبس بيبي اشهر ( بنات )\nاغلبه جديد بالاكياس حقيبه\nقصر السر \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "55f354bdcc5a75d6"
+   ]
+  },
+  {
+   "id": "ACA8573DB0FF5971ADC26831471F3872",
+   "group": 3,
+   "time": "19:19:35",
+   "sec": 69575,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم \nلبس بيبي اشهر ( بنات )\nاغلبه جديد بالاكياس حقيبه\nقصر السر \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "55f354bdcc5a75d6"
+   ]
+  },
+  {
+   "id": "AC77F4378F68244769E776956E739A5B",
+   "group": 4,
+   "time": "19:19:35",
+   "sec": 69575,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم \nلبس بيبي اشهر ( بنات )\nاغلبه جديد بالاكياس حقيبه\nقصر السر \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "55f354bdcc5a75d6"
+   ]
+  },
+  {
+   "id": "ACCBC464D7F462E7881A3969972B67F2",
+   "group": 1,
+   "time": "19:19:37",
+   "sec": 69577,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم \nلبس بيبي اشهر ( بنات )\nاغلبه جديد بالاكياس حقيبه\nقصر السر \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "55f354bdcc5a75d6"
+   ]
+  },
+  {
+   "id": "ACD1B8E3217F6E265E37A620CC379CCF",
+   "group": 6,
+   "time": "19:19:37",
+   "sec": 69577,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c60236d20a60abc8946f88c14d3d6c19c315194511ac09aea7f34124250d8480",
+     "md5": "4faed755c90988615fc1bd036d5abea7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACFC0E746C21CCEC3B3960A2AD9FD694",
+   "group": 2,
+   "time": "19:19:38",
+   "sec": 69578,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c60236d20a60abc8946f88c14d3d6c19c315194511ac09aea7f34124250d8480",
+     "md5": "4faed755c90988615fc1bd036d5abea7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC54B2E90D01BC40280BE3AA01716DBB",
+   "group": 3,
+   "time": "19:19:38",
+   "sec": 69578,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1c037007752c4943788b8429e4dea42189b4c3bc00c10c9f2c47ee131cb3af14",
+     "md5": "e61117e1094e82c48d5c73fd4b3b3bac",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC94DCF68CF276B922051FB44F232D12",
+   "group": 4,
+   "time": "19:19:38",
+   "sec": 69578,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1c037007752c4943788b8429e4dea42189b4c3bc00c10c9f2c47ee131cb3af14",
+     "md5": "e61117e1094e82c48d5c73fd4b3b3bac",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC45B18CB59056225DB10D43F21B53A3",
+   "group": 1,
+   "time": "19:19:42",
+   "sec": 69582,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1c037007752c4943788b8429e4dea42189b4c3bc00c10c9f2c47ee131cb3af14",
+     "md5": "e61117e1094e82c48d5c73fd4b3b3bac",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCFA38CD570B956D300E788D80F39A8",
+   "group": 6,
+   "time": "19:19:42",
+   "sec": 69582,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1c037007752c4943788b8429e4dea42189b4c3bc00c10c9f2c47ee131cb3af14",
+     "md5": "e61117e1094e82c48d5c73fd4b3b3bac",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC83797C3011BCC2C4157D82927388ED",
+   "group": 2,
+   "time": "19:19:43",
+   "sec": 69583,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1c037007752c4943788b8429e4dea42189b4c3bc00c10c9f2c47ee131cb3af14",
+     "md5": "e61117e1094e82c48d5c73fd4b3b3bac",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC58FD6206B469E8BC041C9C5DB06ED0",
+   "group": 3,
+   "time": "19:19:43",
+   "sec": 69583,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c60236d20a60abc8946f88c14d3d6c19c315194511ac09aea7f34124250d8480",
+     "md5": "4faed755c90988615fc1bd036d5abea7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF263D6F8E659C8ECC88C3B0A6178CD",
+   "group": 4,
+   "time": "19:19:43",
+   "sec": 69583,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c60236d20a60abc8946f88c14d3d6c19c315194511ac09aea7f34124250d8480",
+     "md5": "4faed755c90988615fc1bd036d5abea7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2CC46C6B9A3EF65958FE8EB4691243",
+   "group": 1,
+   "time": "19:19:44",
+   "sec": 69584,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c60236d20a60abc8946f88c14d3d6c19c315194511ac09aea7f34124250d8480",
+     "md5": "4faed755c90988615fc1bd036d5abea7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3117732911D82A6D2651274BC04003",
+   "group": 5,
+   "time": "19:19:44",
+   "sec": 69584,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم \nلبس بيبي اشهر ( بنات )\nاغلبه جديد بالاكياس حقيبه\nقصر السر \n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "55f354bdcc5a75d6"
+   ]
+  },
+  {
+   "id": "AC2175965D48C75E271CEBEE99BBC623",
+   "group": 5,
+   "time": "19:19:44",
+   "sec": 69584,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c60236d20a60abc8946f88c14d3d6c19c315194511ac09aea7f34124250d8480",
+     "md5": "4faed755c90988615fc1bd036d5abea7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7C70D7B0577D69AEEFF386ABF14B08",
+   "group": 5,
+   "time": "19:19:45",
+   "sec": 69585,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1c037007752c4943788b8429e4dea42189b4c3bc00c10c9f2c47ee131cb3af14",
+     "md5": "e61117e1094e82c48d5c73fd4b3b3bac",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD0543B70278ED6230C777F1D0CE512",
+   "group": 6,
+   "time": "19:23:19",
+   "sec": 69799,
+   "sender": "m:458935bf01",
+   "text": "تيجي تاخذهن من تل السبع ما في توصيل اللي حابه تتواصل مع هالرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "7e5ee5355bc9cc89"
+   ]
+  },
+  {
+   "id": "ACBB0E3B8EBCB95B29E363AD469C6081",
+   "group": 6,
+   "time": "19:23:19",
+   "sec": 69799,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cb57e483a346458611c1bc038f6512c41dea6862dd3d262fae924231ebce7f38",
+     "md5": "28697becc6574a7d55bd0eb45122413d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC00569310F9DB8C682F13DD150FDBF2",
+   "group": 1,
+   "time": "19:23:26",
+   "sec": 69806,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cb57e483a346458611c1bc038f6512c41dea6862dd3d262fae924231ebce7f38",
+     "md5": "28697becc6574a7d55bd0eb45122413d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCB3842FC046860AC11C986E91794AC",
+   "group": 1,
+   "time": "19:23:27",
+   "sec": 69807,
+   "sender": "m:458935bf01",
+   "text": "تيجي تاخذهن من تل السبع ما في توصيل اللي حابه تتواصل مع هالرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "7e5ee5355bc9cc89"
+   ]
+  },
+  {
+   "id": "AC89C701C3147A0A28A9DB82215A89CC",
+   "group": 2,
+   "time": "19:23:41",
+   "sec": 69821,
+   "sender": "m:458935bf01",
+   "text": "تيجي تاخذهن من تل السبع ما في توصيل اللي حابه تتواصل مع هالرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "7e5ee5355bc9cc89"
+   ]
+  },
+  {
+   "id": "AC9857E6575ADDF0E7BC6A7BB431203E",
+   "group": 2,
+   "time": "19:23:41",
+   "sec": 69821,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cb57e483a346458611c1bc038f6512c41dea6862dd3d262fae924231ebce7f38",
+     "md5": "28697becc6574a7d55bd0eb45122413d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC43EEA19DB6AED35882FEF0844FA674",
+   "group": 5,
+   "time": "19:23:51",
+   "sec": 69831,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cb57e483a346458611c1bc038f6512c41dea6862dd3d262fae924231ebce7f38",
+     "md5": "28697becc6574a7d55bd0eb45122413d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC56FE11BABDE5C015D8D6DABB21795",
+   "group": 5,
+   "time": "19:23:52",
+   "sec": 69832,
+   "sender": "m:458935bf01",
+   "text": "تيجي تاخذهن من تل السبع ما في توصيل اللي حابه تتواصل مع هالرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "7e5ee5355bc9cc89"
+   ]
+  },
+  {
+   "id": "ACB8BBF7B6CEC567AF19B17135F15D4D",
+   "group": 4,
+   "time": "19:23:57",
+   "sec": 69837,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cb57e483a346458611c1bc038f6512c41dea6862dd3d262fae924231ebce7f38",
+     "md5": "28697becc6574a7d55bd0eb45122413d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC433059E7087909701971DF4348893",
+   "group": 4,
+   "time": "19:23:57",
+   "sec": 69837,
+   "sender": "m:458935bf01",
+   "text": "تيجي تاخذهن من تل السبع ما في توصيل اللي حابه تتواصل مع هالرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "7e5ee5355bc9cc89"
+   ]
+  },
+  {
+   "id": "AC2F4A6B1645D800BBE88DC04F7A60D8",
+   "group": 4,
+   "time": "19:27:53",
+   "sec": 70073,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACFCAEE6A74D4EEE0FB26D83D5ECD0CA",
+   "group": 5,
+   "time": "19:28:00",
+   "sec": 70080,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDADBC9367341EF1389B588D64129DB",
+   "group": 2,
+   "time": "19:28:10",
+   "sec": 70090,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDDBCD058C91DEF14ED68FA725D42CC",
+   "group": 1,
+   "time": "19:28:19",
+   "sec": 70099,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB13A09CF02E639F2DCE1F1DD3454FC",
+   "group": 6,
+   "time": "19:28:31",
+   "sec": 70111,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -939,6 +1426,51 @@
    "count": 1,
    "whoHashes": [
     "8a1535c0ea1779f9"
+   ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 4,
+   "at": "2026-12-22T17:27:47.000Z",
+   "time": "19:27:47",
+   "targetId": "ACC433059E7087909701971DF4348893"
+  },
+  {
+   "type": "message-deleted",
+   "group": 5,
+   "at": "2026-12-22T17:27:57.000Z",
+   "time": "19:27:57",
+   "targetId": "ACC56FE11BABDE5C015D8D6DABB21795"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-22T17:28:06.000Z",
+   "time": "19:28:06",
+   "targetId": "AC89C701C3147A0A28A9DB82215A89CC"
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-22T17:28:16.000Z",
+   "time": "19:28:16",
+   "targetId": "ACCB3842FC046860AC11C986E91794AC"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-22T17:28:28.000Z",
+   "time": "19:28:28",
+   "targetId": "ACD0543B70278ED6230C777F1D0CE512"
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-22T17:34:25.324Z",
+   "time": "19:34:25",
+   "count": 1,
+   "whoHashes": [
+    "139b6ef2e5393517"
    ]
   }
  ]
