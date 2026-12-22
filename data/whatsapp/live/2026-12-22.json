@@ -182,6 +182,529 @@
    "phoneHashes": [
     "84a51a8fe63b0b94"
    ]
+  },
+  {
+   "id": "3A21AD1FA246A6D5F68F",
+   "group": 4,
+   "time": "11:18:07",
+   "sec": 40687,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "12ad298b574e49cd896297491929ea0eda6491155211144a7da00ce01a10d4cc",
+     "md5": "e12a44c3eb2e18d1af0773bc9071796d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A244E7EC014342C560F",
+   "group": 3,
+   "time": "11:18:08",
+   "sec": 40688,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "12ad298b574e49cd896297491929ea0eda6491155211144a7da00ce01a10d4cc",
+     "md5": "e12a44c3eb2e18d1af0773bc9071796d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD61F3FF66F9422330D",
+   "group": 6,
+   "time": "11:18:08",
+   "sec": 40688,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "12ad298b574e49cd896297491929ea0eda6491155211144a7da00ce01a10d4cc",
+     "md5": "e12a44c3eb2e18d1af0773bc9071796d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE7F785D0FB1280FE67",
+   "group": 1,
+   "time": "11:18:09",
+   "sec": 40689,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "12ad298b574e49cd896297491929ea0eda6491155211144a7da00ce01a10d4cc",
+     "md5": "e12a44c3eb2e18d1af0773bc9071796d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A5D35A764D4851B7ADC",
+   "group": 3,
+   "time": "11:18:10",
+   "sec": 40690,
+   "sender": "m:89ecf743f6",
+   "text": "هدا مش لازمني ادا في حد لازمه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACE170CD58D4E488D86",
+   "group": 4,
+   "time": "11:18:10",
+   "sec": 40690,
+   "sender": "m:89ecf743f6",
+   "text": "هدا مش لازمني ادا في حد لازمه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AB38313DBE46CBEAB88",
+   "group": 6,
+   "time": "11:18:10",
+   "sec": 40690,
+   "sender": "m:89ecf743f6",
+   "text": "هدا مش لازمني ادا في حد لازمه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD248740458E5424D16",
+   "group": 4,
+   "time": "11:18:11",
+   "sec": 40691,
+   "sender": "m:89ecf743f6",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ADD20F6C8FCE57FB831",
+   "group": 6,
+   "time": "11:18:11",
+   "sec": 40691,
+   "sender": "m:89ecf743f6",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ADD7F97B1E67FA68F47",
+   "group": 3,
+   "time": "11:18:12",
+   "sec": 40692,
+   "sender": "m:89ecf743f6",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ADBDC311680790DCDA3",
+   "group": 4,
+   "time": "11:18:12",
+   "sec": 40692,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "94e5c7545f823013"
+   ]
+  },
+  {
+   "id": "3A372364E08C2C2FBB82",
+   "group": 3,
+   "time": "11:18:13",
+   "sec": 40693,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "94e5c7545f823013"
+   ]
+  },
+  {
+   "id": "3AEB2098ACFB7637FFE6",
+   "group": 6,
+   "time": "11:18:13",
+   "sec": 40693,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "94e5c7545f823013"
+   ]
+  },
+  {
+   "id": "AC18FE3C903916190BD50FDDDFA6B44D",
+   "group": 2,
+   "time": "11:19:31",
+   "sec": 40771,
+   "sender": "m:458935bf01",
+   "text": "مرحبا  في عنا زدينات كثير كويسات لون شوكو كذي مودنا اياهن كيف ودي اشيع ع المجموعه ؟؟",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC200858770649DAD980512DD2C80157",
+   "group": 6,
+   "time": "11:19:31",
+   "sec": 40771,
+   "sender": "m:458935bf01",
+   "text": "مرحبا  في عنا زدينات كثير كويسات لون شوكو كذي مودنا اياهن كيف ودي اشيع ع المجموعه ؟؟",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC34FA9416F9AD3EEE67ED96328BEC69",
+   "group": 1,
+   "time": "11:19:32",
+   "sec": 40772,
+   "sender": "m:458935bf01",
+   "text": "مرحبا  في عنا زدينات كثير كويسات لون شوكو كذي مودنا اياهن كيف ودي اشيع ع المجموعه ؟؟",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC9BA5A729858F89AC9F64FEE971915F",
+   "group": 3,
+   "time": "11:19:32",
+   "sec": 40772,
+   "sender": "m:458935bf01",
+   "text": "مرحبا  في عنا زدينات كثير كويسات لون شوكو كذي مودنا اياهن كيف ودي اشيع ع المجموعه ؟؟",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC92BFE06CF4BEA68AF598687D9EA779",
+   "group": 4,
+   "time": "11:19:32",
+   "sec": 40772,
+   "sender": "m:458935bf01",
+   "text": "مرحبا  في عنا زدينات كثير كويسات لون شوكو كذي مودنا اياهن كيف ودي اشيع ع المجموعه ؟؟",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC909A0F05C40BA36D47A7C5FF2BAF95",
+   "group": 2,
+   "time": "11:19:33",
+   "sec": 40773,
+   "sender": "m:458935bf01",
+   "text": "في زيه اثنين",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACBBB0C48887081012B2B61C6311E0A4",
+   "group": 4,
+   "time": "11:19:33",
+   "sec": 40773,
+   "sender": "m:458935bf01",
+   "text": "في زيه اثنين",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD21B92E9BF5A88F5BB72B0615E8611",
+   "group": 6,
+   "time": "11:19:33",
+   "sec": 40773,
+   "sender": "m:458935bf01",
+   "text": "في زيه اثنين",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC4D565865816DF8A9D22272C419308E",
+   "group": 1,
+   "time": "11:19:34",
+   "sec": 40774,
+   "sender": "m:458935bf01",
+   "text": "في زيه اثنين",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC441380CDBD3DAD581B43C0BE945144",
+   "group": 3,
+   "time": "11:19:34",
+   "sec": 40774,
+   "sender": "m:458935bf01",
+   "text": "في زيه اثنين",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC021B1F8B68FDA154D81DD94205D309",
+   "group": 6,
+   "time": "11:19:34",
+   "sec": 40774,
+   "sender": "m:458935bf01",
+   "text": "كسيفه [טלפון]",
+   "media": [
+    {
+     "sha256": "e1291564420dd7a4b799085ff5eb834b7b67ed80fc602c06c8117586809d32bd",
+     "md5": "dcef254cecbe6e3f87ddd8e9750d125c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "c93a6ddbbf513849"
+   ]
+  },
+  {
+   "id": "AC1B55C89C9A0382D9C001F9E915FA04",
+   "group": 1,
+   "time": "11:19:35",
+   "sec": 40775,
+   "sender": "m:458935bf01",
+   "text": "كسيفه [טלפון]",
+   "media": [
+    {
+     "sha256": "e1291564420dd7a4b799085ff5eb834b7b67ed80fc602c06c8117586809d32bd",
+     "md5": "dcef254cecbe6e3f87ddd8e9750d125c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "c93a6ddbbf513849"
+   ]
+  },
+  {
+   "id": "ACBCEFBE8D2D594D7490213F2BA90DEF",
+   "group": 2,
+   "time": "11:19:35",
+   "sec": 40775,
+   "sender": "m:458935bf01",
+   "text": "كسيفه [טלפון]",
+   "media": [
+    {
+     "sha256": "e1291564420dd7a4b799085ff5eb834b7b67ed80fc602c06c8117586809d32bd",
+     "md5": "dcef254cecbe6e3f87ddd8e9750d125c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "c93a6ddbbf513849"
+   ]
+  },
+  {
+   "id": "AC4BB34CC9C00C7B784D8C47E9B6529B",
+   "group": 4,
+   "time": "11:19:35",
+   "sec": 40775,
+   "sender": "m:458935bf01",
+   "text": "كسيفه [טלפון]",
+   "media": [
+    {
+     "sha256": "e1291564420dd7a4b799085ff5eb834b7b67ed80fc602c06c8117586809d32bd",
+     "md5": "dcef254cecbe6e3f87ddd8e9750d125c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "c93a6ddbbf513849"
+   ]
+  },
+  {
+   "id": "AC92FE68A2D77D4D4717D6A1CFDFCC52",
+   "group": 3,
+   "time": "11:19:36",
+   "sec": 40776,
+   "sender": "m:458935bf01",
+   "text": "كسيفه [טלפון]",
+   "media": [
+    {
+     "sha256": "e1291564420dd7a4b799085ff5eb834b7b67ed80fc602c06c8117586809d32bd",
+     "md5": "dcef254cecbe6e3f87ddd8e9750d125c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "c93a6ddbbf513849"
+   ]
+  },
+  {
+   "id": "ACD0580E3A8EB119F96BEC46165E80BD",
+   "group": 3,
+   "time": "11:20:13",
+   "sec": 40813,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC18C326B4CF4906ECD774C4F3D41429",
+   "group": 1,
+   "time": "11:20:21",
+   "sec": 40821,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACBFA895A244EA3845310AA6EA68AC33",
+   "group": 6,
+   "time": "11:20:27",
+   "sec": 40827,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCACD7243F3252155BA7591A7948D78",
+   "group": 2,
+   "time": "11:20:35",
+   "sec": 40835,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC4899D209C2D8983C8BA5C2C09C6D06",
+   "group": 4,
+   "time": "11:20:42",
+   "sec": 40842,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC2C026C77245C8BAFABCA82C40AB71",
+   "group": 4,
+   "time": "11:31:02",
+   "sec": 41462,
+   "sender": "m:458935bf01",
+   "text": "لنحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC888A0CB748F6A75354DCAEE56E8B75",
+   "group": 2,
+   "time": "11:31:10",
+   "sec": 41470,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDFBF4B49A5019BAEAC9DEBB97284A4",
+   "group": 6,
+   "time": "11:31:15",
+   "sec": 41475,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC45E4650359F20E9BA7D87B928F7EF1",
+   "group": 1,
+   "time": "11:31:21",
+   "sec": 41481,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2C969AFEC19312C992A04141A2C9CD",
+   "group": 3,
+   "time": "11:31:27",
+   "sec": 41487,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A49E3297BB1DAB81592",
+   "group": 1,
+   "time": "11:41:10",
+   "sec": 42070,
+   "sender": "m:89ecf743f6",
+   "text": "هدا مش لازمني ادا في حد لازمه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF30745B4E772549C78",
+   "group": 1,
+   "time": "11:41:16",
+   "sec": 42076,
+   "sender": "m:89ecf743f6",
+   "text": "رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC6DCB6C0508D037FAC",
+   "group": 1,
+   "time": "11:41:21",
+   "sec": 42081,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "94e5c7545f823013"
+   ]
   }
  ],
  "events": [
@@ -243,6 +766,26 @@
    "count": 1,
    "whoHashes": [
     "f1a01339637faf5b"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-22T09:27:33.030Z",
+   "time": "11:27:33",
+   "count": 1,
+   "whoHashes": [
+    "c3e9c1385cb78dd4"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-22T09:49:36.966Z",
+   "time": "11:49:36",
+   "count": 1,
+   "whoHashes": [
+    "d0fd438b56249658"
    ]
   }
  ]
