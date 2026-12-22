@@ -2,7 +2,188 @@
  "date": "2026-12-22",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "ACB978EEA9F5FB9DE7B9D193836D3EF1",
+   "group": 2,
+   "time": "11:00:56",
+   "sec": 39656,
+   "sender": "m:458935bf01",
+   "text": "رهط حاره 3  [טלפון]",
+   "media": [
+    {
+     "sha256": "613131ca122fbc036988924ccb4787286cefb0ac41424cbf1132f8b0b3f1118d",
+     "md5": "19dd9285943cec1e8efd202615f4b10e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "84a51a8fe63b0b94"
+   ]
+  },
+  {
+   "id": "AC44BA2FDDEB6C7EB28D829696C3AFF7",
+   "group": 6,
+   "time": "11:00:56",
+   "sec": 39656,
+   "sender": "m:458935bf01",
+   "text": "رهط حاره 3  [טלפון]",
+   "media": [
+    {
+     "sha256": "613131ca122fbc036988924ccb4787286cefb0ac41424cbf1132f8b0b3f1118d",
+     "md5": "19dd9285943cec1e8efd202615f4b10e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "84a51a8fe63b0b94"
+   ]
+  },
+  {
+   "id": "AC284FD0B8EA9B539114439C4B1460E9",
+   "group": 3,
+   "time": "11:00:57",
+   "sec": 39657,
+   "sender": "m:458935bf01",
+   "text": "رهط حاره 3  [טלפון]",
+   "media": [
+    {
+     "sha256": "613131ca122fbc036988924ccb4787286cefb0ac41424cbf1132f8b0b3f1118d",
+     "md5": "19dd9285943cec1e8efd202615f4b10e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "84a51a8fe63b0b94"
+   ]
+  },
+  {
+   "id": "ACD6214103A8E049521B956032CE77E3",
+   "group": 4,
+   "time": "11:00:57",
+   "sec": 39657,
+   "sender": "m:458935bf01",
+   "text": "رهط حاره 3  [טלפון]",
+   "media": [
+    {
+     "sha256": "613131ca122fbc036988924ccb4787286cefb0ac41424cbf1132f8b0b3f1118d",
+     "md5": "19dd9285943cec1e8efd202615f4b10e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "84a51a8fe63b0b94"
+   ]
+  },
+  {
+   "id": "AC69A9670FC5AB4818ADF1B5F87E4C44",
+   "group": 1,
+   "time": "11:00:58",
+   "sec": 39658,
+   "sender": "m:458935bf01",
+   "text": "رهط حاره 3  [טלפון]",
+   "media": [
+    {
+     "sha256": "613131ca122fbc036988924ccb4787286cefb0ac41424cbf1132f8b0b3f1118d",
+     "md5": "19dd9285943cec1e8efd202615f4b10e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "84a51a8fe63b0b94"
+   ]
+  },
+  {
+   "id": "AC6EE1FA9D5CB62F480ACA6B11F7B335",
+   "group": 2,
+   "time": "11:00:58",
+   "sec": 39658,
+   "sender": "m:458935bf01",
+   "text": "الي بدها تيجي اليوم تاخدهم بدون حجز الي بتجي اول تاخدهم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1FDF95CF4BB001EBAC85A527C5B656",
+   "group": 6,
+   "time": "11:00:58",
+   "sec": 39658,
+   "sender": "m:458935bf01",
+   "text": "الي بدها تيجي اليوم تاخدهم بدون حجز الي بتجي اول تاخدهم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3BB27C51BFBC047D79A4CE3EFCB705",
+   "group": 1,
+   "time": "11:00:59",
+   "sec": 39659,
+   "sender": "m:458935bf01",
+   "text": "الي بدها تيجي اليوم تاخدهم بدون حجز الي بتجي اول تاخدهم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC9A6DD148B37A3B6BAB332B72E5E7E",
+   "group": 3,
+   "time": "11:00:59",
+   "sec": 39659,
+   "sender": "m:458935bf01",
+   "text": "الي بدها تيجي اليوم تاخدهم بدون حجز الي بتجي اول تاخدهم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC428538786EFCADE0EF2CEFB48C4297",
+   "group": 4,
+   "time": "11:00:59",
+   "sec": 39659,
+   "sender": "m:458935bf01",
+   "text": "الي بدها تيجي اليوم تاخدهم بدون حجز الي بتجي اول تاخدهم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC024521CD7312640826CE023EA691EC",
+   "group": 5,
+   "time": "11:09:04",
+   "sec": 40144,
+   "sender": "m:458935bf01",
+   "text": "الي بدها تيجي اليوم تاخدهم بدون حجز الي بتجي اول تاخدهم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2800C3385AFE9555493F317A0DB419",
+   "group": 5,
+   "time": "11:09:04",
+   "sec": 40144,
+   "sender": "m:458935bf01",
+   "text": "رهط حاره 3  [טלפון]",
+   "media": [
+    {
+     "sha256": "613131ca122fbc036988924ccb4787286cefb0ac41424cbf1132f8b0b3f1118d",
+     "md5": "19dd9285943cec1e8efd202615f4b10e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "84a51a8fe63b0b94"
+   ]
+  }
+ ],
  "events": [
   {
    "type": "joined",
@@ -52,6 +233,16 @@
    "count": 1,
    "whoHashes": [
     "6858e1df71e5a4fd"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-22T09:10:41.569Z",
+   "time": "11:10:41",
+   "count": 1,
+   "whoHashes": [
+    "f1a01339637faf5b"
    ]
   }
  ]
