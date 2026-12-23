@@ -2,7 +2,188 @@
  "date": "2026-12-23",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "3AE5AC533B66E2B66E49",
+   "group": 4,
+   "time": "10:47:41",
+   "sec": 38861,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1a5380d9db0db040dfda033c0b07aef540b73c161a47244709f26dcb0948207c",
+     "md5": "dfe95930ce01b785ba5674f2697dbc7e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC2156F2C04900605FB",
+   "group": 6,
+   "time": "10:47:42",
+   "sec": 38862,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1a5380d9db0db040dfda033c0b07aef540b73c161a47244709f26dcb0948207c",
+     "md5": "dfe95930ce01b785ba5674f2697dbc7e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE0F6A47F8B593D774F",
+   "group": 3,
+   "time": "10:47:44",
+   "sec": 38864,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1a5380d9db0db040dfda033c0b07aef540b73c161a47244709f26dcb0948207c",
+     "md5": "dfe95930ce01b785ba5674f2697dbc7e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFA84DE551B54453E34",
+   "group": 4,
+   "time": "10:47:44",
+   "sec": 38864,
+   "sender": "m:89ecf743f6",
+   "text": "اواعي نمره اكس لارج وضعهم اجداد ملبوس مره وحده تل السبع استلام اليوم \n[טלפון]",
+   "media": [
+    {
+     "sha256": "be4b56643d538376d928474eb3335c3cfb4bea06520141ad21a47d6d54c1a5e4",
+     "md5": "93b3edbf34d62ef169fb1b669be7d1f0",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4517db1b9f5dc539"
+   ]
+  },
+  {
+   "id": "3A49052D7C1D5F48F29D",
+   "group": 6,
+   "time": "10:47:44",
+   "sec": 38864,
+   "sender": "m:89ecf743f6",
+   "text": "اواعي نمره اكس لارج وضعهم اجداد ملبوس مره وحده تل السبع استلام اليوم \n[טלפון]",
+   "media": [
+    {
+     "sha256": "be4b56643d538376d928474eb3335c3cfb4bea06520141ad21a47d6d54c1a5e4",
+     "md5": "93b3edbf34d62ef169fb1b669be7d1f0",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4517db1b9f5dc539"
+   ]
+  },
+  {
+   "id": "3A33F0DEE0BA2026E9F0",
+   "group": 2,
+   "time": "10:47:45",
+   "sec": 38865,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1a5380d9db0db040dfda033c0b07aef540b73c161a47244709f26dcb0948207c",
+     "md5": "dfe95930ce01b785ba5674f2697dbc7e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF61650207C89568629",
+   "group": 1,
+   "time": "10:47:47",
+   "sec": 38867,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1a5380d9db0db040dfda033c0b07aef540b73c161a47244709f26dcb0948207c",
+     "md5": "dfe95930ce01b785ba5674f2697dbc7e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A1951392B8F9D6B2DA7",
+   "group": 3,
+   "time": "10:47:47",
+   "sec": 38867,
+   "sender": "m:89ecf743f6",
+   "text": "اواعي نمره اكس لارج وضعهم اجداد ملبوس مره وحده تل السبع استلام اليوم \n[טלפון]",
+   "media": [
+    {
+     "sha256": "be4b56643d538376d928474eb3335c3cfb4bea06520141ad21a47d6d54c1a5e4",
+     "md5": "93b3edbf34d62ef169fb1b669be7d1f0",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4517db1b9f5dc539"
+   ]
+  },
+  {
+   "id": "3AFD219936E30424105F",
+   "group": 1,
+   "time": "10:47:48",
+   "sec": 38868,
+   "sender": "m:89ecf743f6",
+   "text": "اواعي نمره اكس لارج وضعهم اجداد ملبوس مره وحده تل السبع استلام اليوم \n[טלפון]",
+   "media": [
+    {
+     "sha256": "be4b56643d538376d928474eb3335c3cfb4bea06520141ad21a47d6d54c1a5e4",
+     "md5": "93b3edbf34d62ef169fb1b669be7d1f0",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4517db1b9f5dc539"
+   ]
+  },
+  {
+   "id": "3A58F9AB92F3047C5AA0",
+   "group": 2,
+   "time": "10:47:48",
+   "sec": 38868,
+   "sender": "m:89ecf743f6",
+   "text": "اواعي نمره اكس لارج وضعهم اجداد ملبوس مره وحده تل السبع استلام اليوم \n[טלפון]",
+   "media": [
+    {
+     "sha256": "be4b56643d538376d928474eb3335c3cfb4bea06520141ad21a47d6d54c1a5e4",
+     "md5": "93b3edbf34d62ef169fb1b669be7d1f0",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4517db1b9f5dc539"
+   ]
+  }
+ ],
  "events": [
   {
    "type": "left",
