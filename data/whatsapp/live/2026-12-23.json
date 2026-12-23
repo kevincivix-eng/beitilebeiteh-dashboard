@@ -644,6 +644,16 @@
    "whoHashes": [
     "4b99f7dd90c854a6"
    ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-23T20:42:50.817Z",
+   "time": "22:42:50",
+   "count": 1,
+   "whoHashes": [
+    "bae4c6d9e3d9f027"
+   ]
   }
  ]
 }
