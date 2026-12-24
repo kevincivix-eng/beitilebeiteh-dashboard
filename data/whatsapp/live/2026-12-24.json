@@ -432,6 +432,156 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "ACE415357ADA79D30C39CA34D4166BCB",
+   "group": 3,
+   "time": "11:24:48",
+   "sec": 41088,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم\nموجودات هذول عندي واحد نمره ٤٠ الباقي نمره ٤٣\nاللقيه [טלפון]\nابعثن رساله وتس فقط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f1c580a142bff31f"
+   ]
+  },
+  {
+   "id": "AC4167D38AB99EF98FE572A4CB773849",
+   "group": 6,
+   "time": "11:24:48",
+   "sec": 41088,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم\nموجودات هذول عندي واحد نمره ٤٠ الباقي نمره ٤٣\nاللقيه [טלפון]\nابعثن رساله وتس فقط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f1c580a142bff31f"
+   ]
+  },
+  {
+   "id": "AC8E3B027C1D9944439D2CA8F28F0DF1",
+   "group": 6,
+   "time": "11:24:48",
+   "sec": 41088,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "fbdb0449715c075abee6023ef0a2371fc42ad9317b7d96e2be025455149ebb2c",
+     "md5": "6dcf5d722916fd1521050a56a41f0589",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC576B565380338B219126E9FC94C89C",
+   "group": 1,
+   "time": "11:24:49",
+   "sec": 41089,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم\nموجودات هذول عندي واحد نمره ٤٠ الباقي نمره ٤٣\nاللقيه [טלפון]\nابعثن رساله وتس فقط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f1c580a142bff31f"
+   ]
+  },
+  {
+   "id": "AC0433C6696B27DA9FD057F2346E38A9",
+   "group": 3,
+   "time": "11:24:49",
+   "sec": 41089,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "fbdb0449715c075abee6023ef0a2371fc42ad9317b7d96e2be025455149ebb2c",
+     "md5": "6dcf5d722916fd1521050a56a41f0589",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE369D3A07CF84238A3C5B0F27D145B",
+   "group": 4,
+   "time": "11:24:50",
+   "sec": 41090,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم\nموجودات هذول عندي واحد نمره ٤٠ الباقي نمره ٤٣\nاللقيه [טלפון]\nابعثن رساله وتس فقط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f1c580a142bff31f"
+   ]
+  },
+  {
+   "id": "ACE194ED5738B6522F3C37D4ECB079B1",
+   "group": 2,
+   "time": "11:24:52",
+   "sec": 41092,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم\nموجودات هذول عندي واحد نمره ٤٠ الباقي نمره ٤٣\nاللقيه [טלפון]\nابعثن رساله وتس فقط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f1c580a142bff31f"
+   ]
+  },
+  {
+   "id": "AC18C5C396AAF961B654CE60C0620023",
+   "group": 1,
+   "time": "11:24:53",
+   "sec": 41093,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "fbdb0449715c075abee6023ef0a2371fc42ad9317b7d96e2be025455149ebb2c",
+     "md5": "6dcf5d722916fd1521050a56a41f0589",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAF53B09554F2B099553C90D045AE9C",
+   "group": 4,
+   "time": "11:24:53",
+   "sec": 41093,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "fbdb0449715c075abee6023ef0a2371fc42ad9317b7d96e2be025455149ebb2c",
+     "md5": "6dcf5d722916fd1521050a56a41f0589",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1FD15528E000CF47496221EF63EB10",
+   "group": 2,
+   "time": "11:24:54",
+   "sec": 41094,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "fbdb0449715c075abee6023ef0a2371fc42ad9317b7d96e2be025455149ebb2c",
+     "md5": "6dcf5d722916fd1521050a56a41f0589",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
