@@ -23,6 +23,36 @@
    "whoHashes": [
     "f777136dae6676bc"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-24T02:40:12.551Z",
+   "time": "04:40:12",
+   "count": 1,
+   "whoHashes": [
+    "e87dc803a8d771fd"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-24T02:40:17.567Z",
+   "time": "04:40:17",
+   "count": 1,
+   "whoHashes": [
+    "48be68cd9b17f43d"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-24T02:40:24.582Z",
+   "time": "04:40:24",
+   "count": 1,
+   "whoHashes": [
+    "6e5807489faedd8b"
+   ]
   }
  ]
 }
