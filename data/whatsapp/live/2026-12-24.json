@@ -1491,6 +1491,305 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3AD274019E33C0C6C387",
+   "group": 2,
+   "time": "16:41:16",
+   "sec": 60076,
+   "sender": "m:89ecf743f6",
+   "text": "عندي لبس كلو جديد جيل 16 ونص ابعتي عالمجموعه",
+   "media": [
+    {
+     "sha256": "19b2a78294fa292c7bba99e1688ef10e4202bc7f1feb6f11bd230d9e285369e5",
+     "md5": "52068c8ca5ad5efca3af27f8ef64a39b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACBC01F02393DC09D6B",
+   "group": 3,
+   "time": "16:41:16",
+   "sec": 60076,
+   "sender": "m:89ecf743f6",
+   "text": "عندي لبس كلو جديد جيل 16 ونص ابعتي عالمجموعه",
+   "media": [
+    {
+     "sha256": "19b2a78294fa292c7bba99e1688ef10e4202bc7f1feb6f11bd230d9e285369e5",
+     "md5": "52068c8ca5ad5efca3af27f8ef64a39b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A56DB6FDAC89C0AAA59",
+   "group": 6,
+   "time": "16:41:16",
+   "sec": 60076,
+   "sender": "m:89ecf743f6",
+   "text": "عندي لبس كلو جديد جيل 16 ونص ابعتي عالمجموعه",
+   "media": [
+    {
+     "sha256": "19b2a78294fa292c7bba99e1688ef10e4202bc7f1feb6f11bd230d9e285369e5",
+     "md5": "52068c8ca5ad5efca3af27f8ef64a39b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AB56FBE7013A89907AC",
+   "group": 1,
+   "time": "16:41:17",
+   "sec": 60077,
+   "sender": "m:89ecf743f6",
+   "text": "عندي لبس كلو جديد جيل 16 ونص ابعتي عالمجموعه",
+   "media": [
+    {
+     "sha256": "19b2a78294fa292c7bba99e1688ef10e4202bc7f1feb6f11bd230d9e285369e5",
+     "md5": "52068c8ca5ad5efca3af27f8ef64a39b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A45692A0C349AAE360F",
+   "group": 3,
+   "time": "16:41:17",
+   "sec": 60077,
+   "sender": "m:89ecf743f6",
+   "text": "وعندي كنادر كمان",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A2ADE02D6ED3EB40EAE",
+   "group": 1,
+   "time": "16:41:18",
+   "sec": 60078,
+   "sender": "m:89ecf743f6",
+   "text": "وعندي كنادر كمان",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACC4682DBC2B1FB668E",
+   "group": 2,
+   "time": "16:41:18",
+   "sec": 60078,
+   "sender": "m:89ecf743f6",
+   "text": "وعندي كنادر كمان",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AB1F2575AA610F45DB5",
+   "group": 4,
+   "time": "16:41:18",
+   "sec": 60078,
+   "sender": "m:89ecf743f6",
+   "text": "عندي لبس كلو جديد جيل 16 ونص ابعتي عالمجموعه",
+   "media": [
+    {
+     "sha256": "19b2a78294fa292c7bba99e1688ef10e4202bc7f1feb6f11bd230d9e285369e5",
+     "md5": "52068c8ca5ad5efca3af27f8ef64a39b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8983126F2FB140B15B",
+   "group": 6,
+   "time": "16:41:18",
+   "sec": 60078,
+   "sender": "m:89ecf743f6",
+   "text": "وعندي كنادر كمان",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7D4B39035F541E4814",
+   "group": 2,
+   "time": "16:41:19",
+   "sec": 60079,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4cd87a0569c5683a"
+   ]
+  },
+  {
+   "id": "3AB2E6E67BBEDC336187",
+   "group": 3,
+   "time": "16:41:19",
+   "sec": 60079,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4cd87a0569c5683a"
+   ]
+  },
+  {
+   "id": "3A7CBBFACC964B0E55A0",
+   "group": 6,
+   "time": "16:41:19",
+   "sec": 60079,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4cd87a0569c5683a"
+   ]
+  },
+  {
+   "id": "3AC540E2C85F1D80A8A2",
+   "group": 1,
+   "time": "16:41:20",
+   "sec": 60080,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4cd87a0569c5683a"
+   ]
+  },
+  {
+   "id": "3AC492A55FDA1A481250",
+   "group": 4,
+   "time": "16:41:20",
+   "sec": 60080,
+   "sender": "m:89ecf743f6",
+   "text": "وعندي كنادر كمان",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A787F058B66417DCB19",
+   "group": 4,
+   "time": "16:41:22",
+   "sec": 60082,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "4cd87a0569c5683a"
+   ]
+  },
+  {
+   "id": "3A5644E88C8F3B7059D1",
+   "group": 4,
+   "time": "17:11:01",
+   "sec": 61861,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "97b489228f18e2d7848d516db3d6137d03653e70650198340d56539a802c10b0",
+     "md5": "9a134046ecbee6843800f7e2fc2ad265",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A9622DC8461F899D3EC",
+   "group": 4,
+   "time": "17:11:02",
+   "sec": 61862,
+   "sender": "m:89ecf743f6",
+   "text": "طقم كنب \nحورة\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "e9884a95e021d6e9"
+   ]
+  },
+  {
+   "id": "3A9EBFF76EA933847B9F",
+   "group": 4,
+   "time": "17:11:02",
+   "sec": 61862,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cf0153caf77bff53e4838e049de1ced14b427beede748c0d6c20c45bcd123ee1",
+     "md5": "df810713745052c86c6be68c777392e1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3D6D7B95F317DD87F8",
+   "group": 3,
+   "time": "17:11:12",
+   "sec": 61872,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "97b489228f18e2d7848d516db3d6137d03653e70650198340d56539a802c10b0",
+     "md5": "9a134046ecbee6843800f7e2fc2ad265",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AB8412A029B054B0854",
+   "group": 3,
+   "time": "17:11:13",
+   "sec": 61873,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cf0153caf77bff53e4838e049de1ced14b427beede748c0d6c20c45bcd123ee1",
+     "md5": "df810713745052c86c6be68c777392e1",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF436B9A3C7697231F1",
+   "group": 3,
+   "time": "17:11:14",
+   "sec": 61874,
+   "sender": "m:89ecf743f6",
+   "text": "طقم كنب \nحورة\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "e9884a95e021d6e9"
+   ]
   }
  ],
  "events": [
@@ -1777,6 +2076,16 @@
    "count": 1,
    "whoHashes": [
     "868cab44da686cd4"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-24T14:19:38.897Z",
+   "time": "16:19:38",
+   "count": 1,
+   "whoHashes": [
+    "67b85f4625708593"
    ]
   }
  ]
