@@ -1904,6 +1904,127 @@
    "phoneHashes": [
     "be8afdd2f5aebc7b"
    ]
+  },
+  {
+   "id": "AC97FCFBBCBBEDCB3632F8DAF4A2290F",
+   "group": 5,
+   "time": "18:22:01",
+   "sec": 66121,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC84A704F02B113BE5C19F0D84F1188D",
+   "group": 1,
+   "time": "18:22:15",
+   "sec": 66135,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACEFE7FEE6D9EC96AABF79D7A70403E7",
+   "group": 1,
+   "time": "18:22:22",
+   "sec": 66142,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC11AD178C96569CC963C7D3F369D0A7",
+   "group": 2,
+   "time": "18:22:28",
+   "sec": 66148,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6201DAB1CB49C8F64F5D0835E7E063",
+   "group": 2,
+   "time": "18:22:46",
+   "sec": 66166,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC86869B505502454C7B47A29F2CA591",
+   "group": 3,
+   "time": "18:23:03",
+   "sec": 66183,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACBAB1F12B11A33EB9D5C889167ED153",
+   "group": 3,
+   "time": "19:11:38",
+   "sec": 69098,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC527D3A10017FB2625692B5F8EC258E",
+   "group": 2,
+   "time": "19:11:50",
+   "sec": 69110,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC4C7FE5F0F59F48734D670CEC5EAEDA",
+   "group": 1,
+   "time": "19:12:01",
+   "sec": 69121,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACEDBC0C84C2B41BE99B6CFFEEE8A0B1",
+   "group": 4,
+   "time": "19:12:19",
+   "sec": 69139,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB8C0E0727B33ECB49ACA38A226F9E5",
+   "group": 6,
+   "time": "19:12:38",
+   "sec": 69158,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -2220,6 +2341,36 @@
    "count": 1,
    "whoHashes": [
     "e2a7fbd12186b1dc"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-24T16:29:15.569Z",
+   "time": "18:29:15",
+   "count": 1,
+   "whoHashes": [
+    "f7d8aec9c3220c21"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-24T16:34:09.252Z",
+   "time": "18:34:09",
+   "count": 1,
+   "whoHashes": [
+    "9e990e10fa29f80b"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-24T17:12:04.291Z",
+   "time": "19:12:04",
+   "count": 1,
+   "whoHashes": [
+    "fcae580bdeb5ebc1"
    ]
   }
  ]
