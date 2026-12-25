@@ -564,6 +564,16 @@
    "whoHashes": [
     "f5c6a1703bebe463"
    ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-25T08:17:21.829Z",
+   "time": "10:17:21",
+   "count": 1,
+   "whoHashes": [
+    "5076ca4acf0a2366"
+   ]
   }
  ]
 }
