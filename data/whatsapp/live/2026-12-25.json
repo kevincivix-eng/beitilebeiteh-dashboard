@@ -1311,6 +1311,17 @@
    "phoneHashes": [
     "6c6961c38ba5c289"
    ]
+  },
+  {
+   "id": "3A97D2B2D0F6A0367214",
+   "group": 2,
+   "time": "17:50:50",
+   "sec": 64250,
+   "sender": "m:89ecf743f6",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1406,6 +1417,16 @@
    "count": 1,
    "whoHashes": [
     "341c6013e5f61633"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-25T15:35:09.195Z",
+   "time": "17:35:09",
+   "count": 1,
+   "whoHashes": [
+    "344317486800faab"
    ]
   }
  ]
