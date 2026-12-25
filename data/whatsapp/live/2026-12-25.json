@@ -532,6 +532,181 @@
    "phoneHashes": [
     "fc61d36ff3071d60"
    ]
+  },
+  {
+   "id": "3A345E2CA507869097BD",
+   "group": 1,
+   "time": "12:10:00",
+   "sec": 43800,
+   "sender": "m:70cf9abd83",
+   "text": "موجود عندي هذول الي معنية فيهن \nعرعرة📍\n[טלפון]",
+   "media": [
+    {
+     "sha256": "b58cf340e52c96469ffabc3f670f7a1770e8a4dd18c55d1e7fcb87f6961aebef",
+     "md5": "23cbc6147f5fc3b04236b2987790a109",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3AA2C4B6B75E95EC0612",
+   "group": 1,
+   "time": "12:10:09",
+   "sec": 43809,
+   "sender": "m:70cf9abd83",
+   "text": "موجود عندي هذول الي معنية فيهن \nعرعرة📍\n[טלפון]",
+   "media": [
+    {
+     "sha256": "b58cf340e52c96469ffabc3f670f7a1770e8a4dd18c55d1e7fcb87f6961aebef",
+     "md5": "23cbc6147f5fc3b04236b2987790a109",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3A9A5C385F84282045C6",
+   "group": 4,
+   "time": "12:10:10",
+   "sec": 43810,
+   "sender": "m:70cf9abd83",
+   "text": "موجود عندي هذول الي معنية فيهن \nعرعرة📍\n[טלפון]",
+   "media": [
+    {
+     "sha256": "b58cf340e52c96469ffabc3f670f7a1770e8a4dd18c55d1e7fcb87f6961aebef",
+     "md5": "23cbc6147f5fc3b04236b2987790a109",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3A4E68D7559C58A66271",
+   "group": 3,
+   "time": "12:10:11",
+   "sec": 43811,
+   "sender": "m:70cf9abd83",
+   "text": "موجود عندي هذول الي معنية فيهن \nعرعرة📍\n[טלפון]",
+   "media": [
+    {
+     "sha256": "b58cf340e52c96469ffabc3f670f7a1770e8a4dd18c55d1e7fcb87f6961aebef",
+     "md5": "23cbc6147f5fc3b04236b2987790a109",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3AE93D6796B8DB44ABD3",
+   "group": 2,
+   "time": "12:10:12",
+   "sec": 43812,
+   "sender": "m:70cf9abd83",
+   "text": "موجود عندي هذول الي معنية فيهن \nعرعرة📍\n[טלפון]",
+   "media": [
+    {
+     "sha256": "b58cf340e52c96469ffabc3f670f7a1770e8a4dd18c55d1e7fcb87f6961aebef",
+     "md5": "23cbc6147f5fc3b04236b2987790a109",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3AFCF30E0FFCE4547C57",
+   "group": 5,
+   "time": "12:10:12",
+   "sec": 43812,
+   "sender": "m:70cf9abd83",
+   "text": "موجود عندي هذول الي معنية فيهن \nعرعرة📍\n[טלפון]",
+   "media": [
+    {
+     "sha256": "b58cf340e52c96469ffabc3f670f7a1770e8a4dd18c55d1e7fcb87f6961aebef",
+     "md5": "23cbc6147f5fc3b04236b2987790a109",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d93e07d74dcd2c15"
+   ]
+  },
+  {
+   "id": "3A5701F3D2AF6026F3DD",
+   "group": 4,
+   "time": "12:12:27",
+   "sec": 43947,
+   "sender": "m:70cf9abd83",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD05FC974AB7C697B4F",
+   "group": 5,
+   "time": "12:12:35",
+   "sec": 43955,
+   "sender": "m:70cf9abd83",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD69F9EF09C3F120F75",
+   "group": 3,
+   "time": "12:12:45",
+   "sec": 43965,
+   "sender": "m:70cf9abd83",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7320F26C3592535488",
+   "group": 2,
+   "time": "12:12:52",
+   "sec": 43972,
+   "sender": "m:70cf9abd83",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE79FCD43135EFAAF13",
+   "group": 7,
+   "time": "12:33:06",
+   "sec": 45186,
+   "sender": "m:61077419e0",
+   "text": "طاوله بحالة جيدة بدون كراسي",
+   "media": [
+    {
+     "sha256": "3bc1bd15afda9865bc005aae7b3acc11e430e200f7b65665865ec2ad020a03d7",
+     "md5": "072fccb08817f26c287df950b53dee9e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -574,6 +749,13 @@
    "whoHashes": [
     "5076ca4acf0a2366"
    ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-25T10:10:16.000Z",
+   "time": "12:10:16",
+   "targetId": "3AA2C4B6B75E95EC0612"
   }
  ]
 }
