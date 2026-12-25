@@ -3018,6 +3018,26 @@
    "whoHashes": [
     "10f580a742f7e5a8"
    ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-25T19:22:51.797Z",
+   "time": "21:22:51",
+   "count": 1,
+   "whoHashes": [
+    "2d2fe6db119235b5"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-25T19:25:01.435Z",
+   "time": "21:25:01",
+   "count": 1,
+   "whoHashes": [
+    "874dd4ef2aa4a6bb"
+   ]
   }
  ]
 }
