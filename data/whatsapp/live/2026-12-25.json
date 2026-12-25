@@ -1221,6 +1221,96 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A4BD007B6C4BB25FB54",
+   "group": 3,
+   "time": "16:51:14",
+   "sec": 60674,
+   "sender": "m:89ecf743f6",
+   "text": "في جوز الحافات  زي هذا \nفي كسيفه",
+   "media": [
+    {
+     "sha256": "60914022cfec102695145760e046e60359e6fc75b0bfc25c08f97dd8f0c3cb3b",
+     "md5": "c8a8234be71c54e051e17029bbdd95d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A93F8BA55B60D6BC88B",
+   "group": 2,
+   "time": "16:51:16",
+   "sec": 60676,
+   "sender": "m:89ecf743f6",
+   "text": "في جوز الحافات  زي هذا \nفي كسيفه",
+   "media": [
+    {
+     "sha256": "60914022cfec102695145760e046e60359e6fc75b0bfc25c08f97dd8f0c3cb3b",
+     "md5": "c8a8234be71c54e051e17029bbdd95d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A2DCAAFC12C68B6397D",
+   "group": 3,
+   "time": "16:51:16",
+   "sec": 60676,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "6c6961c38ba5c289"
+   ]
+  },
+  {
+   "id": "3AE68AF0C92FA7E01E7C",
+   "group": 2,
+   "time": "16:51:17",
+   "sec": 60677,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "6c6961c38ba5c289"
+   ]
+  },
+  {
+   "id": "3A076FCF470D55461E90",
+   "group": 4,
+   "time": "16:51:21",
+   "sec": 60681,
+   "sender": "m:89ecf743f6",
+   "text": "في جوز الحافات  زي هذا \nفي كسيفه",
+   "media": [
+    {
+     "sha256": "60914022cfec102695145760e046e60359e6fc75b0bfc25c08f97dd8f0c3cb3b",
+     "md5": "c8a8234be71c54e051e17029bbdd95d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC7D5BECF8ADA0A3490",
+   "group": 4,
+   "time": "16:51:22",
+   "sec": 60682,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "6c6961c38ba5c289"
+   ]
   }
  ],
  "events": [
@@ -1296,6 +1386,26 @@
    "count": 1,
    "whoHashes": [
     "c2fa93e200f3c57f"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-25T14:51:31.328Z",
+   "time": "16:51:31",
+   "count": 1,
+   "whoHashes": [
+    "341c6013e5f61633"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-25T14:51:49.445Z",
+   "time": "16:51:49",
+   "count": 1,
+   "whoHashes": [
+    "341c6013e5f61633"
    ]
   }
  ]
