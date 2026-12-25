@@ -1287,6 +1287,16 @@
    "whoHashes": [
     "6e541a3a20d517f4"
    ]
+  },
+  {
+   "type": "left",
+   "group": 7,
+   "at": "2026-12-25T12:15:22.792Z",
+   "time": "14:15:22",
+   "count": 1,
+   "whoHashes": [
+    "c2fa93e200f3c57f"
+   ]
   }
  ]
 }
