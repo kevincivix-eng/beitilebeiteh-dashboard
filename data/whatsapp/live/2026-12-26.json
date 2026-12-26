@@ -2417,6 +2417,405 @@
    "phoneHashes": [
     "a87bcd5b5e0944e9"
    ]
+  },
+  {
+   "id": "3AD7F98380AFEE297482",
+   "group": 4,
+   "time": "17:12:24",
+   "sec": 61944,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "259e4b9d45a055349762eaff003a15ff327a29b791a1ec7995a6498a03caecfe",
+     "md5": "484948ff041a7a84de847303dfae811d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A702735CA59C7369207",
+   "group": 4,
+   "time": "17:12:24",
+   "sec": 61944,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "713285d26e85faf5b320fb02419c32b787394fc95cfef201110d98d0ac69f0f3",
+     "md5": "bfa63736a7d28241fa87186736d0821a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A50CD2491792E756D36",
+   "group": 4,
+   "time": "17:12:25",
+   "sec": 61945,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c291c6b04a858f2199e14c26bfe8b05e3576ac8bf404df2744e49b520e0d1fed",
+     "md5": "5e8342a214cd99304b16ad592c33dbab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A201DC49933689038E2",
+   "group": 4,
+   "time": "17:12:26",
+   "sec": 61946,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0fc05ebdfc2172a7"
+   ]
+  },
+  {
+   "id": "3A08BA167FE47140FE57",
+   "group": 4,
+   "time": "17:12:26",
+   "sec": 61946,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e1bd8f14b56c8da8e720055486d8e9dfd24474b1017d1ff0eb72da831da8d5b6",
+     "md5": "ca5bd8d30d02369b15b98beebe8b5390",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A357F66F66193563EEE",
+   "group": 4,
+   "time": "17:12:27",
+   "sec": 61947,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "01bdccb091d7bd97cdaa8d0b95bb36431cbc39a00376a4652a49c61c53aee90f",
+     "md5": "072ffcd51baed92467285d642e7780c2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A4DFD48EDD0029B0F29",
+   "group": 4,
+   "time": "17:12:27",
+   "sec": 61947,
+   "sender": "m:89ecf743f6",
+   "text": "مرحبا ثلاجة وفرن شغالات مية المية ببلاش بس يجو يحملو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A8A9831457875580A57",
+   "group": 4,
+   "time": "17:12:29",
+   "sec": 61949,
+   "sender": "m:89ecf743f6",
+   "text": "رهط حارة 31",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ACC67BE661944C776EB",
+   "group": 4,
+   "time": "17:12:30",
+   "sec": 61950,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "748cfa1f7d3db1f3"
+   ]
+  },
+  {
+   "id": "3A35DAF2D0A04342E3C4",
+   "group": 2,
+   "time": "17:12:42",
+   "sec": 61962,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "259e4b9d45a055349762eaff003a15ff327a29b791a1ec7995a6498a03caecfe",
+     "md5": "484948ff041a7a84de847303dfae811d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A164B7A8766386652BB",
+   "group": 2,
+   "time": "17:12:52",
+   "sec": 61972,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "713285d26e85faf5b320fb02419c32b787394fc95cfef201110d98d0ac69f0f3",
+     "md5": "bfa63736a7d28241fa87186736d0821a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A00AE104582C575205E",
+   "group": 2,
+   "time": "17:12:54",
+   "sec": 61974,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c291c6b04a858f2199e14c26bfe8b05e3576ac8bf404df2744e49b520e0d1fed",
+     "md5": "5e8342a214cd99304b16ad592c33dbab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A80D154293487307CC9",
+   "group": 2,
+   "time": "17:13:02",
+   "sec": 61982,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0fc05ebdfc2172a7"
+   ]
+  },
+  {
+   "id": "3A8132ECCC1090E2FB9F",
+   "group": 2,
+   "time": "17:13:02",
+   "sec": 61982,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e1bd8f14b56c8da8e720055486d8e9dfd24474b1017d1ff0eb72da831da8d5b6",
+     "md5": "ca5bd8d30d02369b15b98beebe8b5390",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A4E13F841FB0A5160D2",
+   "group": 2,
+   "time": "17:13:04",
+   "sec": 61984,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "01bdccb091d7bd97cdaa8d0b95bb36431cbc39a00376a4652a49c61c53aee90f",
+     "md5": "072ffcd51baed92467285d642e7780c2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0F34750EE94E44BFB3",
+   "group": 6,
+   "time": "17:13:04",
+   "sec": 61984,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "259e4b9d45a055349762eaff003a15ff327a29b791a1ec7995a6498a03caecfe",
+     "md5": "484948ff041a7a84de847303dfae811d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A488F11D2B8DB92A1F4",
+   "group": 2,
+   "time": "17:13:05",
+   "sec": 61985,
+   "sender": "m:89ecf743f6",
+   "text": "مرحبا ثلاجة وفرن شغالات مية المية ببلاش بس يجو يحملو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AB6DCF38135E97D097C",
+   "group": 6,
+   "time": "17:13:05",
+   "sec": 61985,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "713285d26e85faf5b320fb02419c32b787394fc95cfef201110d98d0ac69f0f3",
+     "md5": "bfa63736a7d28241fa87186736d0821a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A92AB865C2D3C42F496",
+   "group": 6,
+   "time": "17:13:05",
+   "sec": 61985,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c291c6b04a858f2199e14c26bfe8b05e3576ac8bf404df2744e49b520e0d1fed",
+     "md5": "5e8342a214cd99304b16ad592c33dbab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF3D183725E2E70258F",
+   "group": 2,
+   "time": "17:13:06",
+   "sec": 61986,
+   "sender": "m:89ecf743f6",
+   "text": "رهط حارة 31",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD25BAC07688E386C69",
+   "group": 2,
+   "time": "17:13:06",
+   "sec": 61986,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "748cfa1f7d3db1f3"
+   ]
+  },
+  {
+   "id": "3A434D007CC95E97FE22",
+   "group": 6,
+   "time": "17:13:06",
+   "sec": 61986,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0fc05ebdfc2172a7"
+   ]
+  },
+  {
+   "id": "3A5F3EF8A42F6C1423C8",
+   "group": 6,
+   "time": "17:13:06",
+   "sec": 61986,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e1bd8f14b56c8da8e720055486d8e9dfd24474b1017d1ff0eb72da831da8d5b6",
+     "md5": "ca5bd8d30d02369b15b98beebe8b5390",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A105C2161C855CE54D2",
+   "group": 6,
+   "time": "17:13:07",
+   "sec": 61987,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "01bdccb091d7bd97cdaa8d0b95bb36431cbc39a00376a4652a49c61c53aee90f",
+     "md5": "072ffcd51baed92467285d642e7780c2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A29DF5ACA5CC57430A8",
+   "group": 6,
+   "time": "17:13:07",
+   "sec": 61987,
+   "sender": "m:89ecf743f6",
+   "text": "مرحبا ثلاجة وفرن شغالات مية المية ببلاش بس يجو يحملو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6CE61EC7E812687149",
+   "group": 6,
+   "time": "17:13:08",
+   "sec": 61988,
+   "sender": "m:89ecf743f6",
+   "text": "رهط حارة 31",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA01CA2A6B7E3611A42",
+   "group": 6,
+   "time": "17:13:08",
+   "sec": 61988,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "748cfa1f7d3db1f3"
+   ]
   }
  ],
  "events": [
@@ -2624,6 +3023,16 @@
    "count": 1,
    "whoHashes": [
     "6b28ef2fb6f98444"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-26T15:13:28.123Z",
+   "time": "17:13:28",
+   "count": 1,
+   "whoHashes": [
+    "55d2900c00926337"
    ]
   }
  ]
