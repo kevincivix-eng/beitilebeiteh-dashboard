@@ -1169,6 +1169,1254 @@
    "phoneHashes": [
     "a87bcd5b5e0944e9"
    ]
+  },
+  {
+   "id": "AC83D1E9B24EC37E9FBB1D1433E73EFE",
+   "group": 6,
+   "time": "15:05:36",
+   "sec": 54336,
+   "sender": "m:458935bf01",
+   "text": "حرامات بيبي",
+   "media": [
+    {
+     "sha256": "32d04a9f48a2b72850c3f321c99a12a6baa01aafbef06040749a36162c4a5121",
+     "md5": "1b4c74312ac957d53e917c83041e0c45",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC944B79EEAB1A5517AEABA1E55F82E3",
+   "group": 1,
+   "time": "15:05:37",
+   "sec": 54337,
+   "sender": "m:458935bf01",
+   "text": "حرامات بيبي",
+   "media": [
+    {
+     "sha256": "32d04a9f48a2b72850c3f321c99a12a6baa01aafbef06040749a36162c4a5121",
+     "md5": "1b4c74312ac957d53e917c83041e0c45",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8C2B112164C940DF98ED75C76F98A0",
+   "group": 4,
+   "time": "15:05:37",
+   "sec": 54337,
+   "sender": "m:458935bf01",
+   "text": "حرامات بيبي",
+   "media": [
+    {
+     "sha256": "32d04a9f48a2b72850c3f321c99a12a6baa01aafbef06040749a36162c4a5121",
+     "md5": "1b4c74312ac957d53e917c83041e0c45",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC663B1E057E32A5FDBE5D4308E5DAB9",
+   "group": 6,
+   "time": "15:05:37",
+   "sec": 54337,
+   "sender": "m:458935bf01",
+   "text": "شنتات",
+   "media": [
+    {
+     "sha256": "ab199ac4669adc0387101562bd48d967167dde24688cdaa1c54ed2dda25bc7ef",
+     "md5": "fabd36241377169c5ed62360886eef6a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8F9CB0A0FEFBD4FBFD9E41D94635C3",
+   "group": 3,
+   "time": "15:05:38",
+   "sec": 54338,
+   "sender": "m:458935bf01",
+   "text": "حرامات بيبي",
+   "media": [
+    {
+     "sha256": "32d04a9f48a2b72850c3f321c99a12a6baa01aafbef06040749a36162c4a5121",
+     "md5": "1b4c74312ac957d53e917c83041e0c45",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC59E921531495F899AF32E96CE3C717",
+   "group": 4,
+   "time": "15:05:38",
+   "sec": 54338,
+   "sender": "m:458935bf01",
+   "text": "شنتات",
+   "media": [
+    {
+     "sha256": "ab199ac4669adc0387101562bd48d967167dde24688cdaa1c54ed2dda25bc7ef",
+     "md5": "fabd36241377169c5ed62360886eef6a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC63D4014D96873D737FFEBCDD9CF1DF",
+   "group": 1,
+   "time": "15:05:39",
+   "sec": 54339,
+   "sender": "m:458935bf01",
+   "text": "شنتات",
+   "media": [
+    {
+     "sha256": "ab199ac4669adc0387101562bd48d967167dde24688cdaa1c54ed2dda25bc7ef",
+     "md5": "fabd36241377169c5ed62360886eef6a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACBE373E66665B1C78772DD6104F4512",
+   "group": 6,
+   "time": "15:05:39",
+   "sec": 54339,
+   "sender": "m:458935bf01",
+   "text": "لبس اولاد صيفي شتوي  نمره 12",
+   "media": [
+    {
+     "sha256": "0df12d41aa54456dc01699b94845ce2b06a58686ef660090aff47a15a1005122",
+     "md5": "5d2ab4ff504229d9339175d41ce5c98b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC65B5D120D56220765CED9BE6C4B813",
+   "group": 2,
+   "time": "15:05:40",
+   "sec": 54340,
+   "sender": "m:458935bf01",
+   "text": "حرامات بيبي",
+   "media": [
+    {
+     "sha256": "32d04a9f48a2b72850c3f321c99a12a6baa01aafbef06040749a36162c4a5121",
+     "md5": "1b4c74312ac957d53e917c83041e0c45",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5AD36C25667EC10BDD90A1BB67432B",
+   "group": 3,
+   "time": "15:05:40",
+   "sec": 54340,
+   "sender": "m:458935bf01",
+   "text": "شنتات",
+   "media": [
+    {
+     "sha256": "ab199ac4669adc0387101562bd48d967167dde24688cdaa1c54ed2dda25bc7ef",
+     "md5": "fabd36241377169c5ed62360886eef6a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCB2947F773B9C82C315CC11FFEE670",
+   "group": 1,
+   "time": "15:05:41",
+   "sec": 54341,
+   "sender": "m:458935bf01",
+   "text": "لبس اولاد صيفي شتوي  نمره 12",
+   "media": [
+    {
+     "sha256": "0df12d41aa54456dc01699b94845ce2b06a58686ef660090aff47a15a1005122",
+     "md5": "5d2ab4ff504229d9339175d41ce5c98b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC20AB6F79A1C33A88583F1320170292",
+   "group": 4,
+   "time": "15:05:41",
+   "sec": 54341,
+   "sender": "m:458935bf01",
+   "text": "لبس اولاد صيفي شتوي  نمره 12",
+   "media": [
+    {
+     "sha256": "0df12d41aa54456dc01699b94845ce2b06a58686ef660090aff47a15a1005122",
+     "md5": "5d2ab4ff504229d9339175d41ce5c98b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3EE617F91207BE9133C3A398D598E7",
+   "group": 6,
+   "time": "15:05:41",
+   "sec": 54341,
+   "sender": "m:458935bf01",
+   "text": "كنار بنات نمره 26 \nاولاد  24",
+   "media": [
+    {
+     "sha256": "5fa4b967359efed12cb459e6412c62dc716eeb4286e65cf0e88f848336bf6aaf",
+     "md5": "f0fb80eec06c8368d57528a6c8bf824a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC039CAAB25BA7ED7689250F5409446E",
+   "group": 2,
+   "time": "15:05:42",
+   "sec": 54342,
+   "sender": "m:458935bf01",
+   "text": "شنتات",
+   "media": [
+    {
+     "sha256": "ab199ac4669adc0387101562bd48d967167dde24688cdaa1c54ed2dda25bc7ef",
+     "md5": "fabd36241377169c5ed62360886eef6a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2D939CE3D379BACAD9DA67133A1516",
+   "group": 3,
+   "time": "15:05:42",
+   "sec": 54342,
+   "sender": "m:458935bf01",
+   "text": "لبس اولاد صيفي شتوي  نمره 12",
+   "media": [
+    {
+     "sha256": "0df12d41aa54456dc01699b94845ce2b06a58686ef660090aff47a15a1005122",
+     "md5": "5d2ab4ff504229d9339175d41ce5c98b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC0ADB50647A1840A08C888803B4D2B8",
+   "group": 4,
+   "time": "15:05:42",
+   "sec": 54342,
+   "sender": "m:458935bf01",
+   "text": "كنار بنات نمره 26 \nاولاد  24",
+   "media": [
+    {
+     "sha256": "5fa4b967359efed12cb459e6412c62dc716eeb4286e65cf0e88f848336bf6aaf",
+     "md5": "f0fb80eec06c8368d57528a6c8bf824a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB8272044BE36AE6F835A29C3D62D3B",
+   "group": 1,
+   "time": "15:05:43",
+   "sec": 54343,
+   "sender": "m:458935bf01",
+   "text": "كنار بنات نمره 26 \nاولاد  24",
+   "media": [
+    {
+     "sha256": "5fa4b967359efed12cb459e6412c62dc716eeb4286e65cf0e88f848336bf6aaf",
+     "md5": "f0fb80eec06c8368d57528a6c8bf824a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAE279975861A46DCAA737D5B9F4DFA",
+   "group": 2,
+   "time": "15:05:43",
+   "sec": 54343,
+   "sender": "m:458935bf01",
+   "text": "لبس اولاد صيفي شتوي  نمره 12",
+   "media": [
+    {
+     "sha256": "0df12d41aa54456dc01699b94845ce2b06a58686ef660090aff47a15a1005122",
+     "md5": "5d2ab4ff504229d9339175d41ce5c98b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC9BB3A2380EC9B59BD11196ECBA1C59",
+   "group": 6,
+   "time": "15:05:43",
+   "sec": 54343,
+   "sender": "m:458935bf01",
+   "text": "6 بناطيل رجالي نمره 50",
+   "media": [
+    {
+     "sha256": "f4ae1f0d1100430049041d6b3af3dc88ae88bdd80fe34f25535a15c5f4b8fc54",
+     "md5": "a19de59f48b1be9fabbdb6afeb499f72",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDB6964B2D42AB4357D113C562EC2E8",
+   "group": 3,
+   "time": "15:05:44",
+   "sec": 54344,
+   "sender": "m:458935bf01",
+   "text": "كنار بنات نمره 26 \nاولاد  24",
+   "media": [
+    {
+     "sha256": "5fa4b967359efed12cb459e6412c62dc716eeb4286e65cf0e88f848336bf6aaf",
+     "md5": "f0fb80eec06c8368d57528a6c8bf824a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACFC53029BB3C3AAF6FA213A5B78CC8E",
+   "group": 4,
+   "time": "15:05:46",
+   "sec": 54346,
+   "sender": "m:458935bf01",
+   "text": "6 بناطيل رجالي نمره 50",
+   "media": [
+    {
+     "sha256": "f4ae1f0d1100430049041d6b3af3dc88ae88bdd80fe34f25535a15c5f4b8fc54",
+     "md5": "a19de59f48b1be9fabbdb6afeb499f72",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC672276DAD16B2E8F9955F552BBD6DA",
+   "group": 6,
+   "time": "15:05:46",
+   "sec": 54346,
+   "sender": "m:458935bf01",
+   "text": "لبس بنات نمره 12 في كميه",
+   "media": [
+    {
+     "sha256": "5eaaaf2544a61cf64959704bbed34bfb3110b598786e38282ed26ed94a0950c3",
+     "md5": "348370f2d536221706eb30b3de7291a9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2A99C266F282142E6E90FF06D8A1DF",
+   "group": 1,
+   "time": "15:05:47",
+   "sec": 54347,
+   "sender": "m:458935bf01",
+   "text": "6 بناطيل رجالي نمره 50",
+   "media": [
+    {
+     "sha256": "f4ae1f0d1100430049041d6b3af3dc88ae88bdd80fe34f25535a15c5f4b8fc54",
+     "md5": "a19de59f48b1be9fabbdb6afeb499f72",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC18005BF71E3D48B554903EE54603AB",
+   "group": 2,
+   "time": "15:05:47",
+   "sec": 54347,
+   "sender": "m:458935bf01",
+   "text": "كنار بنات نمره 26 \nاولاد  24",
+   "media": [
+    {
+     "sha256": "5fa4b967359efed12cb459e6412c62dc716eeb4286e65cf0e88f848336bf6aaf",
+     "md5": "f0fb80eec06c8368d57528a6c8bf824a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC178A1B203D51B4A0981CC2BAF8E00",
+   "group": 3,
+   "time": "15:05:47",
+   "sec": 54347,
+   "sender": "m:458935bf01",
+   "text": "6 بناطيل رجالي نمره 50",
+   "media": [
+    {
+     "sha256": "f4ae1f0d1100430049041d6b3af3dc88ae88bdd80fe34f25535a15c5f4b8fc54",
+     "md5": "a19de59f48b1be9fabbdb6afeb499f72",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC96E20D6A519BB53F942C4061A31BC8",
+   "group": 1,
+   "time": "15:05:48",
+   "sec": 54348,
+   "sender": "m:458935bf01",
+   "text": "لبس بنات نمره 12 في كميه",
+   "media": [
+    {
+     "sha256": "5eaaaf2544a61cf64959704bbed34bfb3110b598786e38282ed26ed94a0950c3",
+     "md5": "348370f2d536221706eb30b3de7291a9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8B7B8344F4F69E11DAB78461838C66",
+   "group": 2,
+   "time": "15:05:48",
+   "sec": 54348,
+   "sender": "m:458935bf01",
+   "text": "6 بناطيل رجالي نمره 50",
+   "media": [
+    {
+     "sha256": "f4ae1f0d1100430049041d6b3af3dc88ae88bdd80fe34f25535a15c5f4b8fc54",
+     "md5": "a19de59f48b1be9fabbdb6afeb499f72",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3F90F9D47A6F810F6BF33E82770560",
+   "group": 4,
+   "time": "15:05:48",
+   "sec": 54348,
+   "sender": "m:458935bf01",
+   "text": "لبس بنات نمره 12 في كميه",
+   "media": [
+    {
+     "sha256": "5eaaaf2544a61cf64959704bbed34bfb3110b598786e38282ed26ed94a0950c3",
+     "md5": "348370f2d536221706eb30b3de7291a9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5CBC6B8DED198D90E6865FC9209CD6",
+   "group": 6,
+   "time": "15:05:48",
+   "sec": 54348,
+   "sender": "m:458935bf01",
+   "text": "كنادر نكره 38 في كميه كبيره \nزرفين كبار",
+   "media": [
+    {
+     "sha256": "d56c34a20de0b12e23d9303bc114cb31018d3e5f6227d07a400e2724e3e7288f",
+     "md5": "6ead5754163394c5217cc4ce256ecd76",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC2AAB5E3AECC12A31F1237A721F1BC",
+   "group": 3,
+   "time": "15:05:49",
+   "sec": 54349,
+   "sender": "m:458935bf01",
+   "text": "لبس بنات نمره 12 في كميه",
+   "media": [
+    {
+     "sha256": "5eaaaf2544a61cf64959704bbed34bfb3110b598786e38282ed26ed94a0950c3",
+     "md5": "348370f2d536221706eb30b3de7291a9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC0CAF8DC70CC08933E8ABE5FE1E91F5",
+   "group": 6,
+   "time": "15:05:49",
+   "sec": 54349,
+   "sender": "m:458935bf01",
+   "text": "لبس صبايا نمره سمول ميديم \nفي كميه كبيره \nحوالي 12 زرف",
+   "media": [
+    {
+     "sha256": "a36178b6f8611638b05725da2ef1ac402e484947a1680868c92fa51af7e2c0b4",
+     "md5": "78f8d8096f54b004441ea283ded0781e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8D97322C9382149CF78C4F9F2E2166",
+   "group": 1,
+   "time": "15:05:50",
+   "sec": 54350,
+   "sender": "m:458935bf01",
+   "text": "كنادر نكره 38 في كميه كبيره \nزرفين كبار",
+   "media": [
+    {
+     "sha256": "d56c34a20de0b12e23d9303bc114cb31018d3e5f6227d07a400e2724e3e7288f",
+     "md5": "6ead5754163394c5217cc4ce256ecd76",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCF2B2D0DAC56EFDD93F6E2D9343411",
+   "group": 2,
+   "time": "15:05:50",
+   "sec": 54350,
+   "sender": "m:458935bf01",
+   "text": "لبس بنات نمره 12 في كميه",
+   "media": [
+    {
+     "sha256": "5eaaaf2544a61cf64959704bbed34bfb3110b598786e38282ed26ed94a0950c3",
+     "md5": "348370f2d536221706eb30b3de7291a9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC44258254E020DE15765065FACA785C",
+   "group": 4,
+   "time": "15:05:50",
+   "sec": 54350,
+   "sender": "m:458935bf01",
+   "text": "كنادر نكره 38 في كميه كبيره \nزرفين كبار",
+   "media": [
+    {
+     "sha256": "d56c34a20de0b12e23d9303bc114cb31018d3e5f6227d07a400e2724e3e7288f",
+     "md5": "6ead5754163394c5217cc4ce256ecd76",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC920FEDE33AB049D18E92D2B7DB3285",
+   "group": 1,
+   "time": "15:05:51",
+   "sec": 54351,
+   "sender": "m:458935bf01",
+   "text": "لبس صبايا نمره سمول ميديم \nفي كميه كبيره \nحوالي 12 زرف",
+   "media": [
+    {
+     "sha256": "a36178b6f8611638b05725da2ef1ac402e484947a1680868c92fa51af7e2c0b4",
+     "md5": "78f8d8096f54b004441ea283ded0781e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6A155DEF2CB638594CB1E152DBE4CA",
+   "group": 3,
+   "time": "15:05:51",
+   "sec": 54351,
+   "sender": "m:458935bf01",
+   "text": "كنادر نكره 38 في كميه كبيره \nزرفين كبار",
+   "media": [
+    {
+     "sha256": "d56c34a20de0b12e23d9303bc114cb31018d3e5f6227d07a400e2724e3e7288f",
+     "md5": "6ead5754163394c5217cc4ce256ecd76",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC955F4AC1A77BBE42718F421BA5AB0F",
+   "group": 6,
+   "time": "15:05:51",
+   "sec": 54351,
+   "sender": "m:458935bf01",
+   "text": "شويه جلي",
+   "media": [
+    {
+     "sha256": "456dd14732576b05ba024a7f6777221667b508356264353a611fe3431cebb9ce",
+     "md5": "a7a46e86e53ac8dfdaa27c989bc13a6b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAE506E7B485B3AB2DDEFBE640E332C",
+   "group": 2,
+   "time": "15:05:52",
+   "sec": 54352,
+   "sender": "m:458935bf01",
+   "text": "كنادر نكره 38 في كميه كبيره \nزرفين كبار",
+   "media": [
+    {
+     "sha256": "d56c34a20de0b12e23d9303bc114cb31018d3e5f6227d07a400e2724e3e7288f",
+     "md5": "6ead5754163394c5217cc4ce256ecd76",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC813C491D2C58575699617BBC66C430",
+   "group": 3,
+   "time": "15:05:52",
+   "sec": 54352,
+   "sender": "m:458935bf01",
+   "text": "لبس صبايا نمره سمول ميديم \nفي كميه كبيره \nحوالي 12 زرف",
+   "media": [
+    {
+     "sha256": "a36178b6f8611638b05725da2ef1ac402e484947a1680868c92fa51af7e2c0b4",
+     "md5": "78f8d8096f54b004441ea283ded0781e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB8EDDAD2B46274F9C0FDA4828FF3BF",
+   "group": 1,
+   "time": "15:05:53",
+   "sec": 54353,
+   "sender": "m:458935bf01",
+   "text": "شويه جلي",
+   "media": [
+    {
+     "sha256": "456dd14732576b05ba024a7f6777221667b508356264353a611fe3431cebb9ce",
+     "md5": "a7a46e86e53ac8dfdaa27c989bc13a6b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1EAD697B72248D91E8593C6371A2D2",
+   "group": 4,
+   "time": "15:05:53",
+   "sec": 54353,
+   "sender": "m:458935bf01",
+   "text": "لبس صبايا نمره سمول ميديم \nفي كميه كبيره \nحوالي 12 زرف",
+   "media": [
+    {
+     "sha256": "a36178b6f8611638b05725da2ef1ac402e484947a1680868c92fa51af7e2c0b4",
+     "md5": "78f8d8096f54b004441ea283ded0781e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC135A5D01BEE9FF1609E8716E541EE5",
+   "group": 6,
+   "time": "15:05:53",
+   "sec": 54353,
+   "sender": "m:458935bf01",
+   "text": "المعينه فيهن والجديه تتواصل معي \nاذا في وحده تيجي تاخذهن كلهن بكون افضل \nيكون معها سياره فاضيه \nكميه الأكياس عندي كثيره تقريبا25 كيس \nتاخذ بالحسبان انه في كميه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA464C7082677D4274EB89B234AE60C",
+   "group": 2,
+   "time": "15:05:54",
+   "sec": 54354,
+   "sender": "m:458935bf01",
+   "text": "لبس صبايا نمره سمول ميديم \nفي كميه كبيره \nحوالي 12 زرف",
+   "media": [
+    {
+     "sha256": "a36178b6f8611638b05725da2ef1ac402e484947a1680868c92fa51af7e2c0b4",
+     "md5": "78f8d8096f54b004441ea283ded0781e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC81636637B01ECF7FDC3FF777FD2F6D",
+   "group": 3,
+   "time": "15:05:54",
+   "sec": 54354,
+   "sender": "m:458935bf01",
+   "text": "شويه جلي",
+   "media": [
+    {
+     "sha256": "456dd14732576b05ba024a7f6777221667b508356264353a611fe3431cebb9ce",
+     "md5": "a7a46e86e53ac8dfdaa27c989bc13a6b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC661AFCE3EFAA5ABEE38D5473D64D4D",
+   "group": 4,
+   "time": "15:05:54",
+   "sec": 54354,
+   "sender": "m:458935bf01",
+   "text": "شويه جلي",
+   "media": [
+    {
+     "sha256": "456dd14732576b05ba024a7f6777221667b508356264353a611fe3431cebb9ce",
+     "md5": "a7a46e86e53ac8dfdaa27c989bc13a6b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDA8DE9F947202CA2F9F9500961E7E5",
+   "group": 1,
+   "time": "15:05:55",
+   "sec": 54355,
+   "sender": "m:458935bf01",
+   "text": "المعينه فيهن والجديه تتواصل معي \nاذا في وحده تيجي تاخذهن كلهن بكون افضل \nيكون معها سياره فاضيه \nكميه الأكياس عندي كثيره تقريبا25 كيس \nتاخذ بالحسبان انه في كميه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACBB7095862EEC6F7B161315E535B429",
+   "group": 2,
+   "time": "15:05:55",
+   "sec": 54355,
+   "sender": "m:458935bf01",
+   "text": "شويه جلي",
+   "media": [
+    {
+     "sha256": "456dd14732576b05ba024a7f6777221667b508356264353a611fe3431cebb9ce",
+     "md5": "a7a46e86e53ac8dfdaa27c989bc13a6b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD3F382C389A29AAA36D013896A5A55",
+   "group": 6,
+   "time": "15:05:55",
+   "sec": 54355,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nعرعره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1f4a9ba3e13bb33d"
+   ]
+  },
+  {
+   "id": "AC83E27A56DAE2881DF8B038E80AED34",
+   "group": 3,
+   "time": "15:05:58",
+   "sec": 54358,
+   "sender": "m:458935bf01",
+   "text": "المعينه فيهن والجديه تتواصل معي \nاذا في وحده تيجي تاخذهن كلهن بكون افضل \nيكون معها سياره فاضيه \nكميه الأكياس عندي كثيره تقريبا25 كيس \nتاخذ بالحسبان انه في كميه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3B418ED51C302E426EF8A10124D941",
+   "group": 1,
+   "time": "15:05:59",
+   "sec": 54359,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nعرعره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1f4a9ba3e13bb33d"
+   ]
+  },
+  {
+   "id": "AC871E60B060128C8ECF523C9D811356",
+   "group": 2,
+   "time": "15:06:00",
+   "sec": 54360,
+   "sender": "m:458935bf01",
+   "text": "المعينه فيهن والجديه تتواصل معي \nاذا في وحده تيجي تاخذهن كلهن بكون افضل \nيكون معها سياره فاضيه \nكميه الأكياس عندي كثيره تقريبا25 كيس \nتاخذ بالحسبان انه في كميه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA5EE404264F8CDE8D7CBA6BF28DFBE",
+   "group": 4,
+   "time": "15:06:01",
+   "sec": 54361,
+   "sender": "m:458935bf01",
+   "text": "المعينه فيهن والجديه تتواصل معي \nاذا في وحده تيجي تاخذهن كلهن بكون افضل \nيكون معها سياره فاضيه \nكميه الأكياس عندي كثيره تقريبا25 كيس \nتاخذ بالحسبان انه في كميه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6DF9CC0E81170D04EF9970DDD2CBE5",
+   "group": 2,
+   "time": "15:06:02",
+   "sec": 54362,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nعرعره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1f4a9ba3e13bb33d"
+   ]
+  },
+  {
+   "id": "AC72DD61784A455A30FAB74CE9E3A366",
+   "group": 3,
+   "time": "15:06:02",
+   "sec": 54362,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nعرعره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1f4a9ba3e13bb33d"
+   ]
+  },
+  {
+   "id": "AC06882DECA730EA606567EA8DDE348D",
+   "group": 4,
+   "time": "15:06:03",
+   "sec": 54363,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nعرعره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1f4a9ba3e13bb33d"
+   ]
+  },
+  {
+   "id": "AC8898B20A5EA4B70A43D61ED961B289",
+   "group": 5,
+   "time": "15:06:07",
+   "sec": 54367,
+   "sender": "m:458935bf01",
+   "text": "حرامات بيبي",
+   "media": [
+    {
+     "sha256": "32d04a9f48a2b72850c3f321c99a12a6baa01aafbef06040749a36162c4a5121",
+     "md5": "1b4c74312ac957d53e917c83041e0c45",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA0719C9D667B8067D029A9E352CD39",
+   "group": 5,
+   "time": "15:06:09",
+   "sec": 54369,
+   "sender": "m:458935bf01",
+   "text": "شنتات",
+   "media": [
+    {
+     "sha256": "ab199ac4669adc0387101562bd48d967167dde24688cdaa1c54ed2dda25bc7ef",
+     "md5": "fabd36241377169c5ed62360886eef6a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC90430AF20D60343E90E03CDD295CD0",
+   "group": 5,
+   "time": "15:06:11",
+   "sec": 54371,
+   "sender": "m:458935bf01",
+   "text": "لبس اولاد صيفي شتوي  نمره 12",
+   "media": [
+    {
+     "sha256": "0df12d41aa54456dc01699b94845ce2b06a58686ef660090aff47a15a1005122",
+     "md5": "5d2ab4ff504229d9339175d41ce5c98b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7B13C19248E5C68CDBDE513466116C",
+   "group": 5,
+   "time": "15:06:13",
+   "sec": 54373,
+   "sender": "m:458935bf01",
+   "text": "كنار بنات نمره 26 \nاولاد  24",
+   "media": [
+    {
+     "sha256": "5fa4b967359efed12cb459e6412c62dc716eeb4286e65cf0e88f848336bf6aaf",
+     "md5": "f0fb80eec06c8368d57528a6c8bf824a",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB633E8368E2DCF5B49C0CB80245C51",
+   "group": 5,
+   "time": "15:06:15",
+   "sec": 54375,
+   "sender": "m:458935bf01",
+   "text": "6 بناطيل رجالي نمره 50",
+   "media": [
+    {
+     "sha256": "f4ae1f0d1100430049041d6b3af3dc88ae88bdd80fe34f25535a15c5f4b8fc54",
+     "md5": "a19de59f48b1be9fabbdb6afeb499f72",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5C12C8F87DDB5772BE041959A649F5",
+   "group": 5,
+   "time": "15:06:17",
+   "sec": 54377,
+   "sender": "m:458935bf01",
+   "text": "لبس بنات نمره 12 في كميه",
+   "media": [
+    {
+     "sha256": "5eaaaf2544a61cf64959704bbed34bfb3110b598786e38282ed26ed94a0950c3",
+     "md5": "348370f2d536221706eb30b3de7291a9",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF2044E2FF531021DDF9A99444DC936",
+   "group": 5,
+   "time": "15:06:19",
+   "sec": 54379,
+   "sender": "m:458935bf01",
+   "text": "كنادر نكره 38 في كميه كبيره \nزرفين كبار",
+   "media": [
+    {
+     "sha256": "d56c34a20de0b12e23d9303bc114cb31018d3e5f6227d07a400e2724e3e7288f",
+     "md5": "6ead5754163394c5217cc4ce256ecd76",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA16F00D48C2B6C12A1B815B1C8AC51",
+   "group": 5,
+   "time": "15:06:21",
+   "sec": 54381,
+   "sender": "m:458935bf01",
+   "text": "لبس صبايا نمره سمول ميديم \nفي كميه كبيره \nحوالي 12 زرف",
+   "media": [
+    {
+     "sha256": "a36178b6f8611638b05725da2ef1ac402e484947a1680868c92fa51af7e2c0b4",
+     "md5": "78f8d8096f54b004441ea283ded0781e",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC797A2603DB252439170EFAA6E05C85",
+   "group": 5,
+   "time": "15:06:21",
+   "sec": 54381,
+   "sender": "m:458935bf01",
+   "text": "شويه جلي",
+   "media": [
+    {
+     "sha256": "456dd14732576b05ba024a7f6777221667b508356264353a611fe3431cebb9ce",
+     "md5": "a7a46e86e53ac8dfdaa27c989bc13a6b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC19B876EFF5553075D005FFDE10300B",
+   "group": 5,
+   "time": "15:06:21",
+   "sec": 54381,
+   "sender": "m:458935bf01",
+   "text": "المعينه فيهن والجديه تتواصل معي \nاذا في وحده تيجي تاخذهن كلهن بكون افضل \nيكون معها سياره فاضيه \nكميه الأكياس عندي كثيره تقريبا25 كيس \nتاخذ بالحسبان انه في كميه",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC566A1DEB32C5C23D594B9A8D0B94AD",
+   "group": 5,
+   "time": "15:06:22",
+   "sec": 54382,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nعرعره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "1f4a9ba3e13bb33d"
+   ]
+  },
+  {
+   "id": "ACBBE064D0A1A0F66D009757139FC708",
+   "group": 5,
+   "time": "15:08:00",
+   "sec": 54480,
+   "sender": "m:458935bf01",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC467D0405528BA079C7C57D8A1E71A7",
+   "group": 1,
+   "time": "15:08:14",
+   "sec": 54494,
+   "sender": "m:458935bf01",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACEE562F20BBBC6642C21234C1D6B469",
+   "group": 3,
+   "time": "15:08:32",
+   "sec": 54512,
+   "sender": "m:458935bf01",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC337992EA5C0DFAF65920CAEDEC8AD5",
+   "group": 4,
+   "time": "15:08:47",
+   "sec": 54527,
+   "sender": "m:458935bf01",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACFFEFEC5BFAA62F659E8C61DC078D6A",
+   "group": 6,
+   "time": "15:08:55",
+   "sec": 54535,
+   "sender": "m:458935bf01",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA93F9E6731C258374B9674C7B0D28F",
+   "group": 2,
+   "time": "15:09:24",
+   "sec": 54564,
+   "sender": "m:458935bf01",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD9DC7577512AE81AF5FBC486B2404A",
+   "group": 6,
+   "time": "15:33:18",
+   "sec": 55998,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "12a2e71500d4dd70c8be4404ac4eccd714935f495a67c6c75be78fabe5866ff5",
+     "md5": "1022b8e9ddef66ae71da14af92566329",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE93FC3100120E0F4199401455E2035",
+   "group": 6,
+   "time": "15:33:19",
+   "sec": 55999,
+   "sender": "m:458935bf01",
+   "text": "الي حابب يوخذهن في الوقت القريب قبل المطر\nالعنوان رهط\nالتواصل على رقم ‭[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a87bcd5b5e0944e9"
+   ]
+  },
+  {
+   "id": "ACA320D64C36E7ECE022B3B62A7C94F9",
+   "group": 5,
+   "time": "15:33:30",
+   "sec": 56010,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "12a2e71500d4dd70c8be4404ac4eccd714935f495a67c6c75be78fabe5866ff5",
+     "md5": "1022b8e9ddef66ae71da14af92566329",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC61D5E8E67912AD0BAB3F5DDC21FAB2",
+   "group": 5,
+   "time": "15:33:31",
+   "sec": 56011,
+   "sender": "m:458935bf01",
+   "text": "الي حابب يوخذهن في الوقت القريب قبل المطر\nالعنوان رهط\nالتواصل على رقم ‭[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a87bcd5b5e0944e9"
+   ]
+  },
+  {
+   "id": "AC73EB1D17153A73F8E59C4D9F0EBF8D",
+   "group": 2,
+   "time": "15:33:36",
+   "sec": 56016,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "12a2e71500d4dd70c8be4404ac4eccd714935f495a67c6c75be78fabe5866ff5",
+     "md5": "1022b8e9ddef66ae71da14af92566329",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC57ADDB72D33054C6E391C17BE45C6B",
+   "group": 2,
+   "time": "15:33:37",
+   "sec": 56017,
+   "sender": "m:458935bf01",
+   "text": "الي حابب يوخذهن في الوقت القريب قبل المطر\nالعنوان رهط\nالتواصل على رقم ‭[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a87bcd5b5e0944e9"
+   ]
+  },
+  {
+   "id": "AC95F3C95244299FEFDEF17FA2FAC1B3",
+   "group": 4,
+   "time": "15:33:44",
+   "sec": 56024,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "12a2e71500d4dd70c8be4404ac4eccd714935f495a67c6c75be78fabe5866ff5",
+     "md5": "1022b8e9ddef66ae71da14af92566329",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB9FC784FD51A242E4D23A177161A93",
+   "group": 4,
+   "time": "15:33:45",
+   "sec": 56025,
+   "sender": "m:458935bf01",
+   "text": "الي حابب يوخذهن في الوقت القريب قبل المطر\nالعنوان رهط\nالتواصل على رقم ‭[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a87bcd5b5e0944e9"
+   ]
   }
  ],
  "events": [
@@ -1294,6 +2542,78 @@
    "count": 1,
    "whoHashes": [
     "af6742b28bd1ac3e"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-26T13:05:45.513Z",
+   "time": "15:05:45",
+   "count": 1,
+   "whoHashes": [
+    "c7b3bd8ce86010fd"
+   ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 5,
+   "at": "2026-12-26T13:07:49.000Z",
+   "time": "15:07:49",
+   "targetId": "AC566A1DEB32C5C23D594B9A8D0B94AD"
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-26T13:08:10.000Z",
+   "time": "15:08:10",
+   "targetId": "AC3B418ED51C302E426EF8A10124D941"
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-26T13:08:27.000Z",
+   "time": "15:08:27",
+   "targetId": "AC72DD61784A455A30FAB74CE9E3A366"
+  },
+  {
+   "type": "message-deleted",
+   "group": 4,
+   "at": "2026-12-26T13:08:42.000Z",
+   "time": "15:08:42",
+   "targetId": "AC06882DECA730EA606567EA8DDE348D"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-26T13:08:52.000Z",
+   "time": "15:08:52",
+   "targetId": "ACD3F382C389A29AAA36D013896A5A55"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-26T13:09:20.000Z",
+   "time": "15:09:20",
+   "targetId": "AC6DF9CC0E81170D04EF9970DDD2CBE5"
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-26T13:15:27.632Z",
+   "time": "15:15:27",
+   "count": 1,
+   "whoHashes": [
+    "eb18ab5d3820958b"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-26T13:17:46.999Z",
+   "time": "15:17:46",
+   "count": 1,
+   "whoHashes": [
+    "55d2e40aeb3e5971"
    ]
   }
  ]
