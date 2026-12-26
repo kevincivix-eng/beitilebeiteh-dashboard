@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-26",
+ "source": "wa-live",
+ "tz": "Asia/Jerusalem",
+ "messages": [
+  {
+   "id": "AC717C22EA2E19F0CFFB747BEF457EB9",
+   "group": 3,
+   "time": "09:25:55",
+   "sec": 33955,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم عندي اوعي من جيل 6سنوات بنت وكبار s \nرهط متخام [טלפון]78",
+   "media": [
+    {
+     "sha256": "5442e17dcec847dcee85d04de790c5261cf433c37cacb45ec55ba24428dc2c1c",
+     "md5": "88167ba591059a70fee5b9d203314c11",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d49800231278c346"
+   ]
+  },
+  {
+   "id": "AC494D0F8B9B0E306075571D9FDC505B",
+   "group": 1,
+   "time": "09:25:59",
+   "sec": 33959,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم عندي اوعي من جيل 6سنوات بنت وكبار s \nرهط متخام [טלפון]78",
+   "media": [
+    {
+     "sha256": "5442e17dcec847dcee85d04de790c5261cf433c37cacb45ec55ba24428dc2c1c",
+     "md5": "88167ba591059a70fee5b9d203314c11",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d49800231278c346"
+   ]
+  },
+  {
+   "id": "ACEFA65E6FB54313DB8CAFEDDACBE4DA",
+   "group": 2,
+   "time": "09:26:01",
+   "sec": 33961,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم عندي اوعي من جيل 6سنوات بنت وكبار s \nرهط متخام [טלפון]78",
+   "media": [
+    {
+     "sha256": "5442e17dcec847dcee85d04de790c5261cf433c37cacb45ec55ba24428dc2c1c",
+     "md5": "88167ba591059a70fee5b9d203314c11",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d49800231278c346"
+   ]
+  },
+  {
+   "id": "AC54F915D6B98370A0D67743FFF63E9A",
+   "group": 4,
+   "time": "09:26:04",
+   "sec": 33964,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم عندي اوعي من جيل 6سنوات بنت وكبار s \nرهط متخام [טלפון]78",
+   "media": [
+    {
+     "sha256": "5442e17dcec847dcee85d04de790c5261cf433c37cacb45ec55ba24428dc2c1c",
+     "md5": "88167ba591059a70fee5b9d203314c11",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d49800231278c346"
+   ]
+  },
+  {
+   "id": "AC12DD5594AAEAE84C9C0B1D4336479C",
+   "group": 6,
+   "time": "09:26:06",
+   "sec": 33966,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم عندي اوعي من جيل 6سنوات بنت وكبار s \nرهط متخام [טלפון]78",
+   "media": [
+    {
+     "sha256": "5442e17dcec847dcee85d04de790c5261cf433c37cacb45ec55ba24428dc2c1c",
+     "md5": "88167ba591059a70fee5b9d203314c11",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d49800231278c346"
+   ]
+  },
+  {
+   "id": "AC0854D4CFEE512AB423B60A8148A849",
+   "group": 5,
+   "time": "09:26:17",
+   "sec": 33977,
+   "sender": "m:458935bf01",
+   "text": "السلام عليكم عندي اوعي من جيل 6سنوات بنت وكبار s \nرهط متخام [טלפון]78",
+   "media": [
+    {
+     "sha256": "5442e17dcec847dcee85d04de790c5261cf433c37cacb45ec55ba24428dc2c1c",
+     "md5": "88167ba591059a70fee5b9d203314c11",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d49800231278c346"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-26T07:26:08.000Z",
+   "time": "09:26:08",
+   "targetId": "ACD62559E3A06E91EE5E612FCD8D4A74"
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-26T07:26:09.000Z",
+   "time": "09:26:09",
+   "targetId": "AC2B844FCD13F2A73EA8D62CB333119D"
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-26T07:51:03.640Z",
+   "time": "09:51:03",
+   "count": 1,
+   "whoHashes": [
+    "18888a8b4831bd58"
+   ]
+  }
+ ]
+}
