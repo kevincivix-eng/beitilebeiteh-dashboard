@@ -792,6 +792,229 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "ACF2AC2D1C96EF3B784E9147D81C324A",
+   "group": 3,
+   "time": "12:20:01",
+   "sec": 44401,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACEF9AE6F610F89D0AC77DDA47DBA637",
+   "group": 1,
+   "time": "12:20:09",
+   "sec": 44409,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8CD73312E2D4AF074923257A284A5D",
+   "group": 2,
+   "time": "12:20:18",
+   "sec": 44418,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7AC6FC869276E4F658D25BE7278907",
+   "group": 5,
+   "time": "12:20:37",
+   "sec": 44437,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5A09902766FF706385E5CAE62415AF",
+   "group": 6,
+   "time": "12:20:42",
+   "sec": 44442,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAD37793D3FD7CB29B7B86363A5B0C5",
+   "group": 4,
+   "time": "12:20:51",
+   "sec": 44451,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6FA532D1CA9903D6F5",
+   "group": 2,
+   "time": "12:35:41",
+   "sec": 45341,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "31e0a3f5b6e81d9163590d233abde64a177155eb19dc2135259fcfefb5504fa8",
+     "md5": "03910613d65a40c387ad51d2fea2f304",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A4ECB2970AA0F4196DF",
+   "group": 1,
+   "time": "12:35:42",
+   "sec": 45342,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "31e0a3f5b6e81d9163590d233abde64a177155eb19dc2135259fcfefb5504fa8",
+     "md5": "03910613d65a40c387ad51d2fea2f304",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC3B1D8EEC7E807002B",
+   "group": 5,
+   "time": "12:35:42",
+   "sec": 45342,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "31e0a3f5b6e81d9163590d233abde64a177155eb19dc2135259fcfefb5504fa8",
+     "md5": "03910613d65a40c387ad51d2fea2f304",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AEF01EC515504FB084E",
+   "group": 3,
+   "time": "12:35:43",
+   "sec": 45343,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "31e0a3f5b6e81d9163590d233abde64a177155eb19dc2135259fcfefb5504fa8",
+     "md5": "03910613d65a40c387ad51d2fea2f304",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD451100306FD81514F",
+   "group": 6,
+   "time": "12:35:43",
+   "sec": 45343,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "31e0a3f5b6e81d9163590d233abde64a177155eb19dc2135259fcfefb5504fa8",
+     "md5": "03910613d65a40c387ad51d2fea2f304",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A15523A051A0F5E50B0",
+   "group": 1,
+   "time": "12:35:57",
+   "sec": 45357,
+   "sender": "m:70cf9abd83",
+   "text": "موجود تخت مع ثنيتين كمودينا وفرشتين تخت محلول بس عليهم يركبو تركيب اذا في مجال اليوم لانه محلول برا موجود\nعرعرة📍",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A66F35C99E4CBEAA83F",
+   "group": 1,
+   "time": "12:36:28",
+   "sec": 45388,
+   "sender": "m:70cf9abd83",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "e3e1ee8270b649eb"
+   ]
+  },
+  {
+   "id": "3A7CBD6729AA52D5E502",
+   "group": 5,
+   "time": "12:36:57",
+   "sec": 45417,
+   "sender": "m:70cf9abd83",
+   "text": "[טלפון]\nعرعرة📍",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "e3e1ee8270b649eb"
+   ]
+  },
+  {
+   "id": "3A2B82A54974E5FD6597",
+   "group": 5,
+   "time": "12:37:12",
+   "sec": 45432,
+   "sender": "m:70cf9abd83",
+   "text": "موجود تخت مع ثنيتين كمودينا وفرشتين تخت محلول بس عليهم يركبو تركيب اذا في مجال اليوم لانه محلول برا موجود",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD6CC131B3FB0DA27DC",
+   "group": 6,
+   "time": "12:37:24",
+   "sec": 45444,
+   "sender": "m:70cf9abd83",
+   "text": "موجود تخت مع ثنيتين كمودينا وفرشتين تخت محلول بس عليهم يركبو تركيب اذا في مجال اليوم لانه محلول برا موجود\nعرعرة📍",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AAE487CC1668EE0E008",
+   "group": 6,
+   "time": "12:37:42",
+   "sec": 45462,
+   "sender": "m:70cf9abd83",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "e3e1ee8270b649eb"
+   ]
   }
  ],
  "events": [
@@ -837,6 +1060,36 @@
    "count": 1,
    "whoHashes": [
     "991f26fd7e18b4d8"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-26T10:29:57.107Z",
+   "time": "12:29:57",
+   "count": 1,
+   "whoHashes": [
+    "54ae100f0ac0f2be"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-26T10:39:20.233Z",
+   "time": "12:39:20",
+   "count": 1,
+   "whoHashes": [
+    "ee50c293d2669931"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-26T10:49:36.830Z",
+   "time": "12:49:36",
+   "count": 1,
+   "whoHashes": [
+    "225b92a01d45143f"
    ]
   }
  ]
