@@ -1015,6 +1015,160 @@
    "phoneHashes": [
     "e3e1ee8270b649eb"
    ]
+  },
+  {
+   "id": "ACDC27563DA8C0B55DFEEDB680213A85",
+   "group": 6,
+   "time": "14:34:22",
+   "sec": 52462,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1d11eb13caaaad83dcec8dffa1462b547e80f85f82fa06a945652b409bacd068",
+     "md5": "dec5b1f27e4c565343731c9dd0affb28",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACF845584CDD73A75EA46EEB1FB8263C",
+   "group": 6,
+   "time": "14:34:23",
+   "sec": 52463,
+   "sender": "m:458935bf01",
+   "text": "الي حابب يوخذهن في الوقت القريب قبل المطر\nالعنوان رهط\nالتواصل على رقم ‭[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a87bcd5b5e0944e9"
+   ]
+  },
+  {
+   "id": "AC4E541778737751A242CB89FCDE0538",
+   "group": 1,
+   "time": "14:34:32",
+   "sec": 52472,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1d11eb13caaaad83dcec8dffa1462b547e80f85f82fa06a945652b409bacd068",
+     "md5": "dec5b1f27e4c565343731c9dd0affb28",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC492D551091B15BECA824E7D01D43D5",
+   "group": 1,
+   "time": "14:34:33",
+   "sec": 52473,
+   "sender": "m:458935bf01",
+   "text": "الي حابب يوخذهن في الوقت القريب قبل المطر\nالعنوان رهط\nالتواصل على رقم ‭[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a87bcd5b5e0944e9"
+   ]
+  },
+  {
+   "id": "AC45027D62B3CAAA15E16AEE67A679C4",
+   "group": 4,
+   "time": "14:34:58",
+   "sec": 52498,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1d11eb13caaaad83dcec8dffa1462b547e80f85f82fa06a945652b409bacd068",
+     "md5": "dec5b1f27e4c565343731c9dd0affb28",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC0EED7349561AD043B47654F2FDF87",
+   "group": 4,
+   "time": "14:34:58",
+   "sec": 52498,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "12a2e71500d4dd70c8be4404ac4eccd714935f495a67c6c75be78fabe5866ff5",
+     "md5": "1022b8e9ddef66ae71da14af92566329",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8419BB1F1A5206B53353DD94CECA0C",
+   "group": 4,
+   "time": "14:34:59",
+   "sec": 52499,
+   "sender": "m:458935bf01",
+   "text": "الي حابب يوخذهن في الوقت القريب قبل المطر\nالعنوان رهط\nالتواصل على رقم ‭[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a87bcd5b5e0944e9"
+   ]
+  },
+  {
+   "id": "AC2FFEF690C84C59CD5B18108852522D",
+   "group": 5,
+   "time": "14:35:09",
+   "sec": 52509,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "12a2e71500d4dd70c8be4404ac4eccd714935f495a67c6c75be78fabe5866ff5",
+     "md5": "1022b8e9ddef66ae71da14af92566329",
+     "kind": "videoMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAEF1C43FAFC406172DB7139161E4CD",
+   "group": 5,
+   "time": "14:35:09",
+   "sec": 52509,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "1d11eb13caaaad83dcec8dffa1462b547e80f85f82fa06a945652b409bacd068",
+     "md5": "dec5b1f27e4c565343731c9dd0affb28",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC0F3BDA60D12CF6610DE837700029E4",
+   "group": 5,
+   "time": "14:35:10",
+   "sec": 52510,
+   "sender": "m:458935bf01",
+   "text": "الي حابب يوخذهن في الوقت القريب قبل المطر\nالعنوان رهط\nالتواصل على رقم ‭[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a87bcd5b5e0944e9"
+   ]
   }
  ],
  "events": [
@@ -1110,6 +1264,36 @@
    "count": 1,
    "whoHashes": [
     "02627d8020e0b276"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-26T12:11:21.670Z",
+   "time": "14:11:21",
+   "count": 1,
+   "whoHashes": [
+    "4ada8b3946c56603"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-26T12:35:59.313Z",
+   "time": "14:35:59",
+   "count": 1,
+   "whoHashes": [
+    "da87438158b2737a"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-26T12:46:56.009Z",
+   "time": "14:46:56",
+   "count": 1,
+   "whoHashes": [
+    "af6742b28bd1ac3e"
    ]
   }
  ]
