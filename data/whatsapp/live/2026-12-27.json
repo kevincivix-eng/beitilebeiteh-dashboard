@@ -218,7 +218,114 @@
    ],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "ACF5626A564B1286390E74E220E874CB",
+   "group": 5,
+   "time": "08:15:14",
+   "sec": 29714,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3EF14AE2384E14F56B14BA9683E732",
+   "group": 1,
+   "time": "08:15:20",
+   "sec": 29720,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA357923CB027DCD9ACEA86B30BAE53",
+   "group": 3,
+   "time": "08:15:27",
+   "sec": 29727,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACBCB391DA851767DC0BD657C5BAB54E",
+   "group": 4,
+   "time": "08:15:33",
+   "sec": 29733,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5914C148A488E483ECDA4B796FA9C1",
+   "group": 6,
+   "time": "08:15:38",
+   "sec": 29738,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC504CA24530ED3560C075897D37886D",
+   "group": 2,
+   "time": "08:15:44",
+   "sec": 29744,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
- "events": []
+ "events": [
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-27T06:11:35.626Z",
+   "time": "08:11:35",
+   "count": 1,
+   "whoHashes": [
+    "ae3de938a6b2f455"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-27T06:28:49.279Z",
+   "time": "08:28:49",
+   "count": 1,
+   "whoHashes": [
+    "1a5503c3e3a5030a"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-27T06:40:34.380Z",
+   "time": "08:40:34",
+   "count": 1,
+   "whoHashes": [
+    "692be1ccc503faf8"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-27T06:54:26.717Z",
+   "time": "08:54:26",
+   "count": 1,
+   "whoHashes": [
+    "db7078109bcc721e"
+   ]
+  }
+ ]
 }
