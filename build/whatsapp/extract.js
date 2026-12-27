@@ -180,11 +180,20 @@ function main() {
     // media, but its item stays unidentified rather than invented.
     let items = ANNOUNCEMENT.test(normalizeAr(l.text)) ? [] : extractItems(l.text);
 
-    // Fall back to what the photo shows when the caption named nothing.
+    // A photo someone has actually looked at outranks a keyword in the caption.
+    // This used to be a fallback for captions that named nothing, which meant a
+    // caption that named the WRONG thing could never be corrected. Captions
+    // routinely name a container and not its contents — "11 كيس" is eleven bags
+    // and does not say of what, yet the lexicon has to resolve the word to
+    // something, so it resolved to clothes. Of the 13 listings where a read
+    // photo and the caption both had an answer, the photo was the better one in
+    // every case, twice decisively: the caption read as a donation and the
+    // picture was a campaign graphic, so the post was counted as a delivery
+    // with items in it. Text is now the fallback, not the authority.
     const v = visionFor(l);
     let visionUsed = false;
-    if (!items.length && v) {
-      if (v.notAnItem) { l.notAnItem = true; visionNotItem++; }
+    if (v) {
+      if (v.notAnItem) { l.notAnItem = true; items = []; visionNotItem++; }
       else if (v.items && v.items.length) {
         items = v.items.map((i) => ({ ...i, source: 'vision' }));
         visionUsed = true; fromVision++;

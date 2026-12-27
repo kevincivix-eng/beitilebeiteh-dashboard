@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-13T09:33:33.322Z",
+ "generated": "2026-12-27T11:25:43.587527Z",
  "note": "Keyed by the representative photo filename, which survives re-clustering.",
- "count": 1012,
+ "count": 1013,
  "results": {
   "00000059-PHOTO-2026-06-08-13-39-35.jpg": {
    "items": [
@@ -7930,6 +7930,16 @@
      "qty": 1
     }
    ]
+  },
+  "f7cb17d7194b8ccf727e06e6274a5351c5883036513edecd7e2cbaae7f40432a.jpg": {
+   "items": [
+    {
+     "nameHe": "חיתולי תינוק",
+     "qty": 11
+    }
+   ],
+   "identifiedBy": "user",
+   "note": "2026-12-27 Laqiya. The caption is only 'I have 11 bags' and never says of what; the lexicon's bare-bag rule resolved it to clothes (11 x 12kg = 132kg). Kevin read the post and says the photo shows nappies. Not read by Claude: this photo was never requested, because the caption had already 'answered' and the listing therefore never counted as unidentified."
   }
  }
 }
