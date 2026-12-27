@@ -530,6 +530,157 @@
    "phoneHashes": [
     "abf9d999be0a0e96"
    ]
+  },
+  {
+   "id": "ACE8A3FD89F6217DDB6C896A59D8E35D",
+   "group": 5,
+   "time": "10:05:44",
+   "sec": 36344,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA55ADE516EB01E853C",
+   "group": 4,
+   "time": "10:06:04",
+   "sec": 36364,
+   "sender": "m:89ecf743f6",
+   "text": "فستان قطعتين نمره 44",
+   "media": [
+    {
+     "sha256": "5bfd981c924d74d55192b22baf3b8cef289068e1b45cfa7d7bc1c765b1a624c7",
+     "md5": "ac1a78f3934911487d912a086902c3e4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE704A83B35CCE4A87F",
+   "group": 4,
+   "time": "10:06:04",
+   "sec": 36364,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "beed776ad8eaf419fe74156eeb31670df3792f848804e0463d172623a3ed97aa",
+     "md5": "81b99000905ef003efa5b86eabfbb5f2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6884C71EEC23590163",
+   "group": 4,
+   "time": "10:06:05",
+   "sec": 36365,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "937689bd04ef0f80d721ecb1758a563f25cf1ac517a057a3448eae1fba5ac021",
+     "md5": "d449b09b5687146c9fe85d424ec54eee",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3CA18CBDEE165C7C10",
+   "group": 4,
+   "time": "10:06:05",
+   "sec": 36365,
+   "sender": "m:89ecf743f6",
+   "text": "لبس بنات نمره s m",
+   "media": [
+    {
+     "sha256": "a6c7ab927101d19d5e58842a74e5de91b4fc533fe41683a3f7724c7d14a0b955",
+     "md5": "f578ec49ce1a8692696b8a366951dcda",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF9CCDA13BB4F40B20C",
+   "group": 4,
+   "time": "10:06:06",
+   "sec": 36366,
+   "sender": "m:89ecf743f6",
+   "text": "لبس اولاد نمره 4 و 6",
+   "media": [
+    {
+     "sha256": "08bb40e181bbbc3dda0093b2f4204708c2ba8614b945b27a410afff68ad1ee84",
+     "md5": "8435467ef3af085c3c51d974e9c78a4b",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD50DE0035F78676263",
+   "group": 4,
+   "time": "10:06:06",
+   "sec": 36366,
+   "sender": "m:89ecf743f6",
+   "text": "رهط حاره 31",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC8B2A848F267C3D725DF0249A527DCD",
+   "group": 1,
+   "time": "10:06:07",
+   "sec": 36367,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACFF0B93CE2DB02E0CBF0B6E6C5943C2",
+   "group": 6,
+   "time": "10:06:15",
+   "sec": 36375,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1EEE673C0831FA7F51E5128FF58A95",
+   "group": 2,
+   "time": "10:06:24",
+   "sec": 36384,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB2DE3AD230B791B39E26AA5B210BA5",
+   "group": 3,
+   "time": "10:06:35",
+   "sec": 36395,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -571,6 +722,71 @@
    "count": 1,
    "whoHashes": [
     "db7078109bcc721e"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-27T08:04:27.861Z",
+   "time": "10:04:27",
+   "count": 1,
+   "whoHashes": [
+    "00e8986a256e74b2"
+   ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 5,
+   "at": "2026-12-27T08:05:51.000Z",
+   "time": "10:05:51",
+   "targetId": "AC655EAB24970411122374EEA3D2A311"
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-27T08:06:00.000Z",
+   "time": "10:06:00",
+   "targetId": "AC8D5A4B30AD8AB02FB7E078614614BA"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-27T08:06:12.000Z",
+   "time": "10:06:12",
+   "targetId": "AC1EE294B761297166C92C37C59518A6"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-27T08:06:21.000Z",
+   "time": "10:06:21",
+   "targetId": "AC2D3EF75AC1919125174BDFA5D7CAD0"
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-27T08:06:32.000Z",
+   "time": "10:06:32",
+   "targetId": "AC33FA5B88D582908F2284692F05B5B2"
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-27T08:07:15.032Z",
+   "time": "10:07:15",
+   "count": 1,
+   "whoHashes": [
+    "a37cb3222a85e17c"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-27T08:19:44.091Z",
+   "time": "10:19:44",
+   "count": 1,
+   "whoHashes": [
+    "b9f6c136e813a950"
    ]
   }
  ]
