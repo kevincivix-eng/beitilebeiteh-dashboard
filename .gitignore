@@ -33,3 +33,10 @@ wa-live-data/
 # Nothing on the site reads it and CI never builds it, so it has no business
 # being published.
 /data/whatsapp/vision-todo.json
+
+# Drivers directory: holds drivers' phone numbers. It goes to Netlify only;
+# this repo is public and its history is forever.
+/drivers/public/drivers.json
+/drivers/seed/
+/drivers/.netlify/
+/מאגר נהגות/

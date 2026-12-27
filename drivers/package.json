@@ -1,0 +1,13 @@
+{
+  "name": "beitilebeiteh-drivers",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "node build-data.cjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.15",
+    "@netlify/functions": "^7.1.1"
+  }
+}

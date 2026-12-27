@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ניהול מאגר השליחות</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+  <header><div class="wrap"><img src="logo.svg" alt="" width="562" height="204"><h1 data-t="title"></h1><button type="button" id="lang"></button></div></header>
+  <main class="wrap">
+    <form id="login" hidden>
+      <label for="code" data-t="code"></label>
+      <div><input id="code" type="password" autocomplete="current-password" required><button data-t="enter"></button></div>
+      <p id="error" role="alert"></p>
+    </form>
+    <nav id="tabs" hidden>
+      <button type="button" value="report" data-t="tabReport"></button><button type="button" value="manage" data-t="tabManage"></button><button type="button" value="requests"><span data-t="tabRequests"></span><span id="waiting"></span></button><button type="button" value="feedback" data-t="tabFeedback"></button>
+      <button type="button" id="logout" data-t="exit"></button>
+    </nav>
+    <div id="manage" hidden>
+      <div class="bar"><h2 id="total"></h2><button type="button" class="main" id="add" data-t="add"></button></div>
+      <p id="done" class="done" role="status"></p>
+      <ul id="list" class="list"></ul>
+    </div>
+    <div id="requests" hidden>
+      <div class="bar"><h2 data-t="requestsTitle"></h2></div>
+      <p class="hint" data-t="requestsHint"></p>
+      <p id="requests-done" class="done" role="status"></p>
+      <ul id="request-list" class="list"></ul>
+    </div>
+    <div id="feedback" hidden>
+      <div class="bar"><h2 data-t="feedbackTitle"></h2></div>
+      <p class="hint" data-t="feedbackHint"></p>
+      <p id="feedback-done" class="done" role="status"></p>
+      <div id="averages"></div>
+      <ul id="feedback-list" class="list"></ul>
+    </div>
+    <div id="report" hidden>
+      <div class="bar">
+        <div class="period" role="group" id="period">
+          <button type="button" value="7" data-t="days7"></button><button type="button" value="30" data-t="days30"></button><button type="button" value="0" data-t="daysAll"></button>
+        </div>
+      </div>
+      <dl class="tiles" id="tiles"></dl>
+      <section><h2 data-t="daily"></h2><div id="daily"></div></section>
+      <section><h2 data-t="townsTitle"></h2><div id="towns"></div></section>
+      <section><h2 data-t="driversTitle"></h2><div id="drivers"></div></section>
+      <p class="note" data-t="note"></p>
+    </div>
+  </main>
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="form" novalidate>
+      <h2 id="editor-title"></h2>
+      <label for="f-name" data-t="name"></label>
+      <input id="f-name" maxlength="60" autocomplete="off" lang="he">
+      <label for="f-nameAr" data-t="nameAr"></label>
+      <input id="f-nameAr" maxlength="60" autocomplete="off" lang="ar" aria-describedby="ar-hint">
+      <p class="hint" id="ar-hint" data-t="nameArHint"></p>
+      <label for="f-phone" data-t="phone"></label>
+      <input id="f-phone" type="tel" inputmode="tel" dir="ltr" autocomplete="off">
+      <label for="f-home" data-t="home"></label>
+      <select id="f-home"></select>
+      <fieldset id="f-areas" tabindex="-1">
+        <legend data-t="areas"></legend>
+        <div class="chips" id="regions"></div>
+        <label for="add-town" data-t="addTown"></label>
+        <select id="add-town"></select>
+        <div class="chips" id="area-towns"></div>
+      </fieldset>
+      <fieldset id="f-vehicle" tabindex="-1">
+        <legend data-t="vehicle"></legend>
+        <div class="chips">
+          <label><input type="radio" name="vehicle" value="private"><span data-t="private"></span></label>
+          <label><input type="radio" name="vehicle" value="commercial"><span data-t="commercial"></span></label>
+        </div>
+      </fieldset>
+      <fieldset id="f-sizes" tabindex="-1">
+        <legend data-t="sizes"></legend>
+        <div class="chips">
+          <label><input type="checkbox" name="sizes" value="small"><span data-t="small"></span></label>
+          <label><input type="checkbox" name="sizes" value="medium"><span data-t="medium"></span></label>
+          <label><input type="checkbox" name="sizes" value="large"><span data-t="large"></span></label>
+        </div>
+      </fieldset>
+      <label class="consent" id="consent-row"><input type="checkbox" id="consent"><span data-t="consent"></span></label>
+      <p id="form-error" role="alert"></p>
+      <div class="actions"><button class="main" id="save"></button><button type="button" id="cancel" data-t="cancel"></button><button type="button" id="remove" data-t="remove"></button></div>
+      <div id="sure" role="group" aria-labelledby="sure-text" hidden>
+        <p id="sure-text"></p>
+        <div class="actions"><button type="button" class="danger" id="remove-yes" data-t="removeYes"></button><button type="button" id="remove-no" data-t="no"></button></div>
+      </div>
+    </form>
+  </dialog>
+  <script src="towns.js"></script>
+  <script src="report-strings.js"></script>
+  <script src="report.js"></script>
+</body>
+</html>

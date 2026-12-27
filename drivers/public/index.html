@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>دليل مندوبات التوصيل في الجنوب · من بيتي لبيتك</title>
+  <meta name="description" content="ابحثوا عن مندوبات توصيل حسب اسم البلدة">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#da91bf">
+  <meta property="og:title" content="دليل مندوبات التوصيل في الجنوب · من بيتي لبيتك">
+  <meta property="og:description" content="بتدوروا على خدمة توصيل؟ اختاروا اسم البلدة وتواصلوا مباشرةً مع مندوبة التوصيل.">
+  <meta property="og:image" content="https://beitilebeiteh-nahagot.netlify.app/share.png">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="join-bar" href="join.html"><span data-t="joinAsk"></span> <b data-t="joinLink"></b></a>
+  <header class="hero">
+    <div class="wrap">
+      <div class="top">
+        <img class="logo" src="logo.svg" alt="من بيتي لبيتك" width="562" height="204">
+        <div class="langs"></div>
+      </div>
+      <h1 data-t="title"></h1>
+      <p class="intro" data-t="intro"></p>
+      <p class="paid" data-t="paid"></p>
+      <form id="form" role="search" autocomplete="off">
+        <label for="town" data-t="label"></label>
+        <button type="button" class="back phone" id="closeSearch"></button>
+        <div class="field">
+          <input id="town" type="text" role="combobox" enterkeyhint="search" autocomplete="off" spellcheck="false"
+                 aria-expanded="false" aria-controls="options" aria-autocomplete="list">
+          <button type="button" id="clear" hidden><span aria-hidden="true">✕</span></button>
+          <button type="submit" id="go" data-t="search"></button>
+          <ul id="options" role="listbox" hidden></ul>
+        </div>
+      </form>
+      <div class="chips" id="popular" role="group"></div>
+    </div>
+    <div class="roofs" aria-hidden="true"></div>
+  </header>
+
+  <main class="wrap">
+    <div class="results-head">
+      <button type="button" class="back phone" id="back"></button>
+      <h2 id="heading"></h2>
+      <p id="count" role="status"></p>
+      <div class="langs phone"></div>
+    </div>
+    <div class="filter" id="vehicles" role="group"></div>
+    <div id="message"></div>
+    <ul class="drivers" id="drivers"></ul>
+    <p class="direct" id="direct" data-t="direct" hidden></p>
+  </main>
+
+  <footer class="wrap">
+    <div class="join"><h2 data-t="joinAsk"></h2><a href="join.html" data-t="joinLink"></a></div>
+    <section class="about">
+      <h2 data-t="aboutTitle"></h2>
+      <p data-t="about"></p>
+      <p data-t="aboutPaid"></p>
+      <div class="social">
+        <a href="https://www.instagram.com/minbeity_lbeitek" target="_blank" rel="noopener" data-label="instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM9 12a3 3 0 1 0 6 0a3 3 0 0 0-6 0M16.5 7.500v.01"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61589425828645" target="_blank" rel="noopener" data-label="facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v4h3v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3V3h-3a5 5 0 0 0-5 5v2z"/></svg></a>
+        <a href="https://www.tiktok.com/@minbeity_lbeitek" target="_blank" rel="noopener" data-label="tiktok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 7.917v4.034A9.948 9.948 0 0 1 16 10v4.500a6.500 6.500 0 1 1-8-6.326V12.500a2.500 2.500 0 1 0 4 2V3h4.083A6.005 6.005 0 0 0 21 7.917z"/></svg></a>
+      </div>
+    </section>
+    <p class="privacy" data-t="privacy"></p>
+  </footer>
+
+  <script src="strings.js"></script>
+  <script src="towns.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
