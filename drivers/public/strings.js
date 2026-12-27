@@ -1,6 +1,6 @@
 /* All the site's text, Arabic first: it is the default language. */
 // Who is responsible for the personal details: the law asks for the name. Shown in the join form and on the privacy page.
-const OWNER = { ar: '[اسم الجهة المسؤولة]', he: '[שם הגוף האחראי]' };
+const OWNER = { ar: '«من بيتي لبيتك»', he: '״מביתי לביתך״' };
 const STRINGS = {
   ar: {
     langName: 'عربي',
