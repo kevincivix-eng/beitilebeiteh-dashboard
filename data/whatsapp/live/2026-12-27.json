@@ -1677,6 +1677,127 @@
    "phoneHashes": [
     "e46c6e3c54f33808"
    ]
+  },
+  {
+   "id": "ACB136E6E991E0B3456301DBE240D021",
+   "group": 5,
+   "time": "13:41:23",
+   "sec": 49283,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCA31D72514E7F5221421F4F91853CF",
+   "group": 5,
+   "time": "13:41:31",
+   "sec": 49291,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3236E5777EBD96A0F5DD9D702339F0",
+   "group": 1,
+   "time": "13:41:50",
+   "sec": 49310,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE97A3C9E4A30566EFB5BB2A6F1BCF2",
+   "group": 3,
+   "time": "13:42:06",
+   "sec": 49326,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC32C6E486989A236841178F618DFB00",
+   "group": 3,
+   "time": "13:42:06",
+   "sec": 49326,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC5879E829468E37858D7AE58C1067ED",
+   "group": 4,
+   "time": "13:42:16",
+   "sec": 49336,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC13D1CBD576DBC6AFE768B7ED4A454E",
+   "group": 4,
+   "time": "13:42:23",
+   "sec": 49343,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7737B19DEC25231A6A63D120C79D0A",
+   "group": 6,
+   "time": "13:42:36",
+   "sec": 49356,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC225A09EF427FC8122AF6D8DCACE028",
+   "group": 6,
+   "time": "13:42:41",
+   "sec": 49361,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACCFEE7DD9FEF9D18493DF684C9B36CB",
+   "group": 2,
+   "time": "13:42:53",
+   "sec": 49373,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7A194F4FCB21A4AEDB6D9C5D4A3F53",
+   "group": 2,
+   "time": "13:42:59",
+   "sec": 49379,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1794,6 +1915,83 @@
    "whoHashes": [
     "81f70a1b736fda27"
    ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 5,
+   "at": "2026-12-27T11:41:17.000Z",
+   "time": "13:41:17",
+   "targetId": "AC05D9CA0A06D19AD186C42313C5D163"
+  },
+  {
+   "type": "message-deleted",
+   "group": 5,
+   "at": "2026-12-27T11:41:18.000Z",
+   "time": "13:41:18",
+   "targetId": "AC27574FF9122E582C1FD51513B0A0FE"
+  },
+  {
+   "type": "message-deleted",
+   "group": 1,
+   "at": "2026-12-27T11:41:50.000Z",
+   "time": "13:41:50",
+   "targetId": "ACFC195A18E63BE3CA265D25BF6A6D6D"
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-27T11:41:59.000Z",
+   "time": "13:41:59",
+   "targetId": "AC3A70171927FE514E401DB16DCC4047"
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-27T11:42:02.000Z",
+   "time": "13:42:02",
+   "targetId": "ACC958DCB8B0CB8E0957B1469519EA0B"
+  },
+  {
+   "type": "message-deleted",
+   "group": 4,
+   "at": "2026-12-27T11:42:12.000Z",
+   "time": "13:42:12",
+   "targetId": "AC8F3EDFB3E6BBC771F0AE621E43A8AA"
+  },
+  {
+   "type": "message-deleted",
+   "group": 4,
+   "at": "2026-12-27T11:42:13.000Z",
+   "time": "13:42:13",
+   "targetId": "ACE56EE91CB30676C394B2D3EB78AA37"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-27T11:42:34.000Z",
+   "time": "13:42:34",
+   "targetId": "ACFF4E594A0056DAC5A644EE9BCB3BD7"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-27T11:42:35.000Z",
+   "time": "13:42:35",
+   "targetId": "ACB529860251FF80967325ACEADBC45F"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-27T11:42:49.000Z",
+   "time": "13:42:49",
+   "targetId": "ACEAC1BBA11576A3D087C41F62051926"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-27T11:42:50.000Z",
+   "time": "13:42:50",
+   "targetId": "ACD026308B1A357390CF548928504E01"
   }
  ]
 }
