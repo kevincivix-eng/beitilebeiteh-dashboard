@@ -348,9 +348,5 @@ $('remove').onclick = () => {
 $('remove-no').onclick = () => { $('sure').hidden = true; $('remove').focus(); };
 $('remove-yes').onclick = () => change('DELETE', { id: editing.id }, t.removedDone(nameOf(editing)));
 
-// the site shares this browser's storage, so it can be told not to count whoever manages it
-$('mine').checked = store.get('dontCount') === '1';
-$('mine').onchange = (e) => store.set('dontCount', e.target.checked ? '1' : null);
-
 applyLanguage();
 load();

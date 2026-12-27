@@ -118,7 +118,6 @@ td small { display: block; white-space: pre-line; color: var(--muted); font-size
 td { vertical-align: top; }
 tbody th { vertical-align: top; overflow-wrap: anywhere; }
 .none { color: #a32020; }
-.mine { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 30px; }
 #report .note { margin-top: 10px; }
 @media (max-width: 480px) { #drivers th, #drivers td { padding-inline-end: 6px; } #drivers thead th { font-size: 13px; } #towns :is(th, td):nth-child(n + 3) { width: 56px; } }
 @media (max-width: 640px) { .tiles { grid-template-columns: 1fr 1fr; } }

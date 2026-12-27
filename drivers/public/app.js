@@ -332,7 +332,6 @@ let visitor = store.get('visitor');
 if (!visitor) { visitor = crypto.randomUUID(); store.set('visitor', visitor); }
 
 function track(type, target) {
-  if (store.get('dontCount')) return; // set on the management page, by whoever runs the site
   fetch('/api/event', { method: 'POST', body: JSON.stringify({ type, target, id: visitor }), keepalive: true }).catch(() => {});
 }
 
