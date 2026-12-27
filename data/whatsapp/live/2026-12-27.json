@@ -1798,6 +1798,69 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A5E563BE3EC35581AF5",
+   "group": 2,
+   "time": "16:11:02",
+   "sec": 58262,
+   "sender": "m:70cf9abd83",
+   "text": "صباح الخير \nكيف الحال\nدوقلك عندي وجوه فرشات تعات الصالون ومعاهن وجوده مخدات مربعات يمكن عشرين وجوه مخدات عاديات ١٢ وجوه كنب وستاير ومخدات مربعات صغار كلهن لون واحد ولو مزع مافيهن وكلهن جراراتهن جداد وبلمعن لمع \nإذا بتعرفي حدا بحاجتهن خذيهن الو حرام احرقهن ومشكوره🌹",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6F70A930B46E356D36",
+   "group": 2,
+   "time": "16:11:02",
+   "sec": 58262,
+   "sender": "m:70cf9abd83",
+   "text": "عندي حافات خروف جداد صوف غنم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A386D6C68421C637A0B",
+   "group": 2,
+   "time": "16:11:03",
+   "sec": 58263,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "aa6436f9661c19dafe2d0ee2680d5c489216b3caffecf1f0e07a2c10cd8c927b",
+     "md5": "a2f54fd94c1f0283b90234ebde6f4a36",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A92086F4E52D036E973",
+   "group": 2,
+   "time": "16:11:04",
+   "sec": 58264,
+   "sender": "m:70cf9abd83",
+   "text": "ابو قويدر",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFF0DC61A0E6A8E5738",
+   "group": 2,
+   "time": "16:11:04",
+   "sec": 58264,
+   "sender": "m:70cf9abd83",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "70bcaf53d846ef5a"
+   ]
   }
  ],
  "events": [
