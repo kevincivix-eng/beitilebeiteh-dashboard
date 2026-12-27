@@ -45,11 +45,15 @@
           <button type="button" value="7" data-t="days7"></button><button type="button" value="30" data-t="days30"></button><button type="button" value="0" data-t="daysAll"></button>
         </div>
       </div>
+      <section id="todo" hidden><h2 data-t="todoTitle"></h2><ul id="todo-list"></ul></section>
       <dl class="tiles" id="tiles"></dl>
+      <section><h2 data-t="funnelTitle"></h2><ol class="funnel" id="funnel"></ol></section>
       <section><h2 data-t="daily"></h2><div id="daily"></div></section>
-      <section><h2 data-t="townsTitle"></h2><div id="towns"></div></section>
-      <section><h2 data-t="driversTitle"></h2><div id="drivers"></div></section>
+      <section><h2 data-t="townsTitle"></h2><p class="hint" data-t="townsHint"></p><div id="towns"></div></section>
+      <section><h2 data-t="driversTitle"></h2><p class="hint" data-t="driversHint"></p><div id="drivers"></div></section>
+      <label class="mine"><input type="checkbox" id="mine"><span data-t="mine"></span></label>
       <p class="note" data-t="note"></p>
+      <p class="note" id="updated"></p>
     </div>
   </main>
   <dialog id="editor" aria-labelledby="editor-title">

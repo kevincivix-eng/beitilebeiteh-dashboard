@@ -23,24 +23,25 @@ section { margin-top: 38px; }
 .period [aria-pressed=true] { background: var(--green); color: #fff; }
 .period button:focus-visible { outline-offset: -4px; }
 #logout { text-decoration: underline; }
-.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px 16px; margin-top: 24px; }
-.tiles div { display: flex; flex-direction: column-reverse; justify-content: flex-end; border-inline-start: 3px solid var(--pink); padding-inline-start: 12px; }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px 16px; margin-top: 24px; }
+.tiles div { display: flex; flex-direction: column; border-inline-start: 3px solid var(--pink); padding-inline-start: 12px; }
 .tiles dt { color: var(--muted); font-size: 15px; line-height: 1.3; }
 .tiles dd { font-size: 32px; font-weight: 700; line-height: 1.15; }
 .readout { color: var(--muted); }
 .days { display: flex; align-items: flex-end; justify-content: center; gap: 2px; height: 130px; margin-top: 8px; border-bottom: 1.5px solid var(--muted); }
-.days button { flex: 1; max-width: 28px; min-width: 0; height: 100%; display: flex; align-items: flex-end; padding: 0; border: 0; background: none; }
+.days span { flex: 1; max-width: 28px; min-width: 0; height: 100%; display: flex; align-items: flex-end; padding: 0; border: 0; background: none; }
 .days i { width: 100%; border-radius: 4px 4px 0 0; background: var(--green); }
-.days button:hover i, .days button:focus i { background: var(--forest); }
+.days span:hover i, .days span:focus i { background: var(--forest); }
 .ends { display: flex; justify-content: space-between; color: var(--muted); font-size: 14px; }
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: 10px 0 10px 12px; border-bottom: 1px solid var(--line); text-align: start; font-variant-numeric: tabular-nums; }
 thead th { vertical-align: bottom; color: var(--muted); font-size: 14px; font-weight: 400; line-height: 1.25; }
 tbody th { font-weight: 500; }
 #drivers table { table-layout: fixed; }
-#drivers th:first-child { width: 36%; }
-#towns th:first-child { width: 36%; }
-#towns td:last-child, #towns th:last-child { width: 62px; }
+#drivers th:first-child { width: 28%; }
+#towns table { table-layout: fixed; }
+#towns th:first-child { width: 32%; }
+#towns :is(th, td):nth-child(n + 3) { width: 64px; }
 .meter { display: flex; align-items: center; gap: 8px; }
 .meter i { flex: none; height: 12px; min-width: 3px; border-radius: 4px 0 0 4px; background: var(--green); }
 .meter b { font-weight: 400; }
@@ -97,3 +98,29 @@ input[type=checkbox], input[type=radio] { flex: none; width: 20px; height: 20px;
 .bar { gap: 12px; }
 .bar .main { flex: none; }
 @media (max-width: 480px) { #tabs { column-gap: 16px; } }
+.tiles dd { order: -1; }
+.tiles .was { order: 1; color: var(--muted); font-size: 14px; font-weight: 400; line-height: 1.3; }
+#report section { margin-top: 34px; }
+#report section h2 { margin-bottom: 4px; }
+#report .hint { margin: 0 0 6px; }
+#todo { padding: 14px 16px 6px; border-radius: 14px; background: #fff; }
+#report #todo { margin-top: 20px; }
+#todo ul, .funnel { margin: 0; padding: 0; list-style: none; }
+#todo li { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 6px 0; }
+#todo li + li { border-top: 1px solid var(--line); }
+#todo button, .more { flex: none; min-height: 40px; padding: 0 14px; border: 1.5px solid var(--green); border-radius: 11px; background: #fff; white-space: nowrap; }
+.more { margin-top: 12px; }
+.funnel li { display: grid; grid-template-columns: 1fr auto auto; align-items: baseline; gap: 0 10px; margin-top: 12px; }
+.funnel b { font-size: 20px; }
+.funnel small { min-width: 96px; color: var(--muted); font-size: 14px; }
+.funnel i { grid-column: 1 / -1; height: 12px; margin-top: 4px; border-radius: 4px 0 0 4px; background: var(--green); }
+td small { display: block; white-space: pre-line; color: var(--muted); font-size: 13px; line-height: 1.3; }
+td { vertical-align: top; }
+tbody th { vertical-align: top; overflow-wrap: anywhere; }
+.none { color: #a32020; }
+.mine { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 30px; }
+#report .note { margin-top: 10px; }
+@media (max-width: 480px) { #drivers th, #drivers td { padding-inline-end: 6px; } #drivers thead th { font-size: 13px; } #towns :is(th, td):nth-child(n + 3) { width: 56px; } }
+@media (max-width: 640px) { .tiles { grid-template-columns: 1fr 1fr; } }
+.days { touch-action: pan-y; cursor: pointer; }
+.days span.on i { background: var(--forest, #2a3423); }

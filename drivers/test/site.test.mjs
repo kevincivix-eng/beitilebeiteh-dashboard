@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import vm from 'node:vm'
-import { summarize, report, eventKey } from '../netlify/lib/events.mts'
+import { report, reportFor, eventKey } from '../netlify/lib/events.mts'
 
 import { applyChange, checkDriver } from '../netlify/lib/drivers.mts'
 
@@ -44,7 +44,7 @@ test('only known events are recorded, by Israeli day', () => {
     { type: 'search', id: a, target: 'x/y' }, { type: 'toString', id: a }]) assert.equal(eventKey(late, x), null)
   for (const t of [...TOWNS.map((t) => t.he), 'south', 'all']) assert.ok(eventKey(late, { type: 'search', id: a, target: t }), t)
 })
-test('counts per town and per driver, and nothing private in the public totals', () => {
+test('counts per day, town and driver, and compares only full periods', () => {
   const keys = [`visit/2026-12-01/-/${a}/1`, `visit/2026-12-22/-/${a}/2`, `visit/2026-12-22/-/${b}/3`,
     ...[['רהט', a, 4], ['רהט', a, 5], ['חורה', b, 6]].map(([target, id, s]) => eventKey(new Date(Date.UTC(2026, 11, 22, 8, 0, s)), { type: 'search', target, id })),
     `reveal/2026-12-22/0a1b2c3d/${a}/7`, `reveal/2026-12-22/0a1b2c3d/${b}/8`, `call/2026-12-22/0a1b2c3d/${a}/9`, `whatsapp/2026-12-22/0a1b2c3d/${a}/10`]
@@ -54,9 +54,13 @@ test('counts per town and per driver, and nothing private in the public totals',
   assert.deepEqual(r.drivers, { '0a1b2c3d': { reveal: 2, call: 1, whatsapp: 1, people: 1 } })
   assert.deepEqual([r.visits, r.users, r.revealed, r.contacted], [3, 2, 2, 1])
   assert.equal(report(keys, '2026-12-22').visits, 2)
-  const s = summarize(keys)
-  assert.deepEqual(Object.keys(s), ['updated', 'visits', 'users', 'daily'])
-  assert.deepEqual(s.daily[1], { date: '2026-12-22', visits: 2, users: 2 })
+  assert.deepEqual(r.daily, [{ date: '2026-12-01', visits: 1, users: 1, contacts: 0 }, { date: '2026-12-22', visits: 2, users: 2, contacts: 2 }])
+  const at = (days) => reportFor(keys, days, new Date('2026-12-22T10:00:00Z'))
+  assert.deepEqual([at(7).since, at(7).visits, at(7).previous.visits], ['2026-12-16', 2, 0])
+  assert.equal(at(11).previous.visits, 1) // 1-11 December, all of it counted
+  assert.equal(at(12).previous, null) // would start before the counting did
+  assert.deepEqual([at(0).since, at(0).visits, at(0).previous], ['2026-12-01', 3, null])
+  assert.deepEqual([reportFor([], 7).visits, reportFor([], 7).previous], [0, null])
 })
 
 const noa = { name: ' נועה  כהן ', nameAr: '', phone: '+972 50-111-2222', home: 'רהט', areas: ['south', 'south'], vehicle: 'private' }

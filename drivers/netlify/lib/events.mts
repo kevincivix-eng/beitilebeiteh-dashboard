@@ -33,37 +33,27 @@ export function eventKey(now: Date, body: any): string | null {
   return `${type}/${israelDay(now)}/${type === "search" ? pack(target) : target}/${id}/${now.getTime()}`
 }
 
-/** Visits and users only: safe to show publicly. */
-export function summarize(keys: string[], now = new Date()) {
-  const users = new Set<string>()
-  const days = new Map<string, { visits: number; users: Set<string> }>()
-  let visits = 0
-  for (const key of keys) {
-    const [type, date, , id] = key.split("/")
-    if (type !== "visit") continue
-    visits++
-    users.add(id)
-    if (!days.has(date)) days.set(date, { visits: 0, users: new Set() })
-    const d = days.get(date)!
-    d.visits++
-    d.users.add(id)
-  }
-  return {
-    updated: now.toISOString(), visits, users: users.size,
-    daily: [...days].sort(([a], [b]) => (a < b ? -1 : 1)).map(([date, d]) => ({ date, visits: d.visits, users: d.users.size })),
-  }
-}
+const dayOf = (key: string) => key.split("/")[1]
 
-/** Everything, per town and per driver. since: first Israeli day to include, or "". */
-export function report(allKeys: string[], since = "", now = new Date()) {
-  const keys = allKeys.filter((k) => k.split("/")[1] >= since)
+/** Everything, per day, town and driver. Israeli days, since <= day < until; "" leaves an end open. */
+export function report(allKeys: string[], since = "", until = "") {
+  const keys = allKeys.filter((k) => dayOf(k) >= since && (!until || dayOf(k) < until))
+  const days = new Map<string, { visits: number; users: Set<string>; contacts: number }>()
   const towns = new Map<string, { count: number; people: Set<string> }>()
   const drivers = new Map<string, { reveal: number; call: number; whatsapp: number; people: Set<string> }>()
-  const revealed = new Set<string>(), contacted = new Set<string>()
+  const users = new Set<string>(), revealed = new Set<string>(), contacted = new Set<string>()
   const totals = { reveal: 0, call: 0, whatsapp: 0 }
+  let visits = 0
   for (const key of keys) {
-    const [type, , target, id] = key.split("/")
-    if (type === "search") {
+    const [type, date, target, id] = key.split("/")
+    if (!days.has(date)) days.set(date, { visits: 0, users: new Set(), contacts: 0 })
+    const today = days.get(date)!
+    if (type === "visit") {
+      visits++
+      today.visits++
+      users.add(id)
+      today.users.add(id)
+    } else if (type === "search") {
       if (!towns.has(target)) towns.set(target, { count: 0, people: new Set() })
       const t = towns.get(target)!
       t.count++
@@ -74,12 +64,26 @@ export function report(allKeys: string[], since = "", now = new Date()) {
       d[type]++
       totals[type]++
       if (type === "reveal") revealed.add(id)
-      else { d.people.add(id); contacted.add(id) }
+      else { d.people.add(id); contacted.add(id); today.contacts++ }
     }
   }
   return {
-    ...summarize(keys, now), totals, revealed: revealed.size, contacted: contacted.size,
+    visits, users: users.size, totals, revealed: revealed.size, contacted: contacted.size,
+    daily: [...days].sort(([a], [b]) => (a < b ? -1 : 1)).map(([date, d]) => ({ date, visits: d.visits, users: d.users.size, contacts: d.contacts })),
     towns: [...towns].map(([target, t]) => ({ target: unpack(target), count: t.count, people: t.people.size })).sort((a, b) => b.count - a.count),
     drivers: Object.fromEntries([...drivers].map(([id, d]) => [id, { ...d, people: d.people.size }])),
+  }
+}
+
+/** The last `days` days (0: from the start), next to the same number of days before them. */
+export function reportFor(keys: string[], days: number, now = new Date()) {
+  const back = (n: number) => israelDay(new Date(now.getTime() - n * 86400_000))
+  const since = days ? back(days - 1) : "", before = days ? back(2 * days - 1) : ""
+  const first = keys.reduce((min, k) => (!min || dayOf(k) < min ? dayOf(k) : min), "")
+  // compared only when the site was already counting through all of the earlier period
+  const earlier = days && first && first <= before ? report(keys, before, since) : null
+  return {
+    updated: now.toISOString(), since: since > first ? since : first, ...report(keys, since),
+    previous: earlier && { visits: earlier.visits, users: earlier.users, totals: earlier.totals },
   }
 }
