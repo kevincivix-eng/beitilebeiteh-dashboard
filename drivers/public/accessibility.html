@@ -7,16 +7,9 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#da91bf">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="fonts/rubik.css">
   <link rel="stylesheet" href="join.css">
-  <style>
-    h2 { margin: 26px 0 6px; font-size: 20px; line-height: 1.3; }
-    main ul { padding-inline-start: 22px; }
-    main li { margin-top: 6px; }
-    main a { color: inherit; font-weight: 500; }
-  </style>
+  <link rel="stylesheet" href="page.css">
 </head>
 <body>
   <header><div class="wrap">
@@ -69,23 +62,6 @@
       <a class="button" href="./">חזרה למאגר</a>
     </div>
   </main>
-  <script>
-    // the same language choice as the rest of the site
-    const NAMES = { ar: ['عربي', 'من بيتي لبيتك'], he: ['עברית', 'מביתי לביתך'] };
-    const button = document.getElementById('lang');
-    let lang = new URLSearchParams(location.search).get('lang');
-    try { lang = NAMES[lang] ? lang : localStorage.getItem('lang'); } catch { /* private mode */ }
-    function show(l) {
-      lang = NAMES[l] ? l : 'ar';
-      const other = lang === 'ar' ? 'he' : 'ar';
-      document.documentElement.lang = lang;
-      document.querySelectorAll('[data-lang]').forEach((n) => { n.hidden = n.dataset.lang !== lang; });
-      document.title = `${document.querySelector(`[data-lang=${lang}] h1`).textContent} · ${NAMES[lang][1]}`;
-      document.querySelector('header img').alt = NAMES[lang][1];
-      button.textContent = NAMES[other][0]; button.lang = other;
-      button.onclick = () => { try { localStorage.setItem('lang', other); } catch { /* not kept */ } show(other); };
-    }
-    show(lang);
-  </script>
+  <script src="page.js"></script>
 </body>
 </html>

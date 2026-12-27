@@ -1,0 +1,5 @@
+/* The text pages: accessibility and privacy, on top of join.css */
+h2 { margin: 26px 0 6px; font-size: 20px; line-height: 1.3; }
+main ul { padding-inline-start: 22px; }
+main li { margin-top: 6px; }
+main a { color: inherit; font-weight: 500; }

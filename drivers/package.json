@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "data": "node build-data.cjs",
-    "test": "node --test"
+    "test": "node --test",
+    "ready": "! grep -nE \"^const OWNER.*\\[\" public/strings.js && npm test"
   },
   "dependencies": {
     "@netlify/blobs": "^11.1.15",

@@ -132,7 +132,8 @@ footer { margin-top: 48px; padding-block: 28px 36px; border-top: 1.5px solid var
 .social a:hover { background: var(--green); }
 .social svg { width: 28px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
 .privacy { margin-top: 24px; color: var(--muted); font-size: 15px; }
-.access { display: inline-flex; align-items: center; min-height: 44px; color: inherit; font-size: 15px; text-underline-offset: 4px; }
+.legal { display: flex; flex-wrap: wrap; gap: 0 22px; }
+.legal a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; font-size: 15px; text-underline-offset: 4px; }
 #heading { outline: 0; }
 
 /* ---- Phone: three screens, chosen by body[data-screen] ---- */
