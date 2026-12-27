@@ -13,6 +13,7 @@ let t = TEXT[lang];
 const areaName = (id) => (REGIONS[id] || TOWNS.find((x) => x.he === id))?.[lang] || id;
 const townName = (id) => (REGIONS[id] ? t.region(areaName(id)) : areaName(id));
 const nameOf = (d) => (lang === 'ar' && d.nameAr) || d.name;
+const onSite = () => people.filter((d) => !d.hidden);
 const byName = (a, b) => nameOf(a).localeCompare(nameOf(b), lang);
 const dateOf = (at) => new Date(at).toLocaleDateString('he-IL', { timeZone: 'Asia/Jerusalem' });
 const known = (id) => REGIONS[id] || TOWNS.some((x) => x.he === id);
@@ -78,12 +79,11 @@ function daily(r) {
 function showTodo(noDriver) {
   const recent = new Date(Date.now() - 30 * DAY).toISOString();
   const low = feedback.filter((f) => f.stars <= 2 && f.at > recent).length;
-  const noSize = people.filter((d) => !d.sizes).length, noAr = people.filter((d) => !d.nameAr).length;
+  const noAr = onSite().filter((d) => !d.nameAr).length;
   const items = [
     requests.length && [t.todo.requests(requests.length), 'requests'],
     low && [t.todo.low(low), 'feedback'],
     noDriver.length && [t.todo.noDriver(listOf(noDriver.slice(0, 5).map((x) => townName(x.target))), Math.max(0, noDriver.length - 5))],
-    noSize && [t.todo.noSize(noSize), 'manage'],
     noAr && [t.todo.noAr(noAr), 'manage'],
   ].filter(Boolean);
   $('todo').hidden = !items.length;
@@ -117,13 +117,13 @@ function show(r) {
   $('daily').replaceChildren(daily(r));
 
   const towns = r.towns.filter((x) => x.target !== 'all' && known(x.target)).map((x) => ({ ...x,
-    reach: driversFor(people, REGIONS[x.target] ? { region: x.target } : TOWNS.find((y) => y.he === x.target)).length }));
+    reach: driversFor(onSite(), REGIONS[x.target] ? { region: x.target } : TOWNS.find((y) => y.he === x.target)).length }));
   showTowns(towns, r.towns.find((x) => x.target === 'all'));
   showTodo(towns.filter((x) => !x.reach));
 
   // drivers nobody opened are listed too: a zero is worth seeing
   const none = { reveal: 0, call: 0, whatsapp: 0, people: 0 };
-  const rows = people.map((d) => ({ name: nameOf(d), stars: feedback.filter((f) => f.driver === d.id).map((f) => f.stars), ...none, ...r.drivers[d.id] }));
+  const rows = people.map((d) => ({ name: d.hidden ? `${nameOf(d)} (${t.hidden})` : nameOf(d), stars: feedback.filter((f) => f.driver === d.id).map((f) => f.stars), ...none, ...r.drivers[d.id] }));
   rows.sort((a, b) => b.call + b.whatsapp - a.call - a.whatsapp || b.reveal - a.reveal);
   const gone = Object.entries(r.drivers).filter(([id]) => !people.some((d) => d.id === id));
   if (gone.length) rows.push(gone.reduce((sum, [, d]) => { for (const k in none) sum[k] += d[k]; return sum; }, { name: t.removed, stars: [], ...none }));
@@ -150,7 +150,7 @@ async function load() {
     if (!res.ok) throw new Error(res.status);
     const data = await res.json();
     const mine = { headers: { Authorization: `Bearer ${code}` } };
-    const [list, waiting, opinions] = await Promise.all([fetch('/api/drivers'), fetch('/api/requests', mine), fetch('/api/feedback-list', mine)]);
+    const [list, waiting, opinions] = await Promise.all([fetch('/api/manage', mine), fetch('/api/requests', mine), fetch('/api/feedback-list', mine)]);
     if (!list.ok || !waiting.ok || !opinions.ok) throw new Error('lists');
     people = await list.json();
     requests = await waiting.json();
@@ -192,17 +192,42 @@ document.querySelectorAll('#tabs button[value]').forEach((b) => { if (b.value) b
 
 const listOf = (words) => words.join(lang === 'ar' ? '، ' : ', ');
 const details = (d) => `${t[d.vehicle]} · ${listOf(d.areas.map(areaName))}${d.sizes ? ` · ${t.carries}: ${listOf(d.sizes.map((s) => t[s]))}` : ''}`;
+const emailLine = (d) => (d.email ? [el('p', {}, el('a', { href: `mailto:${encodeURIComponent(d.email)}`, dir: 'ltr', textContent: d.email }))] : []);
 function showList() {
-  $('total').textContent = t.total(people.length);
+  const away = people.length - onSite().length;
+  $('total').textContent = t.total(onSite().length) + (away ? ` · ${t.away(away)}` : '');
   $('list').replaceChildren(...[...people].sort(byName).map((d) => {
     const edit = el('button', { type: 'button', textContent: t.edit, onclick: () => openEditor(d) });
     edit.setAttribute('aria-label', t.editOf(nameOf(d)));
-    return el('li', {}, el('div', {},
+    const toggle = el('button', { type: 'button', textContent: d.hidden ? t.unhide : t.hide, onclick: () => setHidden(d, !d.hidden) });
+    toggle.setAttribute('aria-label', d.hidden ? t.unhideOf(nameOf(d)) : t.hideOf(nameOf(d)));
+    toggle.dataset.toggle = d.id;
+    return el('li', { className: d.hidden ? 'away' : '' }, el('div', {},
+      ...(d.hidden ? [el('p', { className: 'badge', textContent: t.hidden })] : []),
       el('h3', {}, nameOf(d), d.nameAr ? el('span', { lang: lang === 'ar' ? 'he' : 'ar', textContent: lang === 'ar' ? d.name : d.nameAr }) : el('em', { textContent: t.noArabic })),
       el('p', {}, el('bdi', { dir: 'ltr', textContent: d.phone.replace(/(\d{3})(\d{3})(\d{4})/, '$1-$2-$3') }), ` · ${areaName(d.home)}`),
-      el('p', { textContent: details(d) }),
-      ...(d.sizes ? [] : [el('p', { className: 'warn', textContent: t.noSize })])), edit);
+      ...emailLine(d),
+      el('p', { textContent: details(d) })), el('div', { className: 'buttons' }, edit, toggle));
   }));
+}
+
+// a break: off the site at once, everything about her is kept. Sends only this, so it never undoes someone else's edit
+async function setHidden(d, hidden) {
+  const buttons = $('list').querySelectorAll('button');
+  buttons.forEach((b) => { b.disabled = true; });
+  $('done').textContent = '';
+  try {
+    const res = await fetch('/api/manage', { method: 'PUT', headers: { Authorization: `Bearer ${code}` }, body: JSON.stringify({ id: d.id, hidden }) });
+    if (!res.ok) throw new Error(res.status);
+    people = await res.json();
+    showAll();
+    $('done').textContent = hidden ? t.hiddenDone(nameOf(d)) : t.unhiddenDone(nameOf(d));
+    $('list').querySelector(`[data-toggle="${d.id}"]`)?.focus({ preventScroll: true });
+  } catch (error) {
+    buttons.forEach((b) => { b.disabled = false; });
+    // not in the line above the list, which may be out of sight
+    alert({ 401: t.problems.code, 404: t.problems.gone }[error.message] || t.problems.failed);
+  }
 }
 
 /* ---- requests to join ---- */
@@ -217,6 +242,7 @@ function showRequests() {
     drop.setAttribute('aria-label', t.rejectOf(r.name));
     return el('li', {}, el('div', {}, el('h3', { textContent: r.name }),
       el('p', {}, el('a', { href: `tel:${r.phone}`, dir: 'ltr', textContent: r.phone.replace(/(\d{3})(\d{3})(\d{4})/, '$1-$2-$3') }), ` · ${areaName(r.home)}`),
+      ...emailLine(r),
       el('p', { textContent: details(r) }),
       el('p', { textContent: t.sent(dateOf(r.at)) }),
       ...(twin ? [el('p', { className: 'warn', textContent: t.twin(nameOf(twin)) })] : [])),
@@ -287,7 +313,7 @@ function openEditor(d, request = null) {
   if (request) d = { ...request, name: isArabic(request.name) ? '' : request.name, nameAr: isArabic(request.name) ? request.name : '' };
   areas = [...(d?.areas || [])];
   $('editor-title').textContent = request ? t.approveOf(request.name) : d ? t.editOf(nameOf(d)) : t.add;
-  $('f-name').value = d?.name || ''; $('f-nameAr').value = d?.nameAr || ''; $('f-phone').value = d?.phone || '';
+  $('f-name').value = d?.name || ''; $('f-nameAr').value = d?.nameAr || ''; $('f-phone').value = d?.phone || ''; $('f-email').value = d?.email || '';
   $('f-home').replaceChildren(...townOptions(t.pickTown)); $('f-home').value = d?.home || '';
   $('add-town').replaceChildren(...townOptions(t.pickTown));
   document.querySelectorAll('[name=vehicle]').forEach((r) => { r.checked = r.value === d?.vehicle; });
@@ -330,11 +356,11 @@ async function change(method, body, done) {
 $('form').onsubmit = (e) => {
   e.preventDefault();
   $('form-error').textContent = '';
-  const driver = { name: $('f-name').value, nameAr: $('f-nameAr').value, phone: $('f-phone').value, home: $('f-home').value, areas,
+  const driver = { name: $('f-name').value, nameAr: $('f-nameAr').value, phone: $('f-phone').value, email: $('f-email').value, home: $('f-home').value, areas,
     vehicle: document.querySelector('[name=vehicle]:checked')?.value,
     sizes: [...document.querySelectorAll('[name=sizes]:checked')].map((c) => c.value) };
   if (!editing && !$('consent').checked) return problem(t.problems.consent, 'consent');
-  if (editing) change('PUT', { id: editing.id, driver }, t.saved);
+  if (editing) change('PUT', { id: editing.id, driver }, editing.hidden ? t.savedHidden : t.saved);
   else change('POST', { driver, request: approving?.id }, t.added(nameOf({ name: driver.name.trim(), nameAr: driver.nameAr.trim() })));
 };
 $('add').onclick = () => openEditor(null);

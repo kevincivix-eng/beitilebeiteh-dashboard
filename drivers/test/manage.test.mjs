@@ -54,6 +54,22 @@ test('changes need the code, reach the site at once, and never overwrite each ot
   const [first] = await live()
   assert.equal((await send('PUT', { id: first.id, driver: driver(9) })).status, 200)
   assert.equal((await live())[0].name, 'בדיקה 9')
+
+  // on a break: off the public list, kept in full behind the code, and an edit does not bring her back
+  const all = async (code = 'right') => manage(new Request('http://x/api/manage', { headers: { authorization: `Bearer ${code}` } }), {})
+  const [shown] = await live()
+  assert.equal((await send('PUT', { id: first.id, hidden: true }, 'wrong')).status, 401)
+  assert.equal((await send('PUT', { id: 'nobody', hidden: true })).status, 404)
+  assert.equal((await send('PUT', { id: first.id, hidden: true })).status, 200)
+  assert.ok(!JSON.stringify(await live()).includes(first.id))
+  assert.equal((await all('wrong')).status, 401)
+  assert.deepEqual((await (await all()).json())[0], { ...shown, hidden: true })
+  assert.equal((await send('PUT', { id: first.id, driver: { ...driver(9), hidden: false } })).status, 200)
+  assert.equal((await live()).length, 2)
+  assert.equal((await send('POST', { driver: driver(9) })).status, 409) // her phone is still taken
+  assert.equal((await send('PUT', { id: first.id, hidden: false })).status, 200)
+  assert.deepEqual((await live())[0], shown)
+
   assert.equal((await send('DELETE', { id: first.id })).status, 200)
   assert.equal((await live()).length, 2)
 
@@ -73,8 +89,8 @@ test('changes need the code, reach the site at once, and never overwrite each ot
   const apply = (body) => join(new Request('http://x/api/join', { method: 'POST', body: JSON.stringify(body) }), {})
   const waiting = (method = 'GET', body, code = 'right') =>
     requests(new Request('http://x/api/requests', { method, body: body && JSON.stringify(body), headers: { authorization: `Bearer ${code}` } }), {})
-  const wish = { ...driver(5), sizes: ['large', 'small', 'huge'], consent: true }
-  for (const [field, value] of [['name', ''], ['phone', '12'], ['areas', []], ['sizes', ['huge']], ['sizes', undefined], ['consent', 'yes']]) {
+  const wish = { ...driver(5), sizes: ['large'], email: ' amal@example.com ', consent: true }
+  for (const [field, value] of [['name', ''], ['phone', '12'], ['phone', '050000006'], ['phone', '05000000066'], ['phone', '0501234567'], ['phone', '0522222222'], ['phone', '0850000006'], ['email', 'x@y'], ['email', 'a b@c.com'], ['areas', []], ['vehicle', undefined], ['home', ''], ['consent', 'yes']]) {
     const res = await apply({ ...wish, [field]: value })
     assert.equal(res.status, 400)
     assert.deepEqual(await res.json(), { error: field })
@@ -89,16 +105,19 @@ test('changes need the code, reach the site at once, and never overwrite each ot
   assert.equal((await waiting('DELETE', { id: '../list' })).status, 400)
   const [request, ...rest] = await (await waiting()).json()
   assert.equal(rest.length, 0)
-  assert.deepEqual(Object.keys(request).sort(), ['areas', 'at', 'home', 'id', 'name', 'phone', 'sizes', 'vehicle'])
+  assert.deepEqual(Object.keys(request).sort(), ['areas', 'at', 'email', 'home', 'id', 'name', 'phone', 'vehicle']) // sizes are not asked for, so not kept
   assert.equal(request.name, 'שם מתוקן')
   assert.equal((await live()).length, 2)
   assert.equal((await send('POST', { driver: { ...request, phone: 'bad' }, request: request.id })).status, 400)
   assert.equal((await (await waiting()).json()).length, 1) // a failed approval keeps it
-  assert.equal((await send('POST', { driver: request, request: request.id })).status, 200)
+  assert.equal((await send('POST', { driver: { ...request, sizes: ['large', 'small', 'huge'] }, request: request.id })).status, 200)
   assert.deepEqual((await live()).at(-1).sizes, ['small', 'large'])
+  assert.equal((await (await all()).json()).at(-1).email, 'amal@example.com')
+  assert.ok(!JSON.stringify(await live()).includes('example.com')) // never public
   assert.deepEqual(await (await waiting()).json(), [])
-  await apply({ ...wish, phone: '0500000006' })
+  await apply({ ...wish, email: '', phone: '٠٥٠-٠٠٠-٠٠٠٦' }) // no email is fine, and so are Arabic digits
   const [other] = await (await waiting()).json()
+  assert.deepEqual([other.phone, 'email' in other], ['0500000006', false])
 
   // feedback: anyone can send it, only the code reads it, and the public list never carries it
   const rate = (body) => feedback(new Request('http://x/api/feedback', { method: 'POST', body: JSON.stringify(body) }), {})

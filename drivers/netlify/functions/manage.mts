@@ -4,15 +4,17 @@ import { keep } from "../lib/backup.mts"
 import { applyChange, driverStore, type Driver } from "../lib/drivers.mts"
 import { REQUEST_ID, requestStore } from "../lib/requests.mts"
 
-// Adds (POST { driver }), edits (PUT { id, driver }) or removes (DELETE { id })
-// one driver, for whoever has the code. Answers with the new list. An add with
-// { request: id } approves that request, which then stops waiting.
+// The whole list, hidden drivers included (GET), for whoever has the code. Adds
+// (POST { driver }), edits (PUT { id, driver }), hides or shows (PUT { id, hidden })
+// or removes (DELETE { id }) one driver, and answers with the new list. An add
+// with { request: id } approves that request, which then stops waiting.
 export default async (req: Request, context: Context) => {
   const refused = refuse(req)
   if (refused) return refused
   const headers = { "Cache-Control": "private, no-store" }
-  const body = await req.json().catch(() => null)
   const store = driverStore(context)
+  if (req.method === "GET") return Response.json((await store.get("list", { type: "json" })) ?? [], { headers })
+  const body = await req.json().catch(() => null)
 
   // written only if nobody else changed the list in between; otherwise start over
   for (let i = 0; i < 4; i++) {
@@ -40,6 +42,6 @@ export default async (req: Request, context: Context) => {
 
 export const config: Config = {
   path: "/api/manage",
-  method: ["POST", "PUT", "DELETE"],
-  rateLimit: { action: "rate_limit", aggregateBy: "ip", windowSize: 60, windowLimit: 30 },
+  method: ["GET", "POST", "PUT", "DELETE"],
+  rateLimit: { action: "rate_limit", aggregateBy: "ip", windowSize: 60, windowLimit: 60 },
 }

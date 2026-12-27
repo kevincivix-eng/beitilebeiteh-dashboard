@@ -36,6 +36,29 @@ function showAreas() {
   }));
 }
 
+// the number as the server will read it: digits only, Arabic ones too, without +972
+function phoneDigits() {
+  const digits = $('f-phone').value.replace(/[٠-٩۰-۹]/g, (c) => c.charCodeAt(0) & 15).replace(/\D/g, '').replace(/^972/, '0');
+  return /^5\d{8}$/.test(digits) ? `0${digits}` : digits;
+}
+// counts while she types, in the line that is there anyway, so nothing on the page moves
+function showPhoneHint() {
+  const digits = phoneDigits();
+  $('phone-hint').textContent = !digits ? t.phoneHint : /^(0|05.*)$/.test(digits) ? t.phoneCount(digits.length) : t.errors.phoneStart;
+}
+$('f-phone').oninput = showPhoneHint;
+$('f-phone').onblur = () => { // in groups a wrong digit is easier to see
+  const digits = phoneDigits();
+  if (/^05\d{8}$/.test(digits)) $('f-phone').value = digits.replace(/(\d{3})(\d{3})(\d{4})/, '$1-$2-$3');
+};
+function errorText(field) {
+  const digits = phoneDigits();
+  if (field !== 'phone') return t.errors[field];
+  if (!digits) return t.errors.phoneEmpty;
+  if (!digits.startsWith('05')) return t.errors.phoneStart;
+  return digits.length === 10 ? t.errors.phoneMadeUp : t.errors.phoneLength(digits.length);
+}
+
 function applyLanguage() {
   t = STRINGS[lang].join;
   document.documentElement.lang = lang;
@@ -48,26 +71,28 @@ function applyLanguage() {
   $('lang').onclick = () => { lang = other; store.set('lang', lang); applyLanguage(); };
   fillTowns($('f-home')); fillTowns($('add-town'));
   showAreas();
-  $('error').textContent = wrong && t.errors[wrong];
+  showPhoneHint();
+  $('error').textContent = wrong && errorText(wrong);
 }
 
 // ties the message to the field it is about, and puts it right under it
 function mark(field) {
   document.querySelectorAll('[aria-invalid]').forEach((n) => {
     n.removeAttribute('aria-invalid');
-    if (n.id === 'f-phone') n.setAttribute('aria-describedby', 'phone-hint'); else n.removeAttribute('aria-describedby');
+    const hint = n.id.replace('f-', '') + '-hint';
+    if ($(hint)) n.setAttribute('aria-describedby', hint); else n.removeAttribute('aria-describedby');
   });
   const n = field && $(`f-${field}`);
   if (!n) return $('send').before($('error'));
   if (n.tagName === 'FIELDSET') n.append($('error')); else (n.closest('label') || n).after($('error'));
   n.setAttribute('aria-invalid', 'true');
-  n.setAttribute('aria-describedby', field === 'phone' ? 'error phone-hint' : 'error');
+  n.setAttribute('aria-describedby', $(`${field}-hint`) ? `error ${field}-hint` : 'error');
 }
 
 function problem(field) {
   wrong = field;
   mark(field);
-  $('error').textContent = t.errors[field];
+  $('error').textContent = errorText(field);
   $(`f-${field}`)?.focus();
   $(`f-${field}`)?.scrollIntoView({ block: 'center' });
 }
@@ -85,9 +110,8 @@ $('form').onsubmit = async (e) => {
   try {
     // the server checks the fields and names the first one that is wrong
     const res = await fetch('/api/join', { method: 'POST', body: JSON.stringify({
-      name: $('f-name').value, phone: $('f-phone').value, home: $('f-home').value, areas,
+      name: $('f-name').value, phone: $('f-phone').value, email: $('f-email').value, home: $('f-home').value, areas,
       vehicle: document.querySelector('[name=vehicle]:checked')?.value,
-      sizes: [...document.querySelectorAll('[name=sizes]:checked')].map((i) => i.value),
       consent: $('f-consent').checked, website: $('website').value }) });
     if (res.ok) {
       $('ask').hidden = true; $('thanks').hidden = false;

@@ -18,12 +18,12 @@ legend { float: inline-start; width: 100%; margin-top: 0; }
 legend + * { clear: both; }
 fieldset { min-width: 0; margin: 22px 0 0; padding: 0; border: 0; outline: 0; }
 input:not([type=checkbox], [type=radio]), select { width: 100%; height: 54px; padding: 0 14px; border: 1.5px solid var(--muted); border-radius: 13px; background-color: #fff; font-size: 18px; }
-#f-phone { text-align: right; }
+.must::after { content: " *"; color: #a32020; }
+#f-phone, #f-email { text-align: right; }
 .hint { margin-top: 5px; color: var(--muted); font-size: 15px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chips label, .chips button { display: flex; align-items: center; gap: 9px; min-height: 48px; padding: 4px 14px; border: 1.5px solid var(--muted); border-radius: 12px; background: #fff; }
 .chips label:has(:checked) { border-color: var(--green); background: #e6ebdd; font-weight: 500; }
-.rows { flex-direction: column; }
 #area-towns:not(:empty) { margin-top: 8px; }
 input[type=checkbox], input[type=radio] { flex: none; width: 21px; height: 21px; margin: 0; accent-color: var(--green); }
 .notice { margin-top: 26px; }

@@ -21,41 +21,37 @@
     <div id="ask">
       <h1 data-t="title"></h1>
       <p data-t="intro"></p>
+      <p class="hint" data-t="required"></p>
       <form id="form" novalidate>
-        <label for="f-name" data-t="name"></label>
-        <input id="f-name" maxlength="60" autocomplete="name">
-        <label for="f-phone" data-t="phone"></label>
-        <input id="f-phone" type="tel" inputmode="tel" dir="ltr" autocomplete="tel-national" aria-describedby="phone-hint">
-        <p class="hint" id="phone-hint" data-t="phoneHint"></p>
-        <label for="f-home" data-t="home"></label>
-        <select id="f-home"></select>
+        <label class="must" for="f-name" data-t="name"></label>
+        <input id="f-name" maxlength="60" autocomplete="name" required>
+        <label class="must" for="f-phone" data-t="phone"></label>
+        <input id="f-phone" type="tel" inputmode="tel" dir="ltr" autocomplete="tel-national" aria-describedby="phone-hint" required>
+        <p class="hint" id="phone-hint"></p>
+        <label for="f-email" data-t="email"></label>
+        <input id="f-email" type="email" maxlength="120" dir="ltr" autocomplete="email" aria-describedby="email-hint">
+        <p class="hint" id="email-hint" data-t="emailHint"></p>
+        <label class="must" for="f-home" data-t="home"></label>
+        <select id="f-home" required></select>
         <fieldset id="f-areas" tabindex="-1">
-          <legend data-t="areas"></legend>
+          <legend class="must" data-t="areas"></legend>
           <div class="chips" id="regions"></div>
           <label for="add-town" data-t="addTown"></label>
           <select id="add-town"></select>
           <div class="chips" id="area-towns"></div>
         </fieldset>
         <fieldset id="f-vehicle" tabindex="-1">
-          <legend data-t="vehicle"></legend>
+          <legend class="must" data-t="vehicle"></legend>
           <div class="chips">
-            <label><input type="radio" name="vehicle" value="private"><span data-t="private"></span></label>
-            <label><input type="radio" name="vehicle" value="commercial"><span data-t="commercial"></span></label>
-          </div>
-        </fieldset>
-        <fieldset id="f-sizes" tabindex="-1">
-          <legend data-t="sizes"></legend>
-          <div class="chips rows">
-            <label><input type="checkbox" name="sizes" value="small"><span data-t="small"></span></label>
-            <label><input type="checkbox" name="sizes" value="medium"><span data-t="medium"></span></label>
-            <label><input type="checkbox" name="sizes" value="large"><span data-t="large"></span></label>
+            <label><input type="radio" name="vehicle" value="private" required><span data-t="private"></span></label>
+            <label><input type="radio" name="vehicle" value="commercial" required><span data-t="commercial"></span></label>
           </div>
         </fieldset>
         <div class="trap" aria-hidden="true"><input id="website" tabindex="-1" autocomplete="off"></div>
         <p class="hint notice" data-t="notice"></p>
         <p class="hint" data-t="rights"></p>
         <a class="policy" href="privacy.html" target="_blank" data-t="policy"></a>
-        <label class="consent"><input type="checkbox" id="f-consent"><span data-t="consent"></span></label>
+        <label class="consent"><input type="checkbox" id="f-consent" required><span class="must" data-t="consent"></span></label>
         <p id="error" role="alert"></p>
         <button id="send" data-t="send"></button>
       </form>

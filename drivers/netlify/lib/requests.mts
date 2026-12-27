@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto"
 import { getStore } from "@netlify/blobs"
-import { checkDriver, type Driver } from "./drivers.mts"
+import { checkDriver, cleanPhone, type Driver } from "./drivers.mts"
 
 export type JoinRequest = Omit<Driver, "id"> & { id: string; at: string }
 
@@ -34,11 +34,14 @@ export async function announce(town: string, siteUrl: string) {
   }
 }
 
+// ten digits that nobody has: 7 times the same one, or counting up or down
+const MADE_UP = /(\d)\1{6}$|(0123456|1234567|2345678|3456789|9876543|8765432|7654321|6543210)$/
+
 /** A request to keep, or the name of the first field that is wrong. */
 export function checkRequest(input: any, now: Date): { ok: JoinRequest } | { bad: string } {
-  const checked = checkDriver({ ...input, nameAr: "" })
+  if (MADE_UP.test(cleanPhone(input?.phone))) return { bad: "phone" }
+  const checked = checkDriver({ ...input, nameAr: "", sizes: undefined }) // the form does not ask for sizes
   if ("bad" in checked) return checked
-  if (!checked.ok.sizes) return { bad: "sizes" }
   if (input.consent !== true) return { bad: "consent" }
   // from the phone: sending the form again replaces the earlier request
   const id = createHash("sha256").update(checked.ok.phone).digest("hex").slice(0, 16)
