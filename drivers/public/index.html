@@ -17,8 +17,8 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="join-bar" href="join.html"><span data-t="joinAsk"></span> <b data-t="joinLink"></b></a>
   <header class="hero">
+    <a class="join-bar" href="join.html"><span data-t="joinAsk"></span> <b data-t="joinLink"></b></a>
     <div class="wrap">
       <div class="top">
         <img class="logo" src="logo.svg" alt="من بيتي لبيتك" width="562" height="204">
@@ -46,7 +46,7 @@
   <main class="wrap">
     <div class="results-head">
       <button type="button" class="back phone" id="back"></button>
-      <h2 id="heading"></h2>
+      <h2 id="heading" tabindex="-1"></h2>
       <p id="count" role="status"></p>
       <div class="langs phone"></div>
     </div>
@@ -69,6 +69,7 @@
       </div>
     </section>
     <p class="privacy" data-t="privacy"></p>
+    <a class="access" href="accessibility.html" data-t="access"></a>
   </footer>
 
   <script src="strings.js"></script>

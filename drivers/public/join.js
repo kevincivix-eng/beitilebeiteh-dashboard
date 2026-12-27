@@ -51,8 +51,22 @@ function applyLanguage() {
   $('error').textContent = wrong && t.errors[wrong];
 }
 
+// ties the message to the field it is about, and puts it right under it
+function mark(field) {
+  document.querySelectorAll('[aria-invalid]').forEach((n) => {
+    n.removeAttribute('aria-invalid');
+    if (n.id === 'f-phone') n.setAttribute('aria-describedby', 'phone-hint'); else n.removeAttribute('aria-describedby');
+  });
+  const n = field && $(`f-${field}`);
+  if (!n) return $('send').before($('error'));
+  if (n.tagName === 'FIELDSET') n.append($('error')); else (n.closest('label') || n).after($('error'));
+  n.setAttribute('aria-invalid', 'true');
+  n.setAttribute('aria-describedby', field === 'phone' ? 'error phone-hint' : 'error');
+}
+
 function problem(field) {
   wrong = field;
+  mark(field);
   $('error').textContent = t.errors[field];
   $(`f-${field}`)?.focus();
   $(`f-${field}`)?.scrollIntoView({ block: 'center' });
@@ -66,7 +80,7 @@ $('add-town').onchange = (e) => {
 
 $('form').onsubmit = async (e) => {
   e.preventDefault();
-  wrong = ''; $('error').textContent = '';
+  wrong = ''; mark(''); $('error').textContent = '';
   $('send').disabled = true;
   try {
     // the server checks the fields and names the first one that is wrong

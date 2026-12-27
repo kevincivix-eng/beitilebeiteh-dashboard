@@ -47,10 +47,14 @@ function applyLanguage() {
   $('vehicles').setAttribute('aria-label', t.vehicle);
   document.querySelectorAll('.langs').forEach((box) => box.replaceChildren(...Object.keys(STRINGS).filter((l) => l !== lang).map((l) =>
     el('button', { type: 'button', className: 'lang', lang: l, textContent: STRINGS[l].langName,
-      onclick() { setLanguage(l); } }))));
+      onclick() {
+        const box = this.parentElement;
+        setLanguage(l);
+        box.querySelector('button').focus(); // the pressed button was replaced
+      } }))));
   $('popular').replaceChildren(...POPULAR.map(findTown).map((town) =>
     el('button', { type: 'button', textContent: town[lang], onclick: () => choose(town) })),
-    el('button', { type: 'button', className: 'phone other', textContent: t.otherTown, onclick: () => $('town').focus() }),
+    el('button', { type: 'button', className: 'phone other', textContent: t.otherTown, onclick: openSearch }),
     el('button', { type: 'button', className: 'phone every', textContent: t.allDrivers, onclick: () => choose('all') }));
   $('vehicles').replaceChildren(...['all', 'private', 'commercial'].map((v) =>
     el('button', { type: 'button', textContent: t[v], value: v, onclick() { vehicle = v; render(); if (phone.matches) scrollTo(0, 0); } })));
@@ -101,7 +105,7 @@ function card(d) {
 
   const item = el('li', {},
     el('div', { className: 'row', onclick: () => toggle(item, d) },
-      el('div', { className: 'who' }, el('h3', { textContent: name }), kind),
+      el('div', { className: 'who' }, el('h3', { textContent: name, ariaLevel: phone.matches ? 2 : 3 }), kind),
       el('dl', {},
         el('div', { className: 'home' }, el('dt', { textContent: t.livesIn }),
           el('dd', {}, el('span', { className: 'phone', textContent: t.from }), areaName(d.home))),
@@ -178,13 +182,14 @@ function render() {
 
   const found = place ? driversFor(drivers, place) : drivers;
   const list = found.filter((d) => vehicle === 'all' || d.vehicle === vehicle);
+  $('heading').ariaLevel = phone.matches ? 1 : 2; // on a phone the page's own title is hidden here
   $('heading').replaceChildren(...(place
     ? [el('span', { className: 'lead', textContent: `${t.resultsFor} ` }), placeName(place)] : [t.allDrivers]));
   $('count').textContent = list.length ? t.count(list.length) : t.none;
   $('vehicles').hidden = !found.length;
   $('message').replaceChildren();
   if (!list.length && found.length) {
-    $('message').append(el('button', { type: 'button', className: 'plain', textContent: t.showAllVehicles, onclick() { vehicle = 'all'; render(); } }));
+    $('message').append(el('button', { type: 'button', className: 'plain', textContent: t.showAllVehicles, onclick() { vehicle = 'all'; render(); $('heading').focus(); } }));
   }
   $('drivers').replaceChildren(...list.map(card));
   $('direct').hidden = !list.length;
@@ -214,6 +219,7 @@ function choose(next, { scroll = true } = {}) {
   $('town').blur(); // puts the phone keyboard away
   route();
   trackSearch();
+  if (next) $('heading').focus({ preventScroll: true }); // says what is shown, and Tab goes on from there
   if (phone.matches) scrollTo(0, 0);
   else if (scroll) document.querySelector('main').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 }
@@ -266,14 +272,20 @@ function move(step) {
   $(`opt${active}`).scrollIntoView({ block: 'nearest' });
 }
 
-$('town').addEventListener('focus', () => {
-  if (!phone.matches || searching()) return;
-  setScreen('search');
-  history.pushState({ inside: true }, '');
-  scrollTo(0, 0);
-  showOptions();
-});
+// on a phone the search takes the whole screen, but only when asked to:
+// passing through the box with Tab must not change the screen
+function openSearch() {
+  if (phone.matches && !searching()) {
+    setScreen('search');
+    history.pushState({ inside: true }, '');
+    scrollTo(0, 0);
+    showOptions();
+  }
+  $('town').focus();
+}
+$('town').addEventListener('click', openSearch);
 $('town').addEventListener('input', () => {
+  if (phone.matches && !searching()) return openSearch();
   $('clear').hidden = !$('town').value;
   if (!$('town').value.trim() && !searching()) choose(null, { scroll: false }), $('town').focus();
   else showOptions();
@@ -281,7 +293,8 @@ $('town').addEventListener('input', () => {
 // on the phone's search screen, scrolling the list drops the keyboard; the list has to stay
 $('town').addEventListener('blur', () => { if (!searching()) closeOptions(); });
 $('town').addEventListener('keydown', (e) => {
-  if (e.key === 'ArrowDown') { e.preventDefault(); move(1); }
+  if (/^Arrow(Up|Down)$/.test(e.key) && phone.matches && !searching()) { e.preventDefault(); openSearch(); }
+  else if (e.key === 'ArrowDown') { e.preventDefault(); move(1); }
   else if (e.key === 'ArrowUp') { e.preventDefault(); move(-1); }
   else if (e.key === 'Escape') { if (searching()) goBack(); else closeOptions(); }
 });

@@ -9,6 +9,8 @@ import list from '../netlify/functions/drivers.mts'
 import join from '../netlify/functions/join.mts'
 import feedback from '../netlify/functions/feedback.mts'
 import feedbackList from '../netlify/functions/feedback-list.mts'
+import backup from '../netlify/functions/backup.mts'
+import { backupStore, keep, prune } from '../netlify/lib/backup.mts'
 import requests from '../netlify/functions/requests.mts'
 
 // the real functions against Netlify's own local store
@@ -54,6 +56,18 @@ test('changes need the code, reach the site at once, and never overwrite each ot
   assert.equal((await live())[0].name, 'בדיקה 9')
   assert.equal((await send('DELETE', { id: first.id })).status, 200)
   assert.equal((await live()).length, 2)
+
+  // every change leaves the version before it; copies past 30 days go
+  const copies = async () => (await backupStore({}).list()).blobs.map((b) => b.key).sort()
+  const before = await backupStore({}).get((await copies()).at(-1), { type: 'json' })
+  assert.deepEqual([before.length, before[0].name], [3, 'בדיקה 9']) // the driver just removed is still there
+  const many = (await copies()).length
+  await backup(new Request('http://x'), {})
+  assert.equal((await copies()).length, many + 1)
+  assert.deepEqual(await backupStore({}).get((await copies()).at(-1), { type: 'json' }), await live())
+  await keep({}, [], new Date(Date.now() - 31 * 86400_000))
+  assert.equal(await prune({}), 1)
+  assert.equal((await copies()).length, many + 1)
 
   // joining: private until approved, then on the site and no longer waiting
   const apply = (body) => join(new Request('http://x/api/join', { method: 'POST', body: JSON.stringify(body) }), {})

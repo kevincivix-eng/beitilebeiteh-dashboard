@@ -1,5 +1,6 @@
 import type { Config, Context } from "@netlify/functions"
 import { refuse } from "../lib/auth.mts"
+import { keep } from "../lib/backup.mts"
 import { applyChange, driverStore, type Driver } from "../lib/drivers.mts"
 import { REQUEST_ID, requestStore } from "../lib/requests.mts"
 
@@ -27,6 +28,8 @@ export default async (req: Request, context: Context) => {
     if (!Array.isArray(next)) return Response.json({ error: next.error }, { status: next.status, headers })
     const { modified } = await store.setJSON("list", next, etag ? { onlyIfMatch: etag } : { onlyIfNew: true })
     if (modified) {
+      // the list as it was a moment ago, so that a mistake can be undone; never blocks the change
+      if (now) await keep(context, now.data).catch((error) => console.error("no copy kept:", error))
       // she is on the site either way; a request left behind can be dropped by hand
       if (req.method === "POST" && REQUEST_ID.test(body.request)) await requestStore(context).delete(body.request).catch(() => {})
       return Response.json(next, { headers })

@@ -30,8 +30,10 @@ form > .consent { display: flex; align-items: flex-start; gap: 11px; margin-top:
 .consent input { margin-top: 3px; }
 .trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 #error { color: var(--red); font-weight: 500; }
-#error:not(:empty) { margin-top: 16px; }
+#error:not(:empty) { margin-top: 8px; }
 #send, .button { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; margin: 18px 0 12px; border: 0; border-radius: 13px; background: var(--green); color: #fff; font-size: 18px; font-weight: 500; text-decoration: none; }
 #send:hover, .button:hover { background: #3e5d3d; }
 #send:disabled { opacity: .55; cursor: default; }
 #thanks { outline: 0; }
+[aria-invalid=true]:is(input, select) { border-color: var(--red); }
+[aria-invalid=true] > legend { color: var(--red); }
