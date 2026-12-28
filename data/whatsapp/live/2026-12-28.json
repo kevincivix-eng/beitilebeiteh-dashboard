@@ -1103,6 +1103,549 @@
    ],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "ACE42F0C08FE4CF2C8861EB320BDFC24",
+   "group": 5,
+   "time": "18:17:58",
+   "sec": 65878,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "ac69a0dbaa66a46d1fc766876df5d892f668c928e9333999b38d1a764c0f5739",
+     "md5": "b29b565b00964c12cc43f28287ba0a67",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC08FDBB545178786C8B782E17BAA96F",
+   "group": 5,
+   "time": "18:17:59",
+   "sec": 65879,
+   "sender": "m:458935bf01",
+   "text": "الي حابب يوخذ التخت في اقرب وقت\nالعنوان رهط\nالتواصل على رقم ‭[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a87bcd5b5e0944e9"
+   ]
+  },
+  {
+   "id": "ACE420E87759699D045DA0290D8157AD",
+   "group": 6,
+   "time": "18:18:06",
+   "sec": 65886,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "ac69a0dbaa66a46d1fc766876df5d892f668c928e9333999b38d1a764c0f5739",
+     "md5": "b29b565b00964c12cc43f28287ba0a67",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA779AE751549FFE96DE34D794F7D5F",
+   "group": 6,
+   "time": "18:18:07",
+   "sec": 65887,
+   "sender": "m:458935bf01",
+   "text": "الي حابب يوخذ التخت في اقرب وقت\nالعنوان رهط\nالتواصل على رقم ‭[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a87bcd5b5e0944e9"
+   ]
+  },
+  {
+   "id": "AC2FD2D3906608B11C25DDCBD5E653C4",
+   "group": 1,
+   "time": "18:18:19",
+   "sec": 65899,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "ac69a0dbaa66a46d1fc766876df5d892f668c928e9333999b38d1a764c0f5739",
+     "md5": "b29b565b00964c12cc43f28287ba0a67",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA020F1063740D3CEF6918702176A50",
+   "group": 1,
+   "time": "18:18:20",
+   "sec": 65900,
+   "sender": "m:458935bf01",
+   "text": "الي حابب يوخذ التخت في اقرب وقت\nالعنوان رهط\nالتواصل على رقم ‭[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a87bcd5b5e0944e9"
+   ]
+  },
+  {
+   "id": "ACAD1B7A52B77218E0208A5C428ABC03",
+   "group": 4,
+   "time": "18:18:25",
+   "sec": 65905,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "ac69a0dbaa66a46d1fc766876df5d892f668c928e9333999b38d1a764c0f5739",
+     "md5": "b29b565b00964c12cc43f28287ba0a67",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC435B38B54EBD926EED06C07B2E5F81",
+   "group": 4,
+   "time": "18:18:26",
+   "sec": 65906,
+   "sender": "m:458935bf01",
+   "text": "الي حابب يوخذ التخت في اقرب وقت\nالعنوان رهط\nالتواصل على رقم ‭[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a87bcd5b5e0944e9"
+   ]
+  },
+  {
+   "id": "3A0371D86504C889C951",
+   "group": 6,
+   "time": "18:31:37",
+   "sec": 66697,
+   "sender": "m:70cf9abd83",
+   "text": "ام الاستلام",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A136DC8B6ED84F4C921",
+   "group": 6,
+   "time": "18:31:45",
+   "sec": 66705,
+   "sender": "m:70cf9abd83",
+   "text": "تم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A426ED31ECD8377FB25",
+   "group": 4,
+   "time": "18:32:32",
+   "sec": 66752,
+   "sender": "m:70cf9abd83",
+   "text": "تم الاستلام",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA89BEE7023F3A73F4F",
+   "group": 5,
+   "time": "18:32:52",
+   "sec": 66772,
+   "sender": "m:70cf9abd83",
+   "text": "تم الاستلام",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6FED5022CB1292F0C3",
+   "group": 6,
+   "time": "18:43:31",
+   "sec": 67411,
+   "sender": "m:70cf9abd83",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A413F76E4692118A9FB",
+   "group": 4,
+   "time": "18:43:37",
+   "sec": 67417,
+   "sender": "m:70cf9abd83",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A944D34670049DF0ED3",
+   "group": 1,
+   "time": "18:43:45",
+   "sec": 67425,
+   "sender": "m:70cf9abd83",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A4A83437448DD9CB60E",
+   "group": 2,
+   "time": "18:43:59",
+   "sec": 67439,
+   "sender": "m:70cf9abd83",
+   "text": "تم الاستلام",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A91B82210EBB3C31437",
+   "group": 3,
+   "time": "18:44:20",
+   "sec": 67460,
+   "sender": "m:70cf9abd83",
+   "text": "تم الاستلام",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3CB95F6E6AB74DF83B71F9562676E2",
+   "group": 5,
+   "time": "18:46:10",
+   "sec": 67570,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFF59206F7B3D0542E3",
+   "group": 4,
+   "time": "18:55:24",
+   "sec": 68124,
+   "sender": "m:70cf9abd83",
+   "text": "السلام عليكم، لبس شتوي بنات نمر 3-6 وفي من 6-12 جديد الأغلب انلبس مره ومرتين ونظيف مع جرابين لصغار الي ودها اياه تجي تاخذه على الأكيد من عندي من الدار إذا مش على الأكيد تعطي لغيرها\nاللقيه \n[טלפון]6  \nاللقيه",
+   "media": [
+    {
+     "sha256": "ee311cce073309ea42eaf3a93adb6dad49b2c36749ea58078889e75bbbf76b0f",
+     "md5": "ea90adcb253611f39e81d603e3d597bd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2b16843cb42ab2a1"
+   ]
+  },
+  {
+   "id": "3ADEA9B557CEECF0026F",
+   "group": 1,
+   "time": "18:55:25",
+   "sec": 68125,
+   "sender": "m:70cf9abd83",
+   "text": "السلام عليكم، لبس شتوي بنات نمر 3-6 وفي من 6-12 جديد الأغلب انلبس مره ومرتين ونظيف مع جرابين لصغار الي ودها اياه تجي تاخذه على الأكيد من عندي من الدار إذا مش على الأكيد تعطي لغيرها\nاللقيه \n[טלפון]6  \nاللقيه",
+   "media": [
+    {
+     "sha256": "ee311cce073309ea42eaf3a93adb6dad49b2c36749ea58078889e75bbbf76b0f",
+     "md5": "ea90adcb253611f39e81d603e3d597bd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2b16843cb42ab2a1"
+   ]
+  },
+  {
+   "id": "3AFB2FD24D6B877C7B20",
+   "group": 2,
+   "time": "18:55:25",
+   "sec": 68125,
+   "sender": "m:70cf9abd83",
+   "text": "السلام عليكم، لبس شتوي بنات نمر 3-6 وفي من 6-12 جديد الأغلب انلبس مره ومرتين ونظيف مع جرابين لصغار الي ودها اياه تجي تاخذه على الأكيد من عندي من الدار إذا مش على الأكيد تعطي لغيرها\nاللقيه \n[טלפון]6  \nاللقيه",
+   "media": [
+    {
+     "sha256": "ee311cce073309ea42eaf3a93adb6dad49b2c36749ea58078889e75bbbf76b0f",
+     "md5": "ea90adcb253611f39e81d603e3d597bd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2b16843cb42ab2a1"
+   ]
+  },
+  {
+   "id": "3AE98154A7830B9169DB",
+   "group": 3,
+   "time": "18:55:25",
+   "sec": 68125,
+   "sender": "m:70cf9abd83",
+   "text": "السلام عليكم، لبس شتوي بنات نمر 3-6 وفي من 6-12 جديد الأغلب انلبس مره ومرتين ونظيف مع جرابين لصغار الي ودها اياه تجي تاخذه على الأكيد من عندي من الدار إذا مش على الأكيد تعطي لغيرها\nاللقيه \n[טלפון]6  \nاللقيه",
+   "media": [
+    {
+     "sha256": "ee311cce073309ea42eaf3a93adb6dad49b2c36749ea58078889e75bbbf76b0f",
+     "md5": "ea90adcb253611f39e81d603e3d597bd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2b16843cb42ab2a1"
+   ]
+  },
+  {
+   "id": "3A1C2D9DDFA3E84DB05F",
+   "group": 5,
+   "time": "18:55:26",
+   "sec": 68126,
+   "sender": "m:70cf9abd83",
+   "text": "السلام عليكم، لبس شتوي بنات نمر 3-6 وفي من 6-12 جديد الأغلب انلبس مره ومرتين ونظيف مع جرابين لصغار الي ودها اياه تجي تاخذه على الأكيد من عندي من الدار إذا مش على الأكيد تعطي لغيرها\nاللقيه \n[טלפון]6  \nاللقيه",
+   "media": [
+    {
+     "sha256": "ee311cce073309ea42eaf3a93adb6dad49b2c36749ea58078889e75bbbf76b0f",
+     "md5": "ea90adcb253611f39e81d603e3d597bd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "2b16843cb42ab2a1"
+   ]
+  },
+  {
+   "id": "3A8A1B583D39275BEE86",
+   "group": 5,
+   "time": "18:59:13",
+   "sec": 68353,
+   "sender": "m:70cf9abd83",
+   "text": "وفي هاذ الغسالة مشكلتها بس بتعصر غسلتين وغسلة لا ودها حد يشوفها من ورا",
+   "media": [
+    {
+     "sha256": "406b681c2cb1431726b7e9a65dd1093b31dad7491e5d14fde5e0a25c07b63a80",
+     "md5": "3684229ed312c2cca0f1b1baf6493223",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA1EDA1F774CEFB3995",
+   "group": 2,
+   "time": "18:59:14",
+   "sec": 68354,
+   "sender": "m:70cf9abd83",
+   "text": "وفي هاذ الغسالة مشكلتها بس بتعصر غسلتين وغسلة لا ودها حد يشوفها من ورا",
+   "media": [
+    {
+     "sha256": "406b681c2cb1431726b7e9a65dd1093b31dad7491e5d14fde5e0a25c07b63a80",
+     "md5": "3684229ed312c2cca0f1b1baf6493223",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3809C39FEEE43E9DA4",
+   "group": 1,
+   "time": "18:59:15",
+   "sec": 68355,
+   "sender": "m:70cf9abd83",
+   "text": "وفي هاذ الغسالة مشكلتها بس بتعصر غسلتين وغسلة لا ودها حد يشوفها من ورا",
+   "media": [
+    {
+     "sha256": "406b681c2cb1431726b7e9a65dd1093b31dad7491e5d14fde5e0a25c07b63a80",
+     "md5": "3684229ed312c2cca0f1b1baf6493223",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A9E43CE46609CEADE2B",
+   "group": 1,
+   "time": "18:59:16",
+   "sec": 68356,
+   "sender": "m:70cf9abd83",
+   "text": "الي تاخذهم ضروري بكرا الستلام من تل السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A05167ED0288166F959",
+   "group": 2,
+   "time": "18:59:16",
+   "sec": 68356,
+   "sender": "m:70cf9abd83",
+   "text": "الي تاخذهم ضروري بكرا الستلام من تل السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC1E2F6EDABB010E82F",
+   "group": 5,
+   "time": "18:59:16",
+   "sec": 68356,
+   "sender": "m:70cf9abd83",
+   "text": "الي تاخذهم ضروري بكرا الستلام من تل السبع",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A06C0AFF55838720907",
+   "group": 2,
+   "time": "18:59:24",
+   "sec": 68364,
+   "sender": "m:70cf9abd83",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d2f85959fe319c3b"
+   ]
+  },
+  {
+   "id": "3A4DEC12A9B7E61F8991",
+   "group": 5,
+   "time": "18:59:30",
+   "sec": 68370,
+   "sender": "m:70cf9abd83",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d2f85959fe319c3b"
+   ]
+  },
+  {
+   "id": "3A31BF646E1038F9F1BE",
+   "group": 1,
+   "time": "18:59:46",
+   "sec": 68386,
+   "sender": "m:70cf9abd83",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "d2f85959fe319c3b"
+   ]
+  },
+  {
+   "id": "3A7C1CE3DF811D79660F",
+   "group": 4,
+   "time": "19:02:56",
+   "sec": 68576,
+   "sender": "m:70cf9abd83",
+   "text": "السلام عليكم، لبس شتوي بنات نمر 3-6 وفي من 6-12 جديد الأغلب انلبس مره ومرتين ونظيف مع جرابين لصغار الي ودها اياه تجي تاخذه على الأكيد من عندي من الدار إذا مش على الأكيد تعطي لغيرها\nاللقيه \n \n[טלפון]",
+   "media": [
+    {
+     "sha256": "89a3c1cea5e45c84e88fefebf73319e60dc5ecaa7dc713945739070fa5a5012e",
+     "md5": "f361755d459594b8d4a3dab1b4e6cdfd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a9ffc2a1c78ba09a"
+   ]
+  },
+  {
+   "id": "3AF384C7E7E1E23B470C",
+   "group": 2,
+   "time": "19:02:57",
+   "sec": 68577,
+   "sender": "m:70cf9abd83",
+   "text": "السلام عليكم، لبس شتوي بنات نمر 3-6 وفي من 6-12 جديد الأغلب انلبس مره ومرتين ونظيف مع جرابين لصغار الي ودها اياه تجي تاخذه على الأكيد من عندي من الدار إذا مش على الأكيد تعطي لغيرها\nاللقيه \n \n[טלפון]",
+   "media": [
+    {
+     "sha256": "89a3c1cea5e45c84e88fefebf73319e60dc5ecaa7dc713945739070fa5a5012e",
+     "md5": "f361755d459594b8d4a3dab1b4e6cdfd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a9ffc2a1c78ba09a"
+   ]
+  },
+  {
+   "id": "3A43DC1D3FC3210F0AD9",
+   "group": 3,
+   "time": "19:02:57",
+   "sec": 68577,
+   "sender": "m:70cf9abd83",
+   "text": "السلام عليكم، لبس شتوي بنات نمر 3-6 وفي من 6-12 جديد الأغلب انلبس مره ومرتين ونظيف مع جرابين لصغار الي ودها اياه تجي تاخذه على الأكيد من عندي من الدار إذا مش على الأكيد تعطي لغيرها\nاللقيه \n \n[טלפון]",
+   "media": [
+    {
+     "sha256": "89a3c1cea5e45c84e88fefebf73319e60dc5ecaa7dc713945739070fa5a5012e",
+     "md5": "f361755d459594b8d4a3dab1b4e6cdfd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a9ffc2a1c78ba09a"
+   ]
+  },
+  {
+   "id": "3A742BB20E069255C0E4",
+   "group": 1,
+   "time": "19:02:58",
+   "sec": 68578,
+   "sender": "m:70cf9abd83",
+   "text": "السلام عليكم، لبس شتوي بنات نمر 3-6 وفي من 6-12 جديد الأغلب انلبس مره ومرتين ونظيف مع جرابين لصغار الي ودها اياه تجي تاخذه على الأكيد من عندي من الدار إذا مش على الأكيد تعطي لغيرها\nاللقيه \n \n[טלפון]",
+   "media": [
+    {
+     "sha256": "89a3c1cea5e45c84e88fefebf73319e60dc5ecaa7dc713945739070fa5a5012e",
+     "md5": "f361755d459594b8d4a3dab1b4e6cdfd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a9ffc2a1c78ba09a"
+   ]
+  },
+  {
+   "id": "3A8F1A877EBCEF1386C3",
+   "group": 5,
+   "time": "19:02:58",
+   "sec": 68578,
+   "sender": "m:70cf9abd83",
+   "text": "السلام عليكم، لبس شتوي بنات نمر 3-6 وفي من 6-12 جديد الأغلب انلبس مره ومرتين ونظيف مع جرابين لصغار الي ودها اياه تجي تاخذه على الأكيد من عندي من الدار إذا مش على الأكيد تعطي لغيرها\nاللقيه \n \n[טלפון]",
+   "media": [
+    {
+     "sha256": "89a3c1cea5e45c84e88fefebf73319e60dc5ecaa7dc713945739070fa5a5012e",
+     "md5": "f361755d459594b8d4a3dab1b4e6cdfd",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "a9ffc2a1c78ba09a"
+   ]
   }
  ],
  "events": [
@@ -1194,6 +1737,36 @@
    "count": 1,
    "whoHashes": [
     "975063d1e5c74240"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-28T16:34:16.675Z",
+   "time": "18:34:16",
+   "count": 1,
+   "whoHashes": [
+    "ef6e1b1b3b20859a"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-28T16:58:11.154Z",
+   "time": "18:58:11",
+   "count": 1,
+   "whoHashes": [
+    "1aa8946b9d7f877f"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-28T17:10:20.554Z",
+   "time": "19:10:20",
+   "count": 1,
+   "whoHashes": [
+    "2df87b86c3881a7e"
    ]
   }
  ]
