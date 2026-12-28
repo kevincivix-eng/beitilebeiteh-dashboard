@@ -289,6 +289,289 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "AC00EA6E2B0256D383FCF1A106A9C980",
+   "group": 2,
+   "time": "12:14:32",
+   "sec": 44072,
+   "sender": "m:458935bf01",
+   "text": "ادوات مطبخ .\nتل السبع",
+   "media": [
+    {
+     "sha256": "689411066baf6520153fa07b343b1561c41a88cbbb58c5775cea5b33f785f2fa",
+     "md5": "bc81f0e895db7fd584a37009c0203551",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC19E6BAA20DE56ACF291EF15B357C03",
+   "group": 6,
+   "time": "12:14:32",
+   "sec": 44072,
+   "sender": "m:458935bf01",
+   "text": "ادوات مطبخ .\nتل السبع",
+   "media": [
+    {
+     "sha256": "689411066baf6520153fa07b343b1561c41a88cbbb58c5775cea5b33f785f2fa",
+     "md5": "bc81f0e895db7fd584a37009c0203551",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC74D1BA9513D1C877184B3BA4BEEDA",
+   "group": 1,
+   "time": "12:14:33",
+   "sec": 44073,
+   "sender": "m:458935bf01",
+   "text": "ادوات مطبخ .\nتل السبع",
+   "media": [
+    {
+     "sha256": "689411066baf6520153fa07b343b1561c41a88cbbb58c5775cea5b33f785f2fa",
+     "md5": "bc81f0e895db7fd584a37009c0203551",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC564EAF323969EA48F5A49CAA490188",
+   "group": 3,
+   "time": "12:14:33",
+   "sec": 44073,
+   "sender": "m:458935bf01",
+   "text": "ادوات مطبخ .\nتل السبع",
+   "media": [
+    {
+     "sha256": "689411066baf6520153fa07b343b1561c41a88cbbb58c5775cea5b33f785f2fa",
+     "md5": "bc81f0e895db7fd584a37009c0203551",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC484D9865C95B2EFE51F1EB11E7B7A6",
+   "group": 4,
+   "time": "12:14:35",
+   "sec": 44075,
+   "sender": "m:458935bf01",
+   "text": "ادوات مطبخ .\nتل السبع",
+   "media": [
+    {
+     "sha256": "689411066baf6520153fa07b343b1561c41a88cbbb58c5775cea5b33f785f2fa",
+     "md5": "bc81f0e895db7fd584a37009c0203551",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC35FB4B1EBD6F2B92EA192612AD48E",
+   "group": 1,
+   "time": "12:14:36",
+   "sec": 44076,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "435c72117225cae4"
+   ]
+  },
+  {
+   "id": "ACE3B82E994EB9DBD673BB5BF6C0C69F",
+   "group": 2,
+   "time": "12:14:36",
+   "sec": 44076,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "435c72117225cae4"
+   ]
+  },
+  {
+   "id": "AC776D38FE1F6D2975238FA8E044D25D",
+   "group": 6,
+   "time": "12:14:36",
+   "sec": 44076,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "435c72117225cae4"
+   ]
+  },
+  {
+   "id": "ACEC1A5A92818CB0A92C63BD87552E8C",
+   "group": 3,
+   "time": "12:14:37",
+   "sec": 44077,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "435c72117225cae4"
+   ]
+  },
+  {
+   "id": "AC04C9B379A89852520482DFC6666137",
+   "group": 4,
+   "time": "12:14:37",
+   "sec": 44077,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "435c72117225cae4"
+   ]
+  },
+  {
+   "id": "AC79287FD88095572D39375A4CB205F4",
+   "group": 5,
+   "time": "12:15:07",
+   "sec": 44107,
+   "sender": "m:458935bf01",
+   "text": "ادوات مطبخ .\nتل السبع",
+   "media": [
+    {
+     "sha256": "689411066baf6520153fa07b343b1561c41a88cbbb58c5775cea5b33f785f2fa",
+     "md5": "bc81f0e895db7fd584a37009c0203551",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC109FA783A5E946E137982EB9B73531",
+   "group": 5,
+   "time": "12:15:08",
+   "sec": 44108,
+   "sender": "m:458935bf01",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "435c72117225cae4"
+   ]
+  },
+  {
+   "id": "3A80823F8C9794178ADB",
+   "group": 6,
+   "time": "12:41:13",
+   "sec": 45673,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0e5f5727a6737938"
+   ]
+  },
+  {
+   "id": "3A644F76DF2BFD71CB9F",
+   "group": 4,
+   "time": "12:41:38",
+   "sec": 45698,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0e5f5727a6737938"
+   ]
+  },
+  {
+   "id": "3AED9C6B3BE1725E54BD",
+   "group": 2,
+   "time": "12:41:48",
+   "sec": 45708,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0e5f5727a6737938"
+   ]
+  },
+  {
+   "id": "3A74979D68DD0BE16A65",
+   "group": 4,
+   "time": "12:41:49",
+   "sec": 45709,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "297a528f84088e91e853722dcf78dc4d8c0f695fa241c179037555d91ade7e5d",
+     "md5": "f08b791763aed99f0e9cf234cf6edf12",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A80823F8C9794178ADB",
+   "group": 6,
+   "time": "12:41:49",
+   "sec": 45709,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0e5f5727a6737938"
+   ]
+  },
+  {
+   "id": "3AA13E7BD3E13E17422F",
+   "group": 2,
+   "time": "12:41:51",
+   "sec": 45711,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "297a528f84088e91e853722dcf78dc4d8c0f695fa241c179037555d91ade7e5d",
+     "md5": "f08b791763aed99f0e9cf234cf6edf12",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A162B6122E48857DEA5",
+   "group": 6,
+   "time": "12:41:53",
+   "sec": 45713,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "297a528f84088e91e853722dcf78dc4d8c0f695fa241c179037555d91ade7e5d",
+     "md5": "f08b791763aed99f0e9cf234cf6edf12",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -320,6 +603,16 @@
    "count": 1,
    "whoHashes": [
     "62f7d1f623b4e8f5"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-28T10:14:14.770Z",
+   "time": "12:14:14",
+   "count": 1,
+   "whoHashes": [
+    "973569739e2c2058"
    ]
   }
  ]
