@@ -2,7 +2,295 @@
  "date": "2026-12-28",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "AC4689CF133473F93D2D501D67AC99A4",
+   "group": 3,
+   "time": "11:15:02",
+   "sec": 40502,
+   "sender": "m:458935bf01",
+   "text": "العافيه\nفي عندي ملابس لبنات بلبس سنتين وثلاث سنين شتوي وصيفي جديدمش ملبوس كثير\nوعندي سدنيم لتخت لتخوت بنات شتويات \nوهدوم نمره 10\nونمره ميديوم  كله مستعمل خفيف الي حابه",
+   "media": [
+    {
+     "sha256": "27ebed48bb87d96bfceaec8d8ee4988f00c06040327cb1c5f03194c1e2007325",
+     "md5": "736697120c5437f9f81331c2c5d1472d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACAADCBB5279672B2CFD09F17F9F48FC",
+   "group": 4,
+   "time": "11:15:04",
+   "sec": 40504,
+   "sender": "m:458935bf01",
+   "text": "العافيه\nفي عندي ملابس لبنات بلبس سنتين وثلاث سنين شتوي وصيفي جديدمش ملبوس كثير\nوعندي سدنيم لتخت لتخوت بنات شتويات \nوهدوم نمره 10\nونمره ميديوم  كله مستعمل خفيف الي حابه",
+   "media": [
+    {
+     "sha256": "27ebed48bb87d96bfceaec8d8ee4988f00c06040327cb1c5f03194c1e2007325",
+     "md5": "736697120c5437f9f81331c2c5d1472d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2A0A44FE1C0EB93B04E1D3E1B6602C",
+   "group": 2,
+   "time": "11:15:07",
+   "sec": 40507,
+   "sender": "m:458935bf01",
+   "text": "العافيه\nفي عندي ملابس لبنات بلبس سنتين وثلاث سنين شتوي وصيفي جديدمش ملبوس كثير\nوعندي سدنيم لتخت لتخوت بنات شتويات \nوهدوم نمره 10\nونمره ميديوم  كله مستعمل خفيف الي حابه",
+   "media": [
+    {
+     "sha256": "27ebed48bb87d96bfceaec8d8ee4988f00c06040327cb1c5f03194c1e2007325",
+     "md5": "736697120c5437f9f81331c2c5d1472d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB225949AF410E2286239246296FB9B",
+   "group": 6,
+   "time": "11:15:09",
+   "sec": 40509,
+   "sender": "m:458935bf01",
+   "text": "العافيه\nفي عندي ملابس لبنات بلبس سنتين وثلاث سنين شتوي وصيفي جديدمش ملبوس كثير\nوعندي سدنيم لتخت لتخوت بنات شتويات \nوهدوم نمره 10\nونمره ميديوم  كله مستعمل خفيف الي حابه",
+   "media": [
+    {
+     "sha256": "27ebed48bb87d96bfceaec8d8ee4988f00c06040327cb1c5f03194c1e2007325",
+     "md5": "736697120c5437f9f81331c2c5d1472d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA0C55334CC31FBC1CD1159E6EE1E21",
+   "group": 1,
+   "time": "11:15:13",
+   "sec": 40513,
+   "sender": "m:458935bf01",
+   "text": "العافيه\nفي عندي ملابس لبنات بلبس سنتين وثلاث سنين شتوي وصيفي جديدمش ملبوس كثير\nوعندي سدنيم لتخت لتخوت بنات شتويات \nوهدوم نمره 10\nونمره ميديوم  كله مستعمل خفيف الي حابه",
+   "media": [
+    {
+     "sha256": "27ebed48bb87d96bfceaec8d8ee4988f00c06040327cb1c5f03194c1e2007325",
+     "md5": "736697120c5437f9f81331c2c5d1472d",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC98EDEF421B2D326393108D3CA214C6",
+   "group": 3,
+   "time": "11:15:13",
+   "sec": 40513,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nالاستلام من رهط ومفضل يكون اليوم او بكره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b852f20473948b5a"
+   ]
+  },
+  {
+   "id": "AC05A00688B0E45552D4DFC96821FC3F",
+   "group": 4,
+   "time": "11:15:13",
+   "sec": 40513,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nالاستلام من رهط ومفضل يكون اليوم او بكره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b852f20473948b5a"
+   ]
+  },
+  {
+   "id": "AC25173CBBAB8E1AC1B687679E056C62",
+   "group": 1,
+   "time": "11:15:14",
+   "sec": 40514,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nالاستلام من رهط ومفضل يكون اليوم او بكره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b852f20473948b5a"
+   ]
+  },
+  {
+   "id": "AC8570D7183DF53006EEE44DF882C5B9",
+   "group": 2,
+   "time": "11:15:14",
+   "sec": 40514,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nالاستلام من رهط ومفضل يكون اليوم او بكره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b852f20473948b5a"
+   ]
+  },
+  {
+   "id": "AC3AC8C5AB52EB9D598C5E183E72EA2D",
+   "group": 6,
+   "time": "11:15:14",
+   "sec": 40514,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nالاستلام من رهط ومفضل يكون اليوم او بكره",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b852f20473948b5a"
+   ]
+  },
+  {
+   "id": "3A48337843CEB77DCCDA",
+   "group": 4,
+   "time": "11:39:28",
+   "sec": 41968,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "32a3ba598f4ca912d04b99d3787a3a189d0b4dbaf35d3105bd87f9604c5bda77",
+     "md5": "bb685d229a58057b60db646bb902c08c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A18BF2D61B0BC484613",
+   "group": 4,
+   "time": "11:39:29",
+   "sec": 41969,
+   "sender": "m:89ecf743f6",
+   "text": "ممكن تبعتيه علمجموعه التخت انا من رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A597C51190C6E31957D",
+   "group": 4,
+   "time": "11:39:30",
+   "sec": 41970,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0e5f5727a6737938"
+   ]
+  },
+  {
+   "id": "3AD45E363752C22A4EB0",
+   "group": 6,
+   "time": "11:40:03",
+   "sec": 42003,
+   "sender": "m:89ecf743f6",
+   "text": "",
+   "media": [
+    {
+     "sha256": "32a3ba598f4ca912d04b99d3787a3a189d0b4dbaf35d3105bd87f9604c5bda77",
+     "md5": "bb685d229a58057b60db646bb902c08c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A82D01C6B763647CFA9",
+   "group": 6,
+   "time": "11:40:04",
+   "sec": 42004,
+   "sender": "m:89ecf743f6",
+   "text": "ممكن تبعتيه علمجموعه التخت انا من رهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0A66C4660AA1C1A1FE",
+   "group": 6,
+   "time": "11:40:05",
+   "sec": 42005,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "0e5f5727a6737938"
+   ]
+  },
+  {
+   "id": "ACC457C1B4831DEA200785316797D46E",
+   "group": 3,
+   "time": "12:02:53",
+   "sec": 43373,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC448A8A788A75A37BE154913A9DA018",
+   "group": 6,
+   "time": "12:03:03",
+   "sec": 43383,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC9666CB2DBF76ED671D936FB7C48DAF",
+   "group": 4,
+   "time": "12:03:10",
+   "sec": 43390,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD3EE6C6746A7C659B424379B2BE954",
+   "group": 1,
+   "time": "12:03:21",
+   "sec": 43401,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC23874E8F1E886DBAD5CADFAE0E7414",
+   "group": 2,
+   "time": "12:03:26",
+   "sec": 43406,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  }
+ ],
  "events": [
   {
    "type": "left",
@@ -22,6 +310,16 @@
    "count": 1,
    "whoHashes": [
     "c49b7b7817d693d4"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-28T09:17:55.647Z",
+   "time": "11:17:55",
+   "count": 1,
+   "whoHashes": [
+    "62f7d1f623b4e8f5"
    ]
   }
  ]
