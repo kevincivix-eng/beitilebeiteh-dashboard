@@ -572,6 +572,452 @@
    ],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "AC47A27F71F51D255932745A2EBA53BE",
+   "group": 6,
+   "time": "13:24:48",
+   "sec": 48288,
+   "sender": "m:458935bf01",
+   "text": "مرحبا\nعندي خزانة ممر او للحمام بتنفع مع مرقبه فكيتها وطلعتها للي معنيه فيها تجي تاخذها انا من رهط\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "c288c6f761e980aa"
+   ]
+  },
+  {
+   "id": "AC47CF79945B9CC2317B83DDBA384F09",
+   "group": 6,
+   "time": "13:24:48",
+   "sec": 48288,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "d51d72e052ca1f08ef54d4cfc9ca6694ab4e4fa42c7cf23c0ee9453c61c45cf5",
+     "md5": "e38f8cee3eb2cf0748393182e80310aa",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC52804B5257941C794A6E8278696F7C",
+   "group": 3,
+   "time": "13:24:57",
+   "sec": 48297,
+   "sender": "m:458935bf01",
+   "text": "مرحبا\nعندي خزانة ممر او للحمام بتنفع مع مرقبه فكيتها وطلعتها للي معنيه فيها تجي تاخذها انا من رهط\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "c288c6f761e980aa"
+   ]
+  },
+  {
+   "id": "AC465149CB4A294B0D8538ADA9BB58BC",
+   "group": 3,
+   "time": "13:24:57",
+   "sec": 48297,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "d51d72e052ca1f08ef54d4cfc9ca6694ab4e4fa42c7cf23c0ee9453c61c45cf5",
+     "md5": "e38f8cee3eb2cf0748393182e80310aa",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACBEB7C2463E15750291D4E2412805EA",
+   "group": 1,
+   "time": "13:25:23",
+   "sec": 48323,
+   "sender": "m:458935bf01",
+   "text": "مرحبا\nعندي خزانة ممر او للحمام بتنفع مع مرقبه فكيتها وطلعتها للي معنيه فيها تجي تاخذها انا من رهط\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "c288c6f761e980aa"
+   ]
+  },
+  {
+   "id": "ACA765A3240752CD52530C8FB231B0EB",
+   "group": 1,
+   "time": "13:25:23",
+   "sec": 48323,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "d51d72e052ca1f08ef54d4cfc9ca6694ab4e4fa42c7cf23c0ee9453c61c45cf5",
+     "md5": "e38f8cee3eb2cf0748393182e80310aa",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC4C6A9B6A71C53224BD0AEE0A4D4FE6",
+   "group": 5,
+   "time": "13:25:42",
+   "sec": 48342,
+   "sender": "m:458935bf01",
+   "text": "مرحبا\nعندي خزانة ممر او للحمام بتنفع مع مرقبه فكيتها وطلعتها للي معنيه فيها تجي تاخذها انا من رهط\n[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "c288c6f761e980aa"
+   ]
+  },
+  {
+   "id": "ACA9F1E3980FE166E58CC589C02B88FA",
+   "group": 5,
+   "time": "13:25:43",
+   "sec": 48343,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "d51d72e052ca1f08ef54d4cfc9ca6694ab4e4fa42c7cf23c0ee9453c61c45cf5",
+     "md5": "e38f8cee3eb2cf0748393182e80310aa",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC726EE1AC46215A5B1C23F41E1C0EC3",
+   "group": 6,
+   "time": "13:34:55",
+   "sec": 48895,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC0B30B29B349BA1CD872C9DAA057523",
+   "group": 5,
+   "time": "13:35:02",
+   "sec": 48902,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC1F9489704CB3DC341F8C7F7675678",
+   "group": 3,
+   "time": "13:35:08",
+   "sec": 48908,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC1A7329A4DB453BA5B2940635DD810",
+   "group": 1,
+   "time": "13:35:15",
+   "sec": 48915,
+   "sender": "m:458935bf01",
+   "text": "انحجزت",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC36051188009840B618CCC8399AF128",
+   "group": 1,
+   "time": "13:54:44",
+   "sec": 50084,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "39a97f4f643315bf3ba3d5960b50c6b6b407c82e42020d3033bb3b7f25a69ddd",
+     "md5": "a9aa76bd25a949786577c8afe2084fe8",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACA32BACE16DA019A9A60DD1658BC8CB",
+   "group": 4,
+   "time": "13:54:44",
+   "sec": 50084,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "39a97f4f643315bf3ba3d5960b50c6b6b407c82e42020d3033bb3b7f25a69ddd",
+     "md5": "a9aa76bd25a949786577c8afe2084fe8",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD72592732D5AB7345593F5F1D18DFA",
+   "group": 2,
+   "time": "13:54:45",
+   "sec": 50085,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "39a97f4f643315bf3ba3d5960b50c6b6b407c82e42020d3033bb3b7f25a69ddd",
+     "md5": "a9aa76bd25a949786577c8afe2084fe8",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3D9E66EECB45EB5A53FBFC82C269DF",
+   "group": 3,
+   "time": "13:54:45",
+   "sec": 50085,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "39a97f4f643315bf3ba3d5960b50c6b6b407c82e42020d3033bb3b7f25a69ddd",
+     "md5": "a9aa76bd25a949786577c8afe2084fe8",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE004148773578F5063A8949E2D1D02",
+   "group": 6,
+   "time": "13:54:48",
+   "sec": 50088,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "39a97f4f643315bf3ba3d5960b50c6b6b407c82e42020d3033bb3b7f25a69ddd",
+     "md5": "a9aa76bd25a949786577c8afe2084fe8",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC50388127B86254A9F6AA104F7D54CE",
+   "group": 5,
+   "time": "13:54:50",
+   "sec": 50090,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "39a97f4f643315bf3ba3d5960b50c6b6b407c82e42020d3033bb3b7f25a69ddd",
+     "md5": "a9aa76bd25a949786577c8afe2084fe8",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE6184805C877468AD6FF6A068DA784",
+   "group": 4,
+   "time": "14:05:09",
+   "sec": 50709,
+   "sender": "m:458935bf01",
+   "text": "عندي هدوم لجيل ثماني تسع سنوات ولجيل سنتين  \nوولادي نمره ثمانيه عشره \nوكنادر  وهدوم للبنات الكبار نمره ميديوم",
+   "media": [
+    {
+     "sha256": "723b73de3b62ca1ff57f544e499e39b3d7ad494767fa1283f4482461a793fe87",
+     "md5": "ab761076ee460c92d10b1dcafd7be146",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACDE415AECB1B80582FD57A19EC882B6",
+   "group": 1,
+   "time": "14:05:10",
+   "sec": 50710,
+   "sender": "m:458935bf01",
+   "text": "عندي هدوم لجيل ثماني تسع سنوات ولجيل سنتين  \nوولادي نمره ثمانيه عشره \nوكنادر  وهدوم للبنات الكبار نمره ميديوم",
+   "media": [
+    {
+     "sha256": "723b73de3b62ca1ff57f544e499e39b3d7ad494767fa1283f4482461a793fe87",
+     "md5": "ab761076ee460c92d10b1dcafd7be146",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACD2A66783F9D104A486AA3D6334388C",
+   "group": 2,
+   "time": "14:05:10",
+   "sec": 50710,
+   "sender": "m:458935bf01",
+   "text": "عندي هدوم لجيل ثماني تسع سنوات ولجيل سنتين  \nوولادي نمره ثمانيه عشره \nوكنادر  وهدوم للبنات الكبار نمره ميديوم",
+   "media": [
+    {
+     "sha256": "723b73de3b62ca1ff57f544e499e39b3d7ad494767fa1283f4482461a793fe87",
+     "md5": "ab761076ee460c92d10b1dcafd7be146",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1F814E14C59513EA282F9DF2936A27",
+   "group": 3,
+   "time": "14:05:10",
+   "sec": 50710,
+   "sender": "m:458935bf01",
+   "text": "عندي هدوم لجيل ثماني تسع سنوات ولجيل سنتين  \nوولادي نمره ثمانيه عشره \nوكنادر  وهدوم للبنات الكبار نمره ميديوم",
+   "media": [
+    {
+     "sha256": "723b73de3b62ca1ff57f544e499e39b3d7ad494767fa1283f4482461a793fe87",
+     "md5": "ab761076ee460c92d10b1dcafd7be146",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC1C34F5A243E5E93E799402A4E25250",
+   "group": 6,
+   "time": "14:05:14",
+   "sec": 50714,
+   "sender": "m:458935bf01",
+   "text": "عندي هدوم لجيل ثماني تسع سنوات ولجيل سنتين  \nوولادي نمره ثمانيه عشره \nوكنادر  وهدوم للبنات الكبار نمره ميديوم",
+   "media": [
+    {
+     "sha256": "723b73de3b62ca1ff57f544e499e39b3d7ad494767fa1283f4482461a793fe87",
+     "md5": "ab761076ee460c92d10b1dcafd7be146",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6F7E7DAA019D051EB85342A4246A68",
+   "group": 2,
+   "time": "14:05:15",
+   "sec": 50715,
+   "sender": "m:458935bf01",
+   "text": "الاستلام من رهط [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b852f20473948b5a"
+   ]
+  },
+  {
+   "id": "ACE7DA87AF3DF80E7BCA8B2BDB3AF2A5",
+   "group": 4,
+   "time": "14:05:15",
+   "sec": 50715,
+   "sender": "m:458935bf01",
+   "text": "الاستلام من رهط [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b852f20473948b5a"
+   ]
+  },
+  {
+   "id": "AC0B3A9C190255599C5109F8763A32AC",
+   "group": 1,
+   "time": "14:05:17",
+   "sec": 50717,
+   "sender": "m:458935bf01",
+   "text": "الاستلام من رهط [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b852f20473948b5a"
+   ]
+  },
+  {
+   "id": "AC11B4401C836D3BC18D1A28428A653E",
+   "group": 3,
+   "time": "14:05:17",
+   "sec": 50717,
+   "sender": "m:458935bf01",
+   "text": "الاستلام من رهط [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b852f20473948b5a"
+   ]
+  },
+  {
+   "id": "ACFAAEFDB3ED8C600332B8762696CBA9",
+   "group": 6,
+   "time": "14:05:17",
+   "sec": 50717,
+   "sender": "m:458935bf01",
+   "text": "الاستلام من رهط [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b852f20473948b5a"
+   ]
+  },
+  {
+   "id": "AC5125033F32BC61758C8420C254CC3E",
+   "group": 5,
+   "time": "14:05:19",
+   "sec": 50719,
+   "sender": "m:458935bf01",
+   "text": "عندي هدوم لجيل ثماني تسع سنوات ولجيل سنتين  \nوولادي نمره ثمانيه عشره \nوكنادر  وهدوم للبنات الكبار نمره ميديوم",
+   "media": [
+    {
+     "sha256": "723b73de3b62ca1ff57f544e499e39b3d7ad494767fa1283f4482461a793fe87",
+     "md5": "ab761076ee460c92d10b1dcafd7be146",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2458E207F2FA11F7D914487A1E1CE6",
+   "group": 5,
+   "time": "14:05:24",
+   "sec": 50724,
+   "sender": "m:458935bf01",
+   "text": "الاستلام من رهط [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "b852f20473948b5a"
+   ]
   }
  ],
  "events": [
