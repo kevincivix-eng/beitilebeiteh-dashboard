@@ -1768,6 +1768,16 @@
    "whoHashes": [
     "2df87b86c3881a7e"
    ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-28T19:04:13.140Z",
+   "time": "21:04:13",
+   "count": 1,
+   "whoHashes": [
+    "56c376dac53cb909"
+   ]
   }
  ]
 }
