@@ -1018,6 +1018,91 @@
    "phoneHashes": [
     "b852f20473948b5a"
    ]
+  },
+  {
+   "id": "3A3C8DAD251AD391BD91",
+   "group": 6,
+   "time": "15:59:03",
+   "sec": 57543,
+   "sender": "m:70cf9abd83",
+   "text": "هذا الجلي موجود عندي عرعرة📍\nاذا سمحتن ولا وحده تحجز الا تكون متاكده انها جايه توخذهن ..",
+   "media": [
+    {
+     "sha256": "fe5660fd768dbc486c225add9c6e46d7335a7a9254cbef7663ce1ef54a70a20e",
+     "md5": "555a8b8f5e291a43515cc142922dd0d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A3F938918FCB3C03FC6",
+   "group": 4,
+   "time": "15:59:11",
+   "sec": 57551,
+   "sender": "m:70cf9abd83",
+   "text": "هذا الجلي موجود عندي عرعرة📍\nاذا سمحتن ولا وحده تحجز الا تكون متاكده انها جايه توخذهن ..",
+   "media": [
+    {
+     "sha256": "fe5660fd768dbc486c225add9c6e46d7335a7a9254cbef7663ce1ef54a70a20e",
+     "md5": "555a8b8f5e291a43515cc142922dd0d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A09EE6A78E71F059827",
+   "group": 3,
+   "time": "15:59:12",
+   "sec": 57552,
+   "sender": "m:70cf9abd83",
+   "text": "هذا الجلي موجود عندي عرعرة📍\nاذا سمحتن ولا وحده تحجز الا تكون متاكده انها جايه توخذهن ..",
+   "media": [
+    {
+     "sha256": "fe5660fd768dbc486c225add9c6e46d7335a7a9254cbef7663ce1ef54a70a20e",
+     "md5": "555a8b8f5e291a43515cc142922dd0d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A238782EF0A0B0114CC",
+   "group": 2,
+   "time": "15:59:13",
+   "sec": 57553,
+   "sender": "m:70cf9abd83",
+   "text": "هذا الجلي موجود عندي عرعرة📍\nاذا سمحتن ولا وحده تحجز الا تكون متاكده انها جايه توخذهن ..",
+   "media": [
+    {
+     "sha256": "fe5660fd768dbc486c225add9c6e46d7335a7a9254cbef7663ce1ef54a70a20e",
+     "md5": "555a8b8f5e291a43515cc142922dd0d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6ABA6AB3DDE7C27AE6",
+   "group": 5,
+   "time": "15:59:15",
+   "sec": 57555,
+   "sender": "m:70cf9abd83",
+   "text": "هذا الجلي موجود عندي عرعرة📍\nاذا سمحتن ولا وحده تحجز الا تكون متاكده انها جايه توخذهن ..",
+   "media": [
+    {
+     "sha256": "fe5660fd768dbc486c225add9c6e46d7335a7a9254cbef7663ce1ef54a70a20e",
+     "md5": "555a8b8f5e291a43515cc142922dd0d4",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1079,6 +1164,26 @@
    "count": 1,
    "whoHashes": [
     "77e6aad946c99078"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-28T13:54:54.245Z",
+   "time": "15:54:54",
+   "count": 1,
+   "whoHashes": [
+    "44ce8db9c5092345"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 4,
+   "at": "2026-12-28T13:59:55.099Z",
+   "time": "15:59:55",
+   "count": 1,
+   "whoHashes": [
+    "40c9ff0ebf484027"
    ]
   }
  ]
