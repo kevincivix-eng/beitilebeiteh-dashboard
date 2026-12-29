@@ -3269,6 +3269,46 @@
    "whoHashes": [
     "2deb2019985790f3"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-29T13:00:00.556Z",
+   "time": "15:00:00",
+   "count": 1,
+   "whoHashes": [
+    "30127c1d470d8476"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-29T13:14:27.384Z",
+   "time": "15:14:27",
+   "count": 1,
+   "whoHashes": [
+    "feafbf1f0bcfe341"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-29T13:14:59.639Z",
+   "time": "15:14:59",
+   "count": 1,
+   "whoHashes": [
+    "038f12f9d243ccec"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 2,
+   "at": "2026-12-29T13:15:26.772Z",
+   "time": "15:15:26",
+   "count": 1,
+   "whoHashes": [
+    "99c2d9dc31d59e33"
+   ]
   }
  ]
 }
