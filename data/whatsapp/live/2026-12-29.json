@@ -3478,6 +3478,16 @@
    "whoHashes": [
     "bdb931f1ce6f3666"
    ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-29T19:10:48.435Z",
+   "time": "21:10:48",
+   "count": 1,
+   "whoHashes": [
+    "97460a7762feba13"
+   ]
   }
  ]
 }
