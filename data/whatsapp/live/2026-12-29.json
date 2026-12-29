@@ -2687,6 +2687,326 @@
    "phoneHashes": [
     "90ceae281ef7a4c0"
    ]
+  },
+  {
+   "id": "3A24BDF3D05BC60F508F",
+   "group": 4,
+   "time": "13:23:15",
+   "sec": 48195,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c5572b7438b17313289bf60aa6600027cada363585ec09b2b95f8bbb1d41a677",
+     "md5": "eefd0930ad335f26c2f8fe01288de37f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD43EFB5952EDC2C21A",
+   "group": 3,
+   "time": "13:23:16",
+   "sec": 48196,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c5572b7438b17313289bf60aa6600027cada363585ec09b2b95f8bbb1d41a677",
+     "md5": "eefd0930ad335f26c2f8fe01288de37f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A6D7C414F47F6738ABF",
+   "group": 4,
+   "time": "13:23:16",
+   "sec": 48196,
+   "sender": "m:70cf9abd83",
+   "text": "فقط رسائل واتس ال 📍",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A1929C4B7F11B575B10",
+   "group": 6,
+   "time": "13:23:16",
+   "sec": 48196,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c5572b7438b17313289bf60aa6600027cada363585ec09b2b95f8bbb1d41a677",
+     "md5": "eefd0930ad335f26c2f8fe01288de37f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD90B5F981FAC82D9A6",
+   "group": 1,
+   "time": "13:23:17",
+   "sec": 48197,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c5572b7438b17313289bf60aa6600027cada363585ec09b2b95f8bbb1d41a677",
+     "md5": "eefd0930ad335f26c2f8fe01288de37f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A7BC15CC828EFD1D96F",
+   "group": 1,
+   "time": "13:23:18",
+   "sec": 48198,
+   "sender": "m:70cf9abd83",
+   "text": "فقط رسائل واتس ال 📍",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A1D0E2ABE66D9703BF4",
+   "group": 3,
+   "time": "13:23:18",
+   "sec": 48198,
+   "sender": "m:70cf9abd83",
+   "text": "فقط رسائل واتس ال 📍",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A14E16A18D5F60B909B",
+   "group": 5,
+   "time": "13:23:18",
+   "sec": 48198,
+   "sender": "m:70cf9abd83",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c5572b7438b17313289bf60aa6600027cada363585ec09b2b95f8bbb1d41a677",
+     "md5": "eefd0930ad335f26c2f8fe01288de37f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AB7E90C02AC9374F152",
+   "group": 6,
+   "time": "13:23:18",
+   "sec": 48198,
+   "sender": "m:70cf9abd83",
+   "text": "فقط رسائل واتس ال 📍",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE61D565245CD15A835",
+   "group": 5,
+   "time": "13:23:19",
+   "sec": 48199,
+   "sender": "m:70cf9abd83",
+   "text": "فقط رسائل واتس ال 📍",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AACC9EF24B84F15E1D4",
+   "group": 3,
+   "time": "13:23:35",
+   "sec": 48215,
+   "sender": "m:70cf9abd83",
+   "text": "صباح الخير\nعندي هاض الفرن  شوفي من تيجي تاخذه قبل لدنيا تمطر علي \nمتحام 5 \nبدون اتصالات\n[טלפון]",
+   "media": [
+    {
+     "sha256": "c5572b7438b17313289bf60aa6600027cada363585ec09b2b95f8bbb1d41a677",
+     "md5": "eefd0930ad335f26c2f8fe01288de37f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "8d7904f86fd753a0"
+   ]
+  },
+  {
+   "id": "3AB1A19F246B90254470",
+   "group": 1,
+   "time": "13:23:36",
+   "sec": 48216,
+   "sender": "m:70cf9abd83",
+   "text": "صباح الخير\nعندي هاض الفرن  شوفي من تيجي تاخذه قبل لدنيا تمطر علي \nمتحام 5 \nبدون اتصالات\n[טלפון]",
+   "media": [
+    {
+     "sha256": "c5572b7438b17313289bf60aa6600027cada363585ec09b2b95f8bbb1d41a677",
+     "md5": "eefd0930ad335f26c2f8fe01288de37f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "8d7904f86fd753a0"
+   ]
+  },
+  {
+   "id": "3A617ED780F728A4D06F",
+   "group": 2,
+   "time": "13:23:36",
+   "sec": 48216,
+   "sender": "m:70cf9abd83",
+   "text": "صباح الخير\nعندي هاض الفرن  شوفي من تيجي تاخذه قبل لدنيا تمطر علي \nمتحام 5 \nبدون اتصالات\n[טלפון]",
+   "media": [
+    {
+     "sha256": "c5572b7438b17313289bf60aa6600027cada363585ec09b2b95f8bbb1d41a677",
+     "md5": "eefd0930ad335f26c2f8fe01288de37f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "8d7904f86fd753a0"
+   ]
+  },
+  {
+   "id": "3AD8FDB617CFB1254D1A",
+   "group": 6,
+   "time": "13:23:36",
+   "sec": 48216,
+   "sender": "m:70cf9abd83",
+   "text": "صباح الخير\nعندي هاض الفرن  شوفي من تيجي تاخذه قبل لدنيا تمطر علي \nمتحام 5 \nبدون اتصالات\n[טלפון]",
+   "media": [
+    {
+     "sha256": "c5572b7438b17313289bf60aa6600027cada363585ec09b2b95f8bbb1d41a677",
+     "md5": "eefd0930ad335f26c2f8fe01288de37f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "8d7904f86fd753a0"
+   ]
+  },
+  {
+   "id": "3A2C1FAF1AAE2520AEAC",
+   "group": 5,
+   "time": "13:23:37",
+   "sec": 48217,
+   "sender": "m:70cf9abd83",
+   "text": "صباح الخير\nعندي هاض الفرن  شوفي من تيجي تاخذه قبل لدنيا تمطر علي \nمتحام 5 \nبدون اتصالات\n[טלפון]",
+   "media": [
+    {
+     "sha256": "c5572b7438b17313289bf60aa6600027cada363585ec09b2b95f8bbb1d41a677",
+     "md5": "eefd0930ad335f26c2f8fe01288de37f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "8d7904f86fd753a0"
+   ]
+  },
+  {
+   "id": "3AE20B7D1CFA50A4840C",
+   "group": 4,
+   "time": "13:24:13",
+   "sec": 48253,
+   "sender": "m:70cf9abd83",
+   "text": "صباح الخير\nعندي هاض الفرن  شوفي من تيجي تاخذه قبل لدنيا تمطر علي \nمتحام 5 \nبدون اتصالات\n[טלפון]",
+   "media": [
+    {
+     "sha256": "c5572b7438b17313289bf60aa6600027cada363585ec09b2b95f8bbb1d41a677",
+     "md5": "eefd0930ad335f26c2f8fe01288de37f",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "8d7904f86fd753a0"
+   ]
+  },
+  {
+   "id": "3A63449CD6C0C8E653F8",
+   "group": 4,
+   "time": "13:37:55",
+   "sec": 49075,
+   "sender": "m:808d1308f9",
+   "text": "الفرن انحجز لا تبعتن للرقم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE4FB3F438424ABACB8",
+   "group": 5,
+   "time": "13:38:11",
+   "sec": 49091,
+   "sender": "m:808d1308f9",
+   "text": "الفرن انحجز لا تبعتن للرقم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A0E91EE066EDB8ED920",
+   "group": 2,
+   "time": "13:38:18",
+   "sec": 49098,
+   "sender": "m:808d1308f9",
+   "text": "الفرن انحجز لا تبعتن للرقم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A159E60DA06F408ABF3",
+   "group": 6,
+   "time": "13:38:24",
+   "sec": 49104,
+   "sender": "m:808d1308f9",
+   "text": "الفرن انحجز لا تبعتن للرقم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A1F661081B28E429AC0",
+   "group": 1,
+   "time": "13:38:31",
+   "sec": 49111,
+   "sender": "m:808d1308f9",
+   "text": "الفرن انحجز لا تبعتن للرقم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A5612DBE0274F0D6C44",
+   "group": 3,
+   "time": "13:38:38",
+   "sec": 49118,
+   "sender": "m:808d1308f9",
+   "text": "الفرن انحجز لا تبعتن للرقم",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -2848,6 +3168,106 @@
    "count": 1,
    "whoHashes": [
     "dedfdecdca11bbc0"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 4,
+   "at": "2026-12-29T11:24:46.202Z",
+   "time": "13:24:46",
+   "count": 1,
+   "whoHashes": [
+    "68d557370c5cec63"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 2,
+   "at": "2026-12-29T11:25:19.172Z",
+   "time": "13:25:19",
+   "count": 1,
+   "whoHashes": [
+    "f55e15bfc6e28077"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 3,
+   "at": "2026-12-29T11:27:44.027Z",
+   "time": "13:27:44",
+   "count": 1,
+   "whoHashes": [
+    "51b54dee87caa702"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-29T11:28:20.115Z",
+   "time": "13:28:20",
+   "count": 1,
+   "whoHashes": [
+    "4ba4481ea6a20679"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 2,
+   "at": "2026-12-29T11:29:23.396Z",
+   "time": "13:29:23",
+   "count": 1,
+   "whoHashes": [
+    "2eabe47e3a596b09"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-29T11:30:10.599Z",
+   "time": "13:30:10",
+   "count": 1,
+   "whoHashes": [
+    "8965daa259720d1c"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 5,
+   "at": "2026-12-29T11:30:53.201Z",
+   "time": "13:30:53",
+   "count": 1,
+   "whoHashes": [
+    "8c73e010ba581e2d"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 5,
+   "at": "2026-12-29T11:31:19.005Z",
+   "time": "13:31:19",
+   "count": 1,
+   "whoHashes": [
+    "3d8d134793cc4b83"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-29T11:32:00.986Z",
+   "time": "13:32:00",
+   "count": 1,
+   "whoHashes": [
+    "077ff350e26c47fa"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 2,
+   "at": "2026-12-29T11:32:23.832Z",
+   "time": "13:32:23",
+   "count": 1,
+   "whoHashes": [
+    "2deb2019985790f3"
    ]
   }
  ]
