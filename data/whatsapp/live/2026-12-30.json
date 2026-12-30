@@ -300,6 +300,16 @@
    "whoHashes": [
     "67ca6ea89cf53918"
    ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-30T15:51:47.437Z",
+   "time": "17:51:47",
+   "count": 1,
+   "whoHashes": [
+    "0c89415cdd0792ac"
+   ]
   }
  ]
 }
