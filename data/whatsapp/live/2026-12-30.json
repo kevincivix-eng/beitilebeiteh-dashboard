@@ -248,6 +248,156 @@
    "phoneHashes": [
     "08500d11c3f197f7"
    ]
+  },
+  {
+   "id": "AC1D32A790E45F8E61FA386D2E8075DA",
+   "group": 1,
+   "time": "19:37:25",
+   "sec": 70645,
+   "sender": "m:458935bf01",
+   "text": "علعافيه عندي جلي وصحون كاسات وغيره ودي اتبرع في بس بدون رقمي المعنيه تحكي خاص",
+   "media": [
+    {
+     "sha256": "1d201ffd24969abbed257ef00930102772976aa5bee1b5c77042aea3d5a1f355",
+     "md5": "2a4c784fea115ebb1b91f671c8c27194",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACC3B6EBFC9D3CCE24C02FE3F4EEE26E",
+   "group": 2,
+   "time": "19:37:26",
+   "sec": 70646,
+   "sender": "m:458935bf01",
+   "text": "علعافيه عندي جلي وصحون كاسات وغيره ودي اتبرع في بس بدون رقمي المعنيه تحكي خاص",
+   "media": [
+    {
+     "sha256": "1d201ffd24969abbed257ef00930102772976aa5bee1b5c77042aea3d5a1f355",
+     "md5": "2a4c784fea115ebb1b91f671c8c27194",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACFCF542C94174E4DBCC5546954864C7",
+   "group": 3,
+   "time": "19:37:26",
+   "sec": 70646,
+   "sender": "m:458935bf01",
+   "text": "علعافيه عندي جلي وصحون كاسات وغيره ودي اتبرع في بس بدون رقمي المعنيه تحكي خاص",
+   "media": [
+    {
+     "sha256": "1d201ffd24969abbed257ef00930102772976aa5bee1b5c77042aea3d5a1f355",
+     "md5": "2a4c784fea115ebb1b91f671c8c27194",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC34CFD71DDC14F08803AA3F89237169",
+   "group": 4,
+   "time": "19:37:26",
+   "sec": 70646,
+   "sender": "m:458935bf01",
+   "text": "علعافيه عندي جلي وصحون كاسات وغيره ودي اتبرع في بس بدون رقمي المعنيه تحكي خاص",
+   "media": [
+    {
+     "sha256": "1d201ffd24969abbed257ef00930102772976aa5bee1b5c77042aea3d5a1f355",
+     "md5": "2a4c784fea115ebb1b91f671c8c27194",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC7CCF7126F37587A275AF71C1FF26AB",
+   "group": 1,
+   "time": "19:37:27",
+   "sec": 70647,
+   "sender": "m:458935bf01",
+   "text": "اللقيه [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "7c56fd1d4b088e6d"
+   ]
+  },
+  {
+   "id": "AC707956822EEF04E601B69E846C4799",
+   "group": 3,
+   "time": "19:37:27",
+   "sec": 70647,
+   "sender": "m:458935bf01",
+   "text": "اللقيه [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "7c56fd1d4b088e6d"
+   ]
+  },
+  {
+   "id": "AC130539A647B2FB048CBB53EA3DCBEB",
+   "group": 6,
+   "time": "19:37:27",
+   "sec": 70647,
+   "sender": "m:458935bf01",
+   "text": "علعافيه عندي جلي وصحون كاسات وغيره ودي اتبرع في بس بدون رقمي المعنيه تحكي خاص",
+   "media": [
+    {
+     "sha256": "1d201ffd24969abbed257ef00930102772976aa5bee1b5c77042aea3d5a1f355",
+     "md5": "2a4c784fea115ebb1b91f671c8c27194",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC504441D3400FD7BA2E9E365D24DB22",
+   "group": 2,
+   "time": "19:37:28",
+   "sec": 70648,
+   "sender": "m:458935bf01",
+   "text": "اللقيه [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "7c56fd1d4b088e6d"
+   ]
+  },
+  {
+   "id": "ACBFF938649B51E74C716A91126B4E0F",
+   "group": 4,
+   "time": "19:37:28",
+   "sec": 70648,
+   "sender": "m:458935bf01",
+   "text": "اللقيه [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "7c56fd1d4b088e6d"
+   ]
+  },
+  {
+   "id": "AC8034F5E757B333517E6BA6988BF2F8",
+   "group": 6,
+   "time": "19:37:28",
+   "sec": 70648,
+   "sender": "m:458935bf01",
+   "text": "اللقيه [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "7c56fd1d4b088e6d"
+   ]
   }
  ],
  "events": [
@@ -309,6 +459,16 @@
    "count": 1,
    "whoHashes": [
     "0c89415cdd0792ac"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-30T17:43:14.361Z",
+   "time": "19:43:14",
+   "count": 1,
+   "whoHashes": [
+    "dc87768ad1202993"
    ]
   }
  ]
