@@ -2,7 +2,254 @@
  "date": "2026-12-30",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "ACA90ED7290C68A47C70B8D441A5F899",
+   "group": 4,
+   "time": "13:17:25",
+   "sec": 47845,
+   "sender": "m:458935bf01",
+   "text": "عندي كنادر وبصاطير شغل حشاكي \nاذا تحطين على مجموعه اذا حد وده ياهن يجي ياخذهن من نمره 40 ل 44",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACB56B8CE63F9B56D7E8F849D7B70669",
+   "group": 2,
+   "time": "13:17:27",
+   "sec": 47847,
+   "sender": "m:458935bf01",
+   "text": "عندي كنادر وبصاطير شغل حشاكي \nاذا تحطين على مجموعه اذا حد وده ياهن يجي ياخذهن من نمره 40 ل 44",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3DE3666E4C0EB22B8B9B71CDEACC5A",
+   "group": 3,
+   "time": "13:17:27",
+   "sec": 47847,
+   "sender": "m:458935bf01",
+   "text": "عندي كنادر وبصاطير شغل حشاكي \nاذا تحطين على مجموعه اذا حد وده ياهن يجي ياخذهن من نمره 40 ل 44",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC6DF3CCC15DFA5130060445027C6E33",
+   "group": 6,
+   "time": "13:17:28",
+   "sec": 47848,
+   "sender": "m:458935bf01",
+   "text": "عندي كنادر وبصاطير شغل حشاكي \nاذا تحطين على مجموعه اذا حد وده ياهن يجي ياخذهن من نمره 40 ل 44",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC2495D667186E7AD2F93A48D4453C8D",
+   "group": 1,
+   "time": "13:17:29",
+   "sec": 47849,
+   "sender": "m:458935bf01",
+   "text": "عندي كنادر وبصاطير شغل حشاكي \nاذا تحطين على مجموعه اذا حد وده ياهن يجي ياخذهن من نمره 40 ل 44",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC949AE983A3C91EFCC654A02C6D7538",
+   "group": 4,
+   "time": "13:17:29",
+   "sec": 47849,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6be4595f1f1340dfa3341e47f130deea0cd80d6c4a682692ac924db93eadd58d",
+     "md5": "576bf5a3b75e0f2bbb9bea93a5b8c3bb",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC3A9F6412FE4ACC9BA0566701D6A9D4",
+   "group": 1,
+   "time": "13:17:30",
+   "sec": 47850,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6be4595f1f1340dfa3341e47f130deea0cd80d6c4a682692ac924db93eadd58d",
+     "md5": "576bf5a3b75e0f2bbb9bea93a5b8c3bb",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC4E3BF079506931FB8B8E4BAE4116C3",
+   "group": 2,
+   "time": "13:17:30",
+   "sec": 47850,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6be4595f1f1340dfa3341e47f130deea0cd80d6c4a682692ac924db93eadd58d",
+     "md5": "576bf5a3b75e0f2bbb9bea93a5b8c3bb",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC61C9BABD3207DFABC14160632982F3",
+   "group": 3,
+   "time": "13:17:30",
+   "sec": 47850,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6be4595f1f1340dfa3341e47f130deea0cd80d6c4a682692ac924db93eadd58d",
+     "md5": "576bf5a3b75e0f2bbb9bea93a5b8c3bb",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC57C958A1AD3013F5C9EA60F60A43AE",
+   "group": 6,
+   "time": "13:17:30",
+   "sec": 47850,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6be4595f1f1340dfa3341e47f130deea0cd80d6c4a682692ac924db93eadd58d",
+     "md5": "576bf5a3b75e0f2bbb9bea93a5b8c3bb",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACEF51826BA2E4D6C869414AA6BE7D50",
+   "group": 2,
+   "time": "13:17:31",
+   "sec": 47851,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "08500d11c3f197f7"
+   ]
+  },
+  {
+   "id": "AC94BBE056B6E6F6DC211EE4CE85597D",
+   "group": 3,
+   "time": "13:17:31",
+   "sec": 47851,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "08500d11c3f197f7"
+   ]
+  },
+  {
+   "id": "AC5F5CF63D28939541B743D92C24E9DF",
+   "group": 4,
+   "time": "13:17:31",
+   "sec": 47851,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "08500d11c3f197f7"
+   ]
+  },
+  {
+   "id": "AC6B6F35DEE7230490C6506CD46757A3",
+   "group": 1,
+   "time": "13:17:32",
+   "sec": 47852,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "08500d11c3f197f7"
+   ]
+  },
+  {
+   "id": "AC121B3F638CB8D8CAF0B91FD42DF6B3",
+   "group": 6,
+   "time": "13:17:32",
+   "sec": 47852,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "08500d11c3f197f7"
+   ]
+  },
+  {
+   "id": "AC89A38D4306B8E97D4ED67A3F20BA0F",
+   "group": 5,
+   "time": "13:17:37",
+   "sec": 47857,
+   "sender": "m:458935bf01",
+   "text": "عندي كنادر وبصاطير شغل حشاكي \nاذا تحطين على مجموعه اذا حد وده ياهن يجي ياخذهن من نمره 40 ل 44",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACEBA6B3C48A0C8DF10283C2BAF17AD4",
+   "group": 5,
+   "time": "13:17:37",
+   "sec": 47857,
+   "sender": "m:458935bf01",
+   "text": "",
+   "media": [
+    {
+     "sha256": "6be4595f1f1340dfa3341e47f130deea0cd80d6c4a682692ac924db93eadd58d",
+     "md5": "576bf5a3b75e0f2bbb9bea93a5b8c3bb",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACE92E4B85569AA7E62F0D7F5B4799FE",
+   "group": 5,
+   "time": "13:17:38",
+   "sec": 47858,
+   "sender": "m:458935bf01",
+   "text": "[טלפון] \nرهط",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "08500d11c3f197f7"
+   ]
+  }
+ ],
  "events": [
   {
    "type": "joined",
