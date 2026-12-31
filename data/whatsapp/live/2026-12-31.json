@@ -1029,6 +1029,16 @@
    "whoHashes": [
     "ca6c509ccf8daa8e"
    ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-31T15:22:40.599Z",
+   "time": "17:22:40",
+   "count": 1,
+   "whoHashes": [
+    "6e5807489faedd8b"
+   ]
   }
  ]
 }
