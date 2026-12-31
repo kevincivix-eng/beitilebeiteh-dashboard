@@ -1019,6 +1019,16 @@
    "whoHashes": [
     "4974819dd767cc16"
    ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-31T15:04:59.803Z",
+   "time": "17:04:59",
+   "count": 1,
+   "whoHashes": [
+    "ca6c509ccf8daa8e"
+   ]
   }
  ]
 }
