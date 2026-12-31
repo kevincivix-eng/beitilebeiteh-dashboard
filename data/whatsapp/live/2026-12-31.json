@@ -912,6 +912,126 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3AEB8BA0A7FA679BC1FF",
+   "group": 4,
+   "time": "18:18:38",
+   "sec": 65918,
+   "sender": "m:89ecf743f6",
+   "text": "لبس لا بنت جيل ١٩لا عشرين. عرعره ابو اخلاص ابو جويعد.",
+   "media": [
+    {
+     "sha256": "3b4526d2e1add9861a80fea96b04f2eb0616e9b3a5913408e5e3b7b0f40b4200",
+     "md5": "c533da422b9681a4295ead5b0399ae63",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A72E684603289F9C80B",
+   "group": 4,
+   "time": "18:18:39",
+   "sec": 65919,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "25faaa5d9fccb227"
+   ]
+  },
+  {
+   "id": "3AFA7869B4E7C8FC87DD",
+   "group": 6,
+   "time": "18:18:39",
+   "sec": 65919,
+   "sender": "m:89ecf743f6",
+   "text": "لبس لا بنت جيل ١٩لا عشرين. عرعره ابو اخلاص ابو جويعد.",
+   "media": [
+    {
+     "sha256": "3b4526d2e1add9861a80fea96b04f2eb0616e9b3a5913408e5e3b7b0f40b4200",
+     "md5": "c533da422b9681a4295ead5b0399ae63",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A97B4D7436BC382D44D",
+   "group": 2,
+   "time": "18:18:40",
+   "sec": 65920,
+   "sender": "m:89ecf743f6",
+   "text": "لبس لا بنت جيل ١٩لا عشرين. عرعره ابو اخلاص ابو جويعد.",
+   "media": [
+    {
+     "sha256": "3b4526d2e1add9861a80fea96b04f2eb0616e9b3a5913408e5e3b7b0f40b4200",
+     "md5": "c533da422b9681a4295ead5b0399ae63",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC8EDA3FBA8E062A5F2",
+   "group": 1,
+   "time": "18:18:41",
+   "sec": 65921,
+   "sender": "m:89ecf743f6",
+   "text": "لبس لا بنت جيل ١٩لا عشرين. عرعره ابو اخلاص ابو جويعد.",
+   "media": [
+    {
+     "sha256": "3b4526d2e1add9861a80fea96b04f2eb0616e9b3a5913408e5e3b7b0f40b4200",
+     "md5": "c533da422b9681a4295ead5b0399ae63",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA75A940B1952D4144E",
+   "group": 2,
+   "time": "18:18:41",
+   "sec": 65921,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "25faaa5d9fccb227"
+   ]
+  },
+  {
+   "id": "3A2CC7337D2B3457181D",
+   "group": 6,
+   "time": "18:18:41",
+   "sec": 65921,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "25faaa5d9fccb227"
+   ]
+  },
+  {
+   "id": "3A37CC2B9AD59091B822",
+   "group": 1,
+   "time": "18:18:42",
+   "sec": 65922,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "25faaa5d9fccb227"
+   ]
   }
  ],
  "events": [
@@ -1038,6 +1158,66 @@
    "count": 1,
    "whoHashes": [
     "6e5807489faedd8b"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2026-12-31T16:19:23.836Z",
+   "time": "18:19:23",
+   "count": 1,
+   "whoHashes": [
+    "f8dc5f73673814cf"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 1,
+   "at": "2026-12-31T16:26:47.796Z",
+   "time": "18:26:47",
+   "count": 1,
+   "whoHashes": [
+    "e08a782c70df7bbd"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-31T16:50:04.342Z",
+   "time": "18:50:04",
+   "count": 1,
+   "whoHashes": [
+    "0112a034bdefc72b"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-31T17:09:17.524Z",
+   "time": "19:09:17",
+   "count": 1,
+   "whoHashes": [
+    "c1d4372bac33a93e"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-31T17:10:13.126Z",
+   "time": "19:10:13",
+   "count": 1,
+   "whoHashes": [
+    "9c9200eecb6e8f1d"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2026-12-31T17:11:06.687Z",
+   "time": "19:11:06",
+   "count": 1,
+   "whoHashes": [
+    "1fbc45928348e6d8"
    ]
   }
  ]
