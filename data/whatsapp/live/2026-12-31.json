@@ -243,6 +243,16 @@
    "at": "2026-12-31T07:57:00.000Z",
    "time": "09:57:00",
    "targetId": "AC5CA708BC5BE2ADC11E09DA82F5859F"
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-31T09:13:57.723Z",
+   "time": "11:13:57",
+   "count": 1,
+   "whoHashes": [
+    "f97af8d01fcf1d5b"
+   ]
   }
  ]
 }
