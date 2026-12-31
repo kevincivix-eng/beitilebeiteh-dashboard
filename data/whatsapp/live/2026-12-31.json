@@ -627,6 +627,66 @@
    "phoneHashes": [
     "fa5e525d249c46e6"
    ]
+  },
+  {
+   "id": "3A7639F1F21E26D833A7",
+   "group": 4,
+   "time": "13:55:57",
+   "sec": 50157,
+   "sender": "m:89ecf743f6",
+   "text": "למסירה משלמה המלך עכשיו",
+   "media": [
+    {
+     "sha256": "51b390aa8eff76b757006bc3db1f0653519dfa9223f2ce00f0b302c6e6a80cc2",
+     "md5": "e60964de3856968eaae0fb3d0afa66ab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A979B5043AFF87E0A91",
+   "group": 4,
+   "time": "13:55:58",
+   "sec": 50158,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "047393626fe0a889"
+   ]
+  },
+  {
+   "id": "3A1A67667CC4ED40F833",
+   "group": 6,
+   "time": "13:56:31",
+   "sec": 50191,
+   "sender": "m:89ecf743f6",
+   "text": "למסירה משלמה המלך עכשיו",
+   "media": [
+    {
+     "sha256": "51b390aa8eff76b757006bc3db1f0653519dfa9223f2ce00f0b302c6e6a80cc2",
+     "md5": "e60964de3856968eaae0fb3d0afa66ab",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE5D6688DFA3906DFC6",
+   "group": 6,
+   "time": "13:56:32",
+   "sec": 50192,
+   "sender": "m:89ecf743f6",
+   "text": "[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "047393626fe0a889"
+   ]
   }
  ],
  "events": [
@@ -713,6 +773,16 @@
    "count": 1,
    "whoHashes": [
     "f97af8d01fcf1d5b"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-31T11:15:03.265Z",
+   "time": "13:15:03",
+   "count": 1,
+   "whoHashes": [
+    "b7b02dcd09fd19f7"
    ]
   }
  ]
