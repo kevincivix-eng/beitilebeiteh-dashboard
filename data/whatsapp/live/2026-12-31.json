@@ -687,6 +687,231 @@
    "phoneHashes": [
     "047393626fe0a889"
    ]
+  },
+  {
+   "id": "3A2E59ECA0D5A23E5079",
+   "group": 5,
+   "time": "14:23:18",
+   "sec": 51798,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "644308d852b2574f9a6a3a7c0e7c242d2b98f1c3a07558687a972a4aa0d5d27d",
+     "md5": "e728c27434106adfb96cae0d608e9eb7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3ABF9BBA447E46B04879",
+   "group": 1,
+   "time": "14:23:19",
+   "sec": 51799,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "644308d852b2574f9a6a3a7c0e7c242d2b98f1c3a07558687a972a4aa0d5d27d",
+     "md5": "e728c27434106adfb96cae0d608e9eb7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE2A44CC4147FB5E09F",
+   "group": 1,
+   "time": "14:23:20",
+   "sec": 51800,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e48177cd37358e8808041caf57eedf160e13914cf9d03085da7096ecba4d1755",
+     "md5": "e8c7364110cac9827bd2078f6b37e191",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A81A493B422FF451C27",
+   "group": 2,
+   "time": "14:23:20",
+   "sec": 51800,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "644308d852b2574f9a6a3a7c0e7c242d2b98f1c3a07558687a972a4aa0d5d27d",
+     "md5": "e728c27434106adfb96cae0d608e9eb7",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD3D206F6D6B3285B38",
+   "group": 5,
+   "time": "14:23:20",
+   "sec": 51800,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e48177cd37358e8808041caf57eedf160e13914cf9d03085da7096ecba4d1755",
+     "md5": "e8c7364110cac9827bd2078f6b37e191",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AFE29039A271EF56468",
+   "group": 2,
+   "time": "14:23:21",
+   "sec": 51801,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e48177cd37358e8808041caf57eedf160e13914cf9d03085da7096ecba4d1755",
+     "md5": "e8c7364110cac9827bd2078f6b37e191",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A94BD6644862A8D35F7",
+   "group": 2,
+   "time": "14:23:21",
+   "sec": 51801,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c8ab20401a3bdc8a6c295ab6fe86712b6b1415009c87d4a6d32782ad948d7695",
+     "md5": "5db753d93eda3f6d9b72ac4452f07cc6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AF41E99397C70B19D65",
+   "group": 2,
+   "time": "14:23:22",
+   "sec": 51802,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم موجود جلي بوضع ممتاز \nالاستلام من عرعره\nالمعنيه تبعت عهاذا الرقم[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "75f1b422ee1dd3e3"
+   ]
+  },
+  {
+   "id": "3A2EB9B135306D120430",
+   "group": 5,
+   "time": "14:23:22",
+   "sec": 51802,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c8ab20401a3bdc8a6c295ab6fe86712b6b1415009c87d4a6d32782ad948d7695",
+     "md5": "5db753d93eda3f6d9b72ac4452f07cc6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AEFC35D08C67B8A3C54",
+   "group": 1,
+   "time": "14:23:23",
+   "sec": 51803,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c8ab20401a3bdc8a6c295ab6fe86712b6b1415009c87d4a6d32782ad948d7695",
+     "md5": "5db753d93eda3f6d9b72ac4452f07cc6",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A687ADDEB38362B68BC",
+   "group": 5,
+   "time": "14:23:24",
+   "sec": 51804,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم موجود جلي بوضع ممتاز \nالاستلام من عرعره\nالمعنيه تبعت عهاذا الرقم[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "75f1b422ee1dd3e3"
+   ]
+  },
+  {
+   "id": "3AB9CCC4D2C01C5577FC",
+   "group": 1,
+   "time": "14:23:25",
+   "sec": 51805,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم موجود جلي بوضع ممتاز \nالاستلام من عرعره\nالمعنيه تبعت عهاذا الرقم[טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "75f1b422ee1dd3e3"
+   ]
+  },
+  {
+   "id": "3A001DBC4D93654C49CD",
+   "group": 2,
+   "time": "14:28:59",
+   "sec": 52139,
+   "sender": "m:8ff2f7ab6d",
+   "text": "احجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A059FF5A07A1FA32559",
+   "group": 1,
+   "time": "14:29:06",
+   "sec": 52146,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AC353DC0DD0921B9CC1",
+   "group": 5,
+   "time": "14:29:13",
+   "sec": 52153,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزن",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -783,6 +1008,16 @@
    "count": 1,
    "whoHashes": [
     "b7b02dcd09fd19f7"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2026-12-31T12:35:37.856Z",
+   "time": "14:35:37",
+   "count": 1,
+   "whoHashes": [
+    "4974819dd767cc16"
    ]
   }
  ]
