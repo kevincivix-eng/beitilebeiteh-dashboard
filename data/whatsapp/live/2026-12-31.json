@@ -1229,6 +1229,16 @@
    "whoHashes": [
     "9c9200eecb6e8f1d"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 6,
+   "at": "2026-12-31T18:41:56.656Z",
+   "time": "20:41:56",
+   "count": 1,
+   "whoHashes": [
+    "3727a5d2c211b28d"
+   ]
   }
  ]
 }
