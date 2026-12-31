@@ -122,6 +122,50 @@
    "phoneHashes": [
     "84a51a8fe63b0b94"
    ]
+  },
+  {
+   "id": "AC298CD9A4E63F70440CCA58543AE493",
+   "group": 5,
+   "time": "09:56:23",
+   "sec": 35783,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC0CFD680F0CBFEFB33DFDD3B23611F5",
+   "group": 6,
+   "time": "09:56:34",
+   "sec": 35794,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "AC75BDCDCF062D993091810C4B01C6D7",
+   "group": 2,
+   "time": "09:56:52",
+   "sec": 35812,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "ACED3F99B31A7F56DD225D26B83EB267",
+   "group": 3,
+   "time": "09:57:03",
+   "sec": 35823,
+   "sender": "m:458935bf01",
+   "text": "انحجز",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -144,6 +188,61 @@
    "whoHashes": [
     "dbe49ecb04fb26ed"
    ]
+  },
+  {
+   "type": "left",
+   "group": 3,
+   "at": "2026-12-31T08:38:28.467Z",
+   "time": "10:38:28",
+   "count": 1,
+   "whoHashes": [
+    "d5c4241ab2d13d5f"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2026-12-31T08:38:30.552Z",
+   "time": "10:38:30",
+   "count": 1,
+   "whoHashes": [
+    "7ba6b83772d19dc7"
+   ]
+  },
+  {
+   "type": "message-deleted",
+   "group": 5,
+   "at": "2026-12-31T07:56:20.000Z",
+   "time": "09:56:20",
+   "targetId": "AC4B459F5F39CC131BA7B80DEE19D02B"
+  },
+  {
+   "type": "message-deleted",
+   "group": 6,
+   "at": "2026-12-31T07:56:30.000Z",
+   "time": "09:56:30",
+   "targetId": "AC57B37F04E38AE84E0CD85483146833"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-31T07:56:40.000Z",
+   "time": "09:56:40",
+   "targetId": "AC1A1C22FC90F2CB1D9AE1A40B8927D8"
+  },
+  {
+   "type": "message-deleted",
+   "group": 2,
+   "at": "2026-12-31T07:56:48.000Z",
+   "time": "09:56:48",
+   "targetId": "AC330FED93F40BFCAFA9063612965EF2"
+  },
+  {
+   "type": "message-deleted",
+   "group": 3,
+   "at": "2026-12-31T07:57:00.000Z",
+   "time": "09:57:00",
+   "targetId": "AC5CA708BC5BE2ADC11E09DA82F5859F"
   }
  ]
 }
