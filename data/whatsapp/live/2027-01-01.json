@@ -460,6 +460,16 @@
    "whoHashes": [
     "4bf2b793d645b306"
    ]
+  },
+  {
+   "type": "left",
+   "group": 6,
+   "at": "2027-01-01T19:39:14.885Z",
+   "time": "21:39:14",
+   "count": 1,
+   "whoHashes": [
+    "3e7e774a9ed731ba"
+   ]
   }
  ]
 }
