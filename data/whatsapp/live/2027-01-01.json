@@ -440,5 +440,16 @@
    "phoneHashes": []
   }
  ],
- "events": []
+ "events": [
+  {
+   "type": "left",
+   "group": 2,
+   "at": "2027-01-01T16:43:58.855Z",
+   "time": "18:43:58",
+   "count": 1,
+   "whoHashes": [
+    "2eabe47e3a596b09"
+   ]
+  }
+ ]
 }
