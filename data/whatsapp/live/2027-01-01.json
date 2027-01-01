@@ -450,6 +450,16 @@
    "whoHashes": [
     "2eabe47e3a596b09"
    ]
+  },
+  {
+   "type": "joined",
+   "group": 2,
+   "at": "2027-01-01T17:33:45.475Z",
+   "time": "19:33:45",
+   "count": 1,
+   "whoHashes": [
+    "4bf2b793d645b306"
+   ]
   }
  ]
 }
