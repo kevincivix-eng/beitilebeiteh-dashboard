@@ -1483,6 +1483,242 @@
    "media": [],
    "mediaFailed": 0,
    "phoneHashes": []
+  },
+  {
+   "id": "3A0082E2983AE8A88FC2",
+   "group": 4,
+   "time": "16:31:20",
+   "sec": 59480,
+   "sender": "m:70cf9abd83",
+   "text": "موجود  بعرعره حارة طوري \n[טלפון]",
+   "media": [
+    {
+     "sha256": "99060cad3f539cf92c955b3add7e51c0713ca67cee28e742b690227a61de368c",
+     "md5": "7bedeff725de655109171a5025f57b21",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "150753a5bf913254"
+   ]
+  },
+  {
+   "id": "3AA9AA9B4367CAC31456",
+   "group": 6,
+   "time": "16:31:21",
+   "sec": 59481,
+   "sender": "m:70cf9abd83",
+   "text": "موجود  بعرعره حارة طوري \n[טלפון]",
+   "media": [
+    {
+     "sha256": "99060cad3f539cf92c955b3add7e51c0713ca67cee28e742b690227a61de368c",
+     "md5": "7bedeff725de655109171a5025f57b21",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "150753a5bf913254"
+   ]
+  },
+  {
+   "id": "3AFA8E9659E5343D8F6E",
+   "group": 2,
+   "time": "16:31:23",
+   "sec": 59483,
+   "sender": "m:70cf9abd83",
+   "text": "موجود  بعرعره حارة طوري \n[טלפון]",
+   "media": [
+    {
+     "sha256": "99060cad3f539cf92c955b3add7e51c0713ca67cee28e742b690227a61de368c",
+     "md5": "7bedeff725de655109171a5025f57b21",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "150753a5bf913254"
+   ]
+  },
+  {
+   "id": "3A80209F5275D59A03E6",
+   "group": 1,
+   "time": "16:31:31",
+   "sec": 59491,
+   "sender": "m:70cf9abd83",
+   "text": "موجود  بعرعره حارة طوري \n[טלפון]",
+   "media": [
+    {
+     "sha256": "99060cad3f539cf92c955b3add7e51c0713ca67cee28e742b690227a61de368c",
+     "md5": "7bedeff725de655109171a5025f57b21",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "150753a5bf913254"
+   ]
+  },
+  {
+   "id": "3ACA9932DA48960AD400",
+   "group": 5,
+   "time": "16:31:38",
+   "sec": 59498,
+   "sender": "m:70cf9abd83",
+   "text": "موجود  بعرعره حارة طوري \n[טלפון]",
+   "media": [
+    {
+     "sha256": "99060cad3f539cf92c955b3add7e51c0713ca67cee28e742b690227a61de368c",
+     "md5": "7bedeff725de655109171a5025f57b21",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "150753a5bf913254"
+   ]
+  },
+  {
+   "id": "3AB6140C706658134733",
+   "group": 5,
+   "time": "16:32:25",
+   "sec": 59545,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cf0adfb451a982cd8e76dc5a126f3a4c3c02077da56da44856d03cd13d60b68f",
+     "md5": "3d4c1a4ce408bd1ae3f07a732d264349",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AA9F321263BD2BF4AB8",
+   "group": 5,
+   "time": "16:32:25",
+   "sec": 59545,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c3d9e9a34dcf087a5e77bfc46eb8d1d3ee2b61987f30a5f551697b9306b333c0",
+     "md5": "6cdfaa4ffe312c1b4abdbb11a9e04b0c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A4EBD9B7DBB4A9775A5",
+   "group": 5,
+   "time": "16:32:26",
+   "sec": 59546,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم موجود سرير وفراش \nالاستلام من عرعره المعنيه فيهن تبعت عهاذا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f15ec66133b6b58d"
+   ]
+  },
+  {
+   "id": "3A171175CE46269DB92D",
+   "group": 1,
+   "time": "16:32:36",
+   "sec": 59556,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cf0adfb451a982cd8e76dc5a126f3a4c3c02077da56da44856d03cd13d60b68f",
+     "md5": "3d4c1a4ce408bd1ae3f07a732d264349",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A5924F44E99315A0500",
+   "group": 1,
+   "time": "16:32:37",
+   "sec": 59557,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c3d9e9a34dcf087a5e77bfc46eb8d1d3ee2b61987f30a5f551697b9306b333c0",
+     "md5": "6cdfaa4ffe312c1b4abdbb11a9e04b0c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A51D50F0E4A0382B015",
+   "group": 1,
+   "time": "16:32:39",
+   "sec": 59559,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم موجود سرير وفراش \nالاستلام من عرعره المعنيه فيهن تبعت عهاذا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f15ec66133b6b58d"
+   ]
+  },
+  {
+   "id": "3AA0EA6B5BC86FA69C0D",
+   "group": 2,
+   "time": "16:32:52",
+   "sec": 59572,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "cf0adfb451a982cd8e76dc5a126f3a4c3c02077da56da44856d03cd13d60b68f",
+     "md5": "3d4c1a4ce408bd1ae3f07a732d264349",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A615572B6EC69DB0CEE",
+   "group": 2,
+   "time": "16:32:53",
+   "sec": 59573,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم موجود سرير وفراش \nالاستلام من عرعره المعنيه فيهن تبعت عهاذا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "f15ec66133b6b58d"
+   ]
+  },
+  {
+   "id": "3A68033FB0DD9055A51D",
+   "group": 2,
+   "time": "16:32:53",
+   "sec": 59573,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "c3d9e9a34dcf087a5e77bfc46eb8d1d3ee2b61987f30a5f551697b9306b333c0",
+     "md5": "6cdfaa4ffe312c1b4abdbb11a9e04b0c",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -1514,6 +1750,36 @@
    "count": 1,
    "whoHashes": [
     "474c7042179d22ac"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2027-01-02T14:49:24.001Z",
+   "time": "16:49:24",
+   "count": 1,
+   "whoHashes": [
+    "f99e1bfd898d6459"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2027-01-02T14:49:26.707Z",
+   "time": "16:49:26",
+   "count": 1,
+   "whoHashes": [
+    "aae1e2580d948740"
+   ]
+  },
+  {
+   "type": "joined",
+   "group": 1,
+   "at": "2027-01-02T14:49:28.959Z",
+   "time": "16:49:28",
+   "count": 1,
+   "whoHashes": [
+    "9d4fd4f8afde2143"
    ]
   }
  ]
