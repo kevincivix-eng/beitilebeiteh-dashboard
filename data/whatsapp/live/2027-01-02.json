@@ -97,6 +97,129 @@
    "phoneHashes": [
     "56fd5eb69baa24e6"
    ]
+  },
+  {
+   "id": "3A0AC41D053FC47CA6E1",
+   "group": 1,
+   "time": "14:23:31",
+   "sec": 51811,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e69eb70ed4ca41893fc9ccd85145a5851b0aff68eadc5a883e0981e77ff104a8",
+     "md5": "4d8e065a55bd7c07db919ca0316c6925",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A24A525ED168D4F0DC7",
+   "group": 2,
+   "time": "14:23:31",
+   "sec": 51811,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e69eb70ed4ca41893fc9ccd85145a5851b0aff68eadc5a883e0981e77ff104a8",
+     "md5": "4d8e065a55bd7c07db919ca0316c6925",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A77098405280E8EEF94",
+   "group": 2,
+   "time": "14:23:32",
+   "sec": 51812,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nموجود غازين بوضع ممتاز \nالاستلام من عرعره وفوري\nالمعنيه تبعت عهاذا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "af55fd073fecd9fc"
+   ]
+  },
+  {
+   "id": "3ABCD05674B69FEB1ED7",
+   "group": 5,
+   "time": "14:23:32",
+   "sec": 51812,
+   "sender": "m:8ff2f7ab6d",
+   "text": "",
+   "media": [
+    {
+     "sha256": "e69eb70ed4ca41893fc9ccd85145a5851b0aff68eadc5a883e0981e77ff104a8",
+     "md5": "4d8e065a55bd7c07db919ca0316c6925",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AD3CB413EC463D5560D",
+   "group": 1,
+   "time": "14:23:33",
+   "sec": 51813,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nموجود غازين بوضع ممتاز \nالاستلام من عرعره وفوري\nالمعنيه تبعت عهاذا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "af55fd073fecd9fc"
+   ]
+  },
+  {
+   "id": "3AE7E1290F06A535E088",
+   "group": 5,
+   "time": "14:23:33",
+   "sec": 51813,
+   "sender": "m:8ff2f7ab6d",
+   "text": "السلام عليكم\nموجود غازين بوضع ممتاز \nالاستلام من عرعره وفوري\nالمعنيه تبعت عهاذا الرقم [טלפון]",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "af55fd073fecd9fc"
+   ]
+  },
+  {
+   "id": "3AABE23A7C7DF3600730",
+   "group": 5,
+   "time": "14:30:41",
+   "sec": 52241,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3A56930A886220031D66",
+   "group": 2,
+   "time": "14:30:47",
+   "sec": 52247,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
+  },
+  {
+   "id": "3AE7A9EBC8BD2D02C505",
+   "group": 1,
+   "time": "14:30:52",
+   "sec": 52252,
+   "sender": "m:8ff2f7ab6d",
+   "text": "انحجزو",
+   "media": [],
+   "mediaFailed": 0,
+   "phoneHashes": []
   }
  ],
  "events": [
@@ -108,6 +231,16 @@
    "count": 1,
    "whoHashes": [
     "8ee6fe4087e260b6"
+   ]
+  },
+  {
+   "type": "left",
+   "group": 5,
+   "at": "2027-01-02T13:03:32.710Z",
+   "time": "15:03:32",
+   "count": 1,
+   "whoHashes": [
+    "f7a55e5ebc377e93"
    ]
   }
  ]
