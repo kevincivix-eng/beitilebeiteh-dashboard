@@ -2,7 +2,103 @@
  "date": "2027-01-02",
  "source": "wa-live",
  "tz": "Asia/Jerusalem",
- "messages": [],
+ "messages": [
+  {
+   "id": "AC2D7CA62636A5E4E11E9789955D24B4",
+   "group": 5,
+   "time": "08:49:07",
+   "sec": 31747,
+   "sender": "m:458935bf01",
+   "text": "المعنيه في الهدوم هوظل مخلطات في بناتي ولادي نمر كبيره وصغيره المعنيه وبس الي متأكده تاخذهم \n\nحوره السيد ‪[טלפון]",
+   "media": [
+    {
+     "sha256": "873d3870584358beea0af4e91209d8e0806d437b6f3ce7d9d6bc32207b70b9ed",
+     "md5": "36b5787ede265bb64ffe68fb5405bdc2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "56fd5eb69baa24e6"
+   ]
+  },
+  {
+   "id": "AC2EAE1B3177744D6BFE0F19C969BA8F",
+   "group": 4,
+   "time": "08:49:12",
+   "sec": 31752,
+   "sender": "m:458935bf01",
+   "text": "المعنيه في الهدوم هوظل مخلطات في بناتي ولادي نمر كبيره وصغيره المعنيه وبس الي متأكده تاخذهم \n\nحوره السيد ‪[טלפון]",
+   "media": [
+    {
+     "sha256": "873d3870584358beea0af4e91209d8e0806d437b6f3ce7d9d6bc32207b70b9ed",
+     "md5": "36b5787ede265bb64ffe68fb5405bdc2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "56fd5eb69baa24e6"
+   ]
+  },
+  {
+   "id": "ACB8542D820801E0079036D6A6908E64",
+   "group": 2,
+   "time": "08:49:16",
+   "sec": 31756,
+   "sender": "m:458935bf01",
+   "text": "المعنيه في الهدوم هوظل مخلطات في بناتي ولادي نمر كبيره وصغيره المعنيه وبس الي متأكده تاخذهم \n\nحوره السيد ‪[טלפון]",
+   "media": [
+    {
+     "sha256": "873d3870584358beea0af4e91209d8e0806d437b6f3ce7d9d6bc32207b70b9ed",
+     "md5": "36b5787ede265bb64ffe68fb5405bdc2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "56fd5eb69baa24e6"
+   ]
+  },
+  {
+   "id": "AC628C2DE7EBE517C46C47BFC2384F93",
+   "group": 6,
+   "time": "08:49:20",
+   "sec": 31760,
+   "sender": "m:458935bf01",
+   "text": "المعنيه في الهدوم هوظل مخلطات في بناتي ولادي نمر كبيره وصغيره المعنيه وبس الي متأكده تاخذهم \n\nحوره السيد ‪[טלפון]",
+   "media": [
+    {
+     "sha256": "873d3870584358beea0af4e91209d8e0806d437b6f3ce7d9d6bc32207b70b9ed",
+     "md5": "36b5787ede265bb64ffe68fb5405bdc2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "56fd5eb69baa24e6"
+   ]
+  },
+  {
+   "id": "AC5F27B83703B1B317D198AAA51E3F74",
+   "group": 1,
+   "time": "08:49:24",
+   "sec": 31764,
+   "sender": "m:458935bf01",
+   "text": "المعنيه في الهدوم هوظل مخلطات في بناتي ولادي نمر كبيره وصغيره المعنيه وبس الي متأكده تاخذهم \n\nحوره السيد ‪[טלפון]",
+   "media": [
+    {
+     "sha256": "873d3870584358beea0af4e91209d8e0806d437b6f3ce7d9d6bc32207b70b9ed",
+     "md5": "36b5787ede265bb64ffe68fb5405bdc2",
+     "kind": "imageMessage"
+    }
+   ],
+   "mediaFailed": 0,
+   "phoneHashes": [
+    "56fd5eb69baa24e6"
+   ]
+  }
+ ],
  "events": [
   {
    "type": "left",
